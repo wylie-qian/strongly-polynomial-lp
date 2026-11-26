@@ -1,0 +1,26 @@
+{
+  "entry": "LPBounds.TraceExact",
+  "lean": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds/TraceBarrier.lean": "c0b0e947622ae21f141638ad61c7926928874c0c3d86d8b302b9a4306aa480fd",
+    "LPBounds/TraceDirection.lean": "cab440e2aa3d5760d6e74b1c4063c2d13e25043291459348e362920e3f8f132f",
+    "LPBounds/TraceExact.lean": "27ea55ef9268d300108e6d5f0e45a7565e2320e3cbd3dedb7a1e5d97281b12ea"
+  },
+  "public_theorems": [
+    "LPBounds.blockLoaded_mulVec_eq",
+    "LPBounds.exists_trace_direction",
+    "LPBounds.traceLP_block_attained",
+    "LPBounds.traceLP_block_lower",
+    "LPBounds.traceLP_exact_block_minimum",
+    "LPBounds.traceLP_invertible_weight_lower",
+    "LPBounds.traceLP_observation_lower"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
