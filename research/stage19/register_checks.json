@@ -1,0 +1,103 @@
+{
+  "comparison_implementation": "Stage17 traversal reused; lattice fiber integration adapted without scalar memoization or numerator extraction",
+  "forbidden_attempts": {},
+  "large_radius": [
+    {
+      "closed_formula_checks": 5,
+      "pivot": false,
+      "radius_bits": 40,
+      "register_operations": {
+        "add": 36163,
+        "compare": 17466,
+        "multiply": 35897,
+        "negate": 2705,
+        "subtract": 11805
+      }
+    },
+    {
+      "closed_formula_checks": 5,
+      "pivot": false,
+      "radius_bits": 257,
+      "register_operations": {
+        "add": 36163,
+        "compare": 17466,
+        "multiply": 35897,
+        "negate": 2705,
+        "subtract": 11805
+      }
+    },
+    {
+      "closed_formula_checks": 5,
+      "pivot": true,
+      "radius_bits": 40,
+      "register_operations": {
+        "add": 2936875,
+        "compare": 983914,
+        "multiply": 3859314,
+        "negate": 218958,
+        "subtract": 443887
+      }
+    },
+    {
+      "closed_formula_checks": 5,
+      "pivot": true,
+      "radius_bits": 257,
+      "register_operations": {
+        "add": 2936875,
+        "compare": 983914,
+        "multiply": 3859314,
+        "negate": 218958,
+        "subtract": 443887
+      }
+    }
+  ],
+  "no_scalar_digits_or_hashes_accessed": true,
+  "operations": {
+    "add": 7838596,
+    "compare": 3254310,
+    "multiply": 8865916,
+    "negate": 582066,
+    "subtract": 1748648
+  },
+  "ordered_scalar_keys": {
+    "distinct_keys": 41,
+    "duplicate_keys_checked": 41,
+    "height": 5,
+    "key_bits_at_least": 1024,
+    "order_verified": true,
+    "promotions": 28
+  },
+  "same_sign_integral_prices_required": true,
+  "scope": "opaque scalar geometry/index kernels and bounded-integer serialization; not full LP runtime",
+  "serialization_cases": 2051,
+  "small_histories": [
+    {
+      "affine_updates": 8,
+      "pivot": false,
+      "points": 81,
+      "price_checks": 5,
+      "range_checks": 22,
+      "stats": {
+        "B+ promotions": 1,
+        "leaf cuts": 22,
+        "regrouped after gains": 1,
+        "regrouped internal cells": 1,
+        "temporary leaf intersections": 90
+      }
+    },
+    {
+      "affine_updates": 8,
+      "pivot": true,
+      "points": 211,
+      "price_checks": 5,
+      "range_checks": 22,
+      "stats": {
+        "B+ promotions": 1,
+        "leaf cuts": 22,
+        "regrouped after gains": 1,
+        "regrouped internal cells": 1,
+        "temporary leaf intersections": 198
+      }
+    }
+  ]
+}

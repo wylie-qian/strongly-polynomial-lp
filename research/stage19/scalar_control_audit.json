@@ -1,0 +1,70 @@
+{
+  "scalar_geometry": [
+    {
+      "data_scale_bits": 8,
+      "geometry": {
+        "scalar": 152,
+        "compared": 72,
+        "emitted_bits": 0
+      },
+      "with_one_boundary_export": {
+        "scalar": 170,
+        "compared": 88,
+        "emitted_bits": 15
+      },
+      "output_bits": 15
+    },
+    {
+      "data_scale_bits": 128,
+      "geometry": {
+        "scalar": 152,
+        "compared": 72,
+        "emitted_bits": 0
+      },
+      "with_one_boundary_export": {
+        "scalar": 290,
+        "compared": 208,
+        "emitted_bits": 135
+      },
+      "output_bits": 135
+    },
+    {
+      "data_scale_bits": 1024,
+      "geometry": {
+        "scalar": 152,
+        "compared": 72,
+        "emitted_bits": 0
+      },
+      "with_one_boundary_export": {
+        "scalar": 1186,
+        "compared": 1104,
+        "emitted_bits": 1031
+      },
+      "output_bits": 1031
+    }
+  ],
+  "wrong_minor_does_not_imply_new_scale": [
+    {
+      "known_dyadic_log": -40,
+      "reported_wrong_minor_log": -41,
+      "short_relation": "new_log = known_log - 1",
+      "new_sign_information": true,
+      "new_independent_magnitude_scale_implied": false
+    },
+    {
+      "known_dyadic_log": -120,
+      "reported_wrong_minor_log": -121,
+      "short_relation": "new_log = known_log - 1",
+      "new_sign_information": true,
+      "new_independent_magnitude_scale_implied": false
+    },
+    {
+      "known_dyadic_log": -1024,
+      "reported_wrong_minor_log": -1025,
+      "short_relation": "new_log = known_log - 1",
+      "new_sign_information": true,
+      "new_independent_magnitude_scale_implied": false
+    }
+  ],
+  "scope": "Operation-interface and exact algebra checks, not a full dynamic-index or LP execution."
+}

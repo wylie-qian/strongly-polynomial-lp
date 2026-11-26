@@ -1,0 +1,156 @@
+{
+  "round": 19,
+  "user_date": "2026-11-27",
+  "github_base_commit": "067b33506b3a3ed4a19d3117f2186d459d34457c",
+  "upstream_fixed_commit": "92b516ef8e2abf66c3db7aa31438d3010bc7956f",
+  "general_bounds": {
+    "a_expression": "log(22037)/log(10855000/8369849)",
+    "a": 38.464862846013745,
+    "register_mixed_total_exponent": "28+4a = 181.85945138405498",
+    "register_mixed_upward_rounded_exponent": "181.86",
+    "all_short_market_arithmetic_explicit_total_exponent": "32+4a = 185.85945138405498",
+    "pure_scalar_exponent_already_known_before_this_round": true,
+    "all_input_rational_turing_bit_complexity_dimension_only_claim": false,
+    "unrestricted_general_N30_proved": false
+  },
+  "conditional_type_bounds": {
+    "scope": "Uniform quotient and restart policy; type cap throughout reduction, restart, trial deletion, and recovery.",
+    "register_total_exponent": "max(29,4K+6)",
+    "K4": {
+      "total": 29,
+      "per_price_with_calibration": 23
+    },
+    "K5": {
+      "total": 29,
+      "per_price_with_calibration": 23
+    },
+    "K6": {
+      "total": 30,
+      "per_price_with_calibration": 24
+    }
+  },
+  "checks": {
+    "python_source_parse": {
+      "passed": true,
+      "files": 6
+    },
+    "register_index": {
+      "passed": true,
+      "report": "register_checks.json",
+      "serialization_cases": 2051,
+      "forbidden_scalar_operations": 0,
+      "wide_radius_bits": [
+        40,
+        257
+      ],
+      "scope": "opaque scalar geometry/index kernels and bounded-integer serialization; not full LP runtime"
+    },
+    "independent_scalar_control": {
+      "passed": true,
+      "report": "scalar_control_audit.json",
+      "root_rerun": true
+    },
+    "submodular_certificate": {
+      "passed": true,
+      "root_rerun": true,
+      "cases": 11,
+      "reply_checks": 200,
+      "greedy_bases": 1040,
+      "full_regret_run_iterations": 1024,
+      "oracle_complexity": "O(N^2 EO)",
+      "general_history_oracle_bound_proved": false,
+      "bounded_accepted_price_search_proved": false
+    },
+    "cached_original_certificates": {
+      "passed": true,
+      "root_independent_rerun_matches_saved_json": true,
+      "old_ray_zero_exits": 4,
+      "independent_two_row_cases": 2187,
+      "mixed_trace_prices": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          59,
+          58,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "mixed_trace_precision": "Stage16 stable-basis reduced precision; the same L=59 input is already exact at the original-paper cutoff 640006."
+    },
+    "six_type_prefix": {
+      "passed": true,
+      "root_actual_lp_replay_matches_saved_json": true,
+      "completed_quotes": 13,
+      "old_five_type_prefix_matching_quotes": 11,
+      "quarter_potential_checks": 13,
+      "true_circuit_reply_checks": 52,
+      "unfinished_quote_number": 14,
+      "decision": null,
+      "status": "research_budget_stopped_before_next_quote",
+      "certificate_first_solver_exits_at_zero": true
+    },
+    "parameter_search": {
+      "record_recomputation_passed": true,
+      "new_certified_constants_adopted": false,
+      "global_numerical_optimum_claim": false
+    },
+    "lean": {
+      "kernel_replay_passed": true,
+      "local_modules": 17,
+      "public_theorems": 200,
+      "new_public_theorems": 49,
+      "new_modules": 4,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "source_hashes_matched": true,
+      "full_library_build": "passed",
+      "full_library_build_jobs": 3427,
+      "complete_projected_regret_formalized": false,
+      "complete_lp_runtime_formalized": false
+    }
+  },
+  "sha256": {
+    "README.md": "05a3e2b5ded128cb931067c9ba763b216aaf85a123872ea6860ea5b74d528970",
+    "lean/LPBounds.lean": "bfc31288f17089eafceb919a13f0bb306deea76a85380295b2f62213883e8385",
+    "lean/LPBounds/Stage19.lean": "768b8c62472b0b51b7ce19a7c561a54837c7d61e2765492fca62995d7659f673",
+    "lean/LPBounds/Stage19Rows.lean": "59a27505707bb81ac92ba8af4a8d2fecf0815a78809b33e3be309e5758883611",
+    "lean/LPBounds/Stage19Scalar.lean": "78ce0e505d020dadb670cd0e603a6fd92a730e8b9405b08c4ee085b17adbf828",
+    "lean/LPBounds/Stage19Submodular.lean": "c914ab9fd3018dc981794cf4dcf549173a05d69c009404945ee3104cd5b975ba",
+    "research/stage19/.gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+    "research/stage19/README.md": "c8dcef1723cf8dc8b3d3c8700dd97a4f9bd2efbd14b59d2697a7747d11dd13c6",
+    "research/stage19/certificate_histories.json": "81100df9007a9a845b22a3c138f5d45b95378ea495d960388144abadf7b75bfb",
+    "research/stage19/certificate_histories.md": "cdc12b00a8844cc4ad32f304807f9b8918a20b852c3793123feba6aaee7f46a6",
+    "research/stage19/certificate_histories.py": "95529be470b5727598746c08e2b6a0e961cdd64081c7e0f5ad9acff3d85aa6cc",
+    "research/stage19/certificate_histories_cap6.py": "c200778f30fb4e2bb35f2f6549e95aa6e989cf979828a2379d901b4b2ea6c958",
+    "research/stage19/certificate_histories_cap6_trace.json": "8556b8d8312c28f321d37c21ff91cff741491174e5d727717cac4d8724eb2204",
+    "research/stage19/certificate_histories_cap6_trace.log": "27eb7f1595779cf89c109582524072b4e7003264e69b76fb462ea6fb6b02002d",
+    "research/stage19/general_selector.md": "d4f2394cf6cc19189f8379d39252c2e355cb6276c50099436be7d8f38449a792",
+    "research/stage19/lean_notes.md": "4c8fb5714f5d1b06faf398a6e7131f4852ad0683787d53058fb9d94444370c2d",
+    "research/stage19/lean_verification.json": "74e5c4bf099d40e557eb6282ae50e9bd989e6ab82aaa2aa56338c0779c1e720e",
+    "research/stage19/parameter_frontier.json": "bfe0e4e67656615867d59957ef644a5f16c52f4b6b0bc53110689838220aab60",
+    "research/stage19/parameter_frontier.py": "305ce4e42a108bf53a52facfd4c1421acca403781025b57e6b8cee50fd6338aa",
+    "research/stage19/register_checks.json": "ddee7a6bf36e3d0d4d7d909afd4cce16b348173f3b5fbc41e767afd9124407fb",
+    "research/stage19/register_index.py": "2bd18238d9915029f2498227b6bf2bf353ae6104f7ed556f33440e416dade4ea",
+    "research/stage19/register_ledger.md": "565c60600e6f081ce6c329e531ac69920f3a65a287b8cbc06b2dadff79590365",
+    "research/stage19/scalar_control_audit.json": "6d44f1c0f0a43863e1f1494cf5f1a46b325db621449a1fd8ac4c0074552e7c19",
+    "research/stage19/scalar_control_audit.py": "6c56393fabacb80e6953b9bb9775b81285643ec1f5ec3b5303931b1da59f486b",
+    "research/stage19/submodular_certificate.py": "3bb1e43aefab1cafec67675845c373cd2cf0aca4417cb0b906dd63c0944c493c",
+    "research/stage19/submodular_certificate_checks.json": "a4b77504fea7170f6f8dc45f7691445a632d484f423e786fa20452fdb11f8064"
+  }
+}

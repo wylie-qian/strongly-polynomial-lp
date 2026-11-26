@@ -1,0 +1,461 @@
+{
+  "accepted_pair_retention_bound": "9/16",
+  "cases": [
+    {
+      "all_feedback_checks": 16,
+      "all_subset_checks": 16,
+      "anchored_witness_direction": [
+        1,
+        []
+      ],
+      "average_gradient": [
+        "1/2",
+        "0",
+        "-1/2",
+        "0"
+      ],
+      "average_lovasz": "1/64",
+      "candidate_counts": [
+        1,
+        1
+      ],
+      "dimension": 4,
+      "exact_minimum_direction": "0",
+      "iterations": 2,
+      "lower_bound": "-1/2",
+      "max_iterations": 1024,
+      "name": "tied singleton pools: dual mixture",
+      "oracle_calls": 11,
+      "price": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "queried_upper_bound": "0",
+      "regret_gap_bound": "513/16",
+      "result": "certified",
+      "verified_greedy_bases": 2,
+      "witness_mask": 0,
+      "worst_pair_retention": "0"
+    },
+    {
+      "all_feedback_checks": 16,
+      "all_subset_checks": 16,
+      "anchored_witness_direction": [
+        1,
+        []
+      ],
+      "average_gradient": [
+        "1/1024",
+        "0",
+        "-1/1024",
+        "0"
+      ],
+      "average_lovasz": "1023/32768",
+      "candidate_counts": [
+        1,
+        1
+      ],
+      "dimension": 4,
+      "exact_minimum_direction": "0",
+      "iterations": 1024,
+      "lower_bound": "-1/1024",
+      "max_iterations": 1024,
+      "name": "tied singleton pools: full regret check",
+      "oracle_calls": 5121,
+      "price": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "queried_upper_bound": "0",
+      "regret_gap_bound": "1/8",
+      "result": "certified",
+      "verified_greedy_bases": 1024,
+      "witness_mask": 0,
+      "worst_pair_retention": "0"
+    },
+    {
+      "all_feedback_checks": 8,
+      "all_subset_checks": 8,
+      "anchored_witness_direction": [
+        1,
+        []
+      ],
+      "average_gradient": [
+        "22/63",
+        "-1/7",
+        "-13/63"
+      ],
+      "average_lovasz": "283/254016",
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "dimension": 3,
+      "exact_minimum_direction": "0",
+      "iterations": 2,
+      "lower_bound": "-22/63",
+      "max_iterations": 768,
+      "name": "history pool n=3: optimum",
+      "oracle_calls": 9,
+      "price": [
+        0,
+        0,
+        -2
+      ],
+      "queried_upper_bound": "0",
+      "regret_gap_bound": "385/16",
+      "result": "certified",
+      "verified_greedy_bases": 2,
+      "witness_mask": 0,
+      "worst_pair_retention": "13/63"
+    },
+    {
+      "all_feedback_checks": 8,
+      "all_subset_checks": 8,
+      "anchored_witness_direction": [
+        -1,
+        [
+          2
+        ]
+      ],
+      "average_gradient": [
+        "10/63",
+        "-20/63",
+        "10/63"
+      ],
+      "average_lovasz": "0",
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "dimension": 3,
+      "exact_minimum_direction": "-10/63",
+      "iterations": 1,
+      "lower_bound": "-20/63",
+      "max_iterations": 768,
+      "name": "history pool n=3: nonoptimal accepted",
+      "oracle_calls": 5,
+      "price": [
+        0,
+        0,
+        -1
+      ],
+      "queried_upper_bound": "-10/63",
+      "regret_gap_bound": "769/16",
+      "result": "certified",
+      "verified_greedy_bases": 1,
+      "witness_mask": 3,
+      "worst_pair_retention": "20/63"
+    },
+    {
+      "all_feedback_checks": 8,
+      "all_subset_checks": 8,
+      "anchored_witness_direction": [
+        -1,
+        [
+          2
+        ]
+      ],
+      "average_gradient": [
+        "-1/7",
+        "-6/7",
+        "1"
+      ],
+      "average_lovasz": "0",
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "dimension": 3,
+      "exact_minimum_direction": "-1",
+      "iterations": 1,
+      "lower_bound": "-1",
+      "max_iterations": 768,
+      "name": "history pool n=3: poor proposal",
+      "oracle_calls": 5,
+      "price": [
+        0,
+        -2,
+        0
+      ],
+      "queried_upper_bound": "-1",
+      "regret_gap_bound": "769/16",
+      "result": "descent",
+      "verified_greedy_bases": 1,
+      "witness_mask": 3,
+      "worst_pair_retention": "1"
+    },
+    {
+      "all_feedback_checks": 16,
+      "all_subset_checks": 16,
+      "anchored_witness_direction": [
+        1,
+        []
+      ],
+      "average_gradient": [
+        "1/6",
+        "-4/21",
+        "-1/21",
+        "1/14"
+      ],
+      "average_lovasz": "3/784",
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "dimension": 4,
+      "exact_minimum_direction": "0",
+      "iterations": 2,
+      "lower_bound": "-5/21",
+      "max_iterations": 1024,
+      "name": "history pool n=4: optimum",
+      "oracle_calls": 11,
+      "price": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "queried_upper_bound": "0",
+      "regret_gap_bound": "513/16",
+      "result": "certified",
+      "verified_greedy_bases": 2,
+      "witness_mask": 0,
+      "worst_pair_retention": "8/63"
+    },
+    {
+      "all_feedback_checks": 16,
+      "all_subset_checks": 16,
+      "anchored_witness_direction": [
+        -1,
+        [
+          1
+        ]
+      ],
+      "average_gradient": [
+        "-1/42",
+        "3/14",
+        "-1/14",
+        "-5/42"
+      ],
+      "average_lovasz": "1/336",
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "dimension": 4,
+      "exact_minimum_direction": "-1/7",
+      "iterations": 2,
+      "lower_bound": "-3/14",
+      "max_iterations": 1024,
+      "name": "history pool n=4: nonoptimal accepted",
+      "oracle_calls": 11,
+      "price": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "queried_upper_bound": "-1/7",
+      "regret_gap_bound": "513/16",
+      "result": "certified",
+      "verified_greedy_bases": 2,
+      "witness_mask": 13,
+      "worst_pair_retention": "17/63"
+    },
+    {
+      "all_feedback_checks": 16,
+      "all_subset_checks": 16,
+      "anchored_witness_direction": [
+        -1,
+        [
+          2,
+          3
+        ]
+      ],
+      "average_gradient": [
+        "-4/21",
+        "-17/21",
+        "4/7",
+        "3/7"
+      ],
+      "average_lovasz": "0",
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "dimension": 4,
+      "exact_minimum_direction": "-1",
+      "iterations": 1,
+      "lower_bound": "-1",
+      "max_iterations": 1024,
+      "name": "history pool n=4: poor proposal",
+      "oracle_calls": 6,
+      "price": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "queried_upper_bound": "-1",
+      "regret_gap_bound": "1025/16",
+      "result": "descent",
+      "verified_greedy_bases": 1,
+      "witness_mask": 3,
+      "worst_pair_retention": "1"
+    },
+    {
+      "all_feedback_checks": 32,
+      "all_subset_checks": 32,
+      "anchored_witness_direction": [
+        1,
+        []
+      ],
+      "average_gradient": [
+        "25/102",
+        "-141/629",
+        "-143/1887",
+        "28/629",
+        "13/1258"
+      ],
+      "average_lovasz": "1093/342176",
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "dimension": 5,
+      "exact_minimum_direction": "0",
+      "iterations": 2,
+      "lower_bound": "-566/1887",
+      "max_iterations": 1280,
+      "name": "history pool n=5: optimum",
+      "oracle_calls": 13,
+      "price": [
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "queried_upper_bound": "0",
+      "regret_gap_bound": "641/16",
+      "result": "certified",
+      "verified_greedy_bases": 2,
+      "witness_mask": 0,
+      "worst_pair_retention": "16/153"
+    },
+    {
+      "all_feedback_checks": 32,
+      "all_subset_checks": 32,
+      "anchored_witness_direction": [
+        -1,
+        [
+          1
+        ]
+      ],
+      "average_gradient": [
+        "7/102",
+        "25/102",
+        "-19/222",
+        "-166/1887",
+        "-529/3774"
+      ],
+      "average_lovasz": "64/32079",
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "dimension": 5,
+      "exact_minimum_direction": "-3/17",
+      "iterations": 2,
+      "lower_bound": "-16/51",
+      "max_iterations": 1280,
+      "name": "history pool n=5: nonoptimal accepted",
+      "oracle_calls": 13,
+      "price": [
+        0,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "queried_upper_bound": "-3/17",
+      "regret_gap_bound": "641/16",
+      "result": "certified",
+      "verified_greedy_bases": 2,
+      "witness_mask": 29,
+      "worst_pair_retention": "43/153"
+    },
+    {
+      "all_feedback_checks": 32,
+      "all_subset_checks": 32,
+      "anchored_witness_direction": [
+        -1,
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "average_gradient": [
+        "-8/51",
+        "-43/51",
+        "16/37",
+        "12/37",
+        "9/37"
+      ],
+      "average_lovasz": "0",
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "dimension": 5,
+      "exact_minimum_direction": "-1",
+      "iterations": 1,
+      "lower_bound": "-1",
+      "max_iterations": 1280,
+      "name": "history pool n=5: poor proposal",
+      "oracle_calls": 7,
+      "price": [
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "queried_upper_bound": "-1",
+      "regret_gap_bound": "1281/16",
+      "result": "descent",
+      "verified_greedy_bases": 1,
+      "witness_mask": 3,
+      "worst_pair_retention": "1"
+    }
+  ],
+  "declined_proposal_descent": "f(S) < -3/8",
+  "duality_gap_at_limit": "1/8",
+  "max_iterations": "256*n",
+  "randomized": false,
+  "scope": "conditional deterministic O(n^2 EO) price certificate or strong unit descent; no general-history EO bound",
+  "step_size": "1/32",
+  "total_feedback_checks": 200,
+  "total_verified_greedy_bases": 1040,
+  "unit_descent_obstruction": {
+    "cold_unit_energy_difference": -1,
+    "energy": "F(0,p)=abs(H-p)",
+    "negative_word": [
+      0,
+      -1099511627776
+    ],
+    "one_candidate_each_side": true,
+    "positive_word": [
+      0,
+      1099511627776
+    ],
+    "scope": "blocks a step-count claim for repeated unit descent, not other price-generation methods",
+    "unit_steps_from_zero_to_minimum": 1099511627776
+  }
+}

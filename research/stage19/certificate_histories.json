@@ -1,0 +1,463 @@
+{
+  "stage18_early_exits": [
+    {
+      "lengths": [
+        8,
+        20
+      ],
+      "dimension": 5,
+      "price": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "exit_before_any_nonzero_quote": true,
+      "certificate_kind": "one_cached_original_row",
+      "source": "original cofactor numerators retained before rounding",
+      "candidate_checks": 1,
+      "positive_support": [
+        0,
+        2
+      ],
+      "witness_dyadic_logs": [
+        0,
+        null,
+        -8,
+        null,
+        null
+      ],
+      "original_orthogonality_verified": true,
+      "calibration_restarts": 1
+    },
+    {
+      "lengths": [
+        8,
+        1000
+      ],
+      "dimension": 5,
+      "price": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "exit_before_any_nonzero_quote": true,
+      "certificate_kind": "one_cached_original_row",
+      "source": "original cofactor numerators retained before rounding",
+      "candidate_checks": 1,
+      "positive_support": [
+        0,
+        2
+      ],
+      "witness_dyadic_logs": [
+        0,
+        null,
+        -8,
+        null,
+        null
+      ],
+      "original_orthogonality_verified": true,
+      "calibration_restarts": 1
+    },
+    {
+      "lengths": [
+        8,
+        8,
+        32
+      ],
+      "dimension": 7,
+      "price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "exit_before_any_nonzero_quote": true,
+      "certificate_kind": "one_cached_original_row",
+      "source": "original cofactor numerators retained before rounding",
+      "candidate_checks": 1,
+      "positive_support": [
+        0,
+        3
+      ],
+      "witness_dyadic_logs": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null,
+        null
+      ],
+      "original_orthogonality_verified": true,
+      "calibration_restarts": 1
+    },
+    {
+      "lengths": [
+        8,
+        12,
+        40
+      ],
+      "dimension": 7,
+      "price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "exit_before_any_nonzero_quote": true,
+      "certificate_kind": "one_cached_original_row",
+      "source": "original cofactor numerators retained before rounding",
+      "candidate_checks": 1,
+      "positive_support": [
+        0,
+        3
+      ],
+      "witness_dyadic_logs": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null,
+        null
+      ],
+      "original_orthogonality_verified": true,
+      "calibration_restarts": 1
+    }
+  ],
+  "interval_checks": {
+    "examples": [
+      {
+        "u": [
+          1,
+          -1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "target": 0,
+        "witness": [
+          "1",
+          "0"
+        ]
+      },
+      {
+        "u": [
+          1,
+          1
+        ],
+        "v": [
+          1,
+          -1
+        ],
+        "target": 0,
+        "witness": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "u": [
+          1,
+          -2
+        ],
+        "v": [
+          1,
+          -1
+        ],
+        "target": 0,
+        "witness": [
+          "1",
+          "0"
+        ]
+      },
+      {
+        "u": [
+          1,
+          1,
+          -1
+        ],
+        "v": [
+          0,
+          -1,
+          1
+        ],
+        "target": 0,
+        "witness": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "u": [
+          0,
+          1
+        ],
+        "v": [
+          0,
+          -1
+        ],
+        "target": 0,
+        "witness": null
+      },
+      {
+        "u": [
+          1,
+          -1,
+          0
+        ],
+        "v": [
+          0,
+          1,
+          -1
+        ],
+        "target": 0,
+        "witness": null
+      }
+    ],
+    "independent_active_constraint_cases": 2187
+  },
+  "mixed_sign_trace": {
+    "dimension": 8,
+    "rank": 4,
+    "base_G": [
+      [
+        "-1/128",
+        "-1/16",
+        "1/4096",
+        "1/512"
+      ],
+      [
+        "1/64",
+        "-1/64",
+        "-1/32",
+        "1/16"
+      ],
+      [
+        "1/16",
+        "1/128",
+        "-1/1024",
+        "-1/1024"
+      ],
+      [
+        "-1/64",
+        "1/8",
+        "1/64",
+        "-1/512"
+      ]
+    ],
+    "row_scale_exponents": [
+      0,
+      0,
+      59,
+      59
+    ],
+    "parameters": {
+      "n": 8,
+      "D": 7359,
+      "K": 49,
+      "q_bits": 65,
+      "type_radius_bits": 926240,
+      "P": 31,
+      "E": 39
+    },
+    "precision_scope": "Stage16 stable-basis reduced precision; the same L=59 input is already exact at the original-paper cutoff 640006.",
+    "original_paper_cutoff": 640006,
+    "maximum_within_row_log_width": 8,
+    "candidate_radius_used": false,
+    "prices": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        59,
+        58,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "calibration_restarts": 1,
+    "first_labels": [
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "second_labels": [
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "first_positive_slot_maxima": [
+      "13/6400",
+      "257/64125",
+      "1",
+      "1",
+      "4159/65536000",
+      "1/102400",
+      "577/131072000",
+      "259/1026000"
+    ],
+    "second_positive_slot_maxima": [
+      "1",
+      "85409/333750",
+      "1",
+      "1",
+      "60352609/983040000",
+      "1144639/16384000",
+      "256191/32768000",
+      "1428433/85440000"
+    ],
+    "same_positive_and_negative_identity_pivots": true,
+    "first_cached_one_or_two_row_exit": false,
+    "all_positive_row_pair_checks": 12,
+    "unit_and_inverse_rowmax_gain_supports": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "one_sided_elimination_can_start": false,
+    "initial_exact_diagonal_chart": false,
+    "initial_difference_rank": 2,
+    "second_exact_diagonal_chart": true,
+    "certified_original_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "strict_audit_witness_coefficients": [
+      {
+        "integer_coefficient": 1,
+        "binary_exponent": 0
+      },
+      {
+        "integer_coefficient": 2,
+        "binary_exponent": 0
+      },
+      {
+        "integer_coefficient": 4,
+        "binary_exponent": 59
+      },
+      {
+        "integer_coefficient": 8,
+        "binary_exponent": 59
+      }
+    ],
+    "strict_audit_witness_tail": [
+      "19/128",
+      "15/16",
+      "241/4096",
+      "55/512"
+    ],
+    "proxy_pairs": [
+      [
+        -69,
+        -69
+      ],
+      [
+        -68,
+        -68
+      ],
+      [
+        -66,
+        -66
+      ],
+      [
+        -65,
+        -65
+      ],
+      [
+        -63,
+        -63
+      ],
+      [
+        -62,
+        -62
+      ],
+      [
+        -12,
+        -12
+      ],
+      [
+        -9,
+        -9
+      ],
+      [
+        -7,
+        -7
+      ],
+      [
+        -6,
+        -6
+      ],
+      [
+        -5,
+        -5
+      ],
+      [
+        -4,
+        -4
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "visited_minor_restriction": "Every actually requested nonzero minor is dyadic; both prices keep the identity bases and terminal stability, so the specialized calibrator covers the entire stated trace.",
+    "scope": "The initial chart defeats the listed certificate filters, but cached row-max repricing restores an exact short chart. This is a proved row-width family, not a universal selector guarantee."
+  }
+}
