@@ -1,0 +1,71 @@
+[
+  {
+    "dimension": 3,
+    "radius": 2,
+    "quote": [
+      0,
+      0,
+      -1
+    ],
+    "objective_evaluations": 8,
+    "neighborhood_checks": 10,
+    "plus_cells": 5,
+    "minus_cells": 2
+  },
+  {
+    "dimension": 3,
+    "radius": 3,
+    "quote": [
+      0,
+      -1,
+      -1
+    ],
+    "objective_evaluations": 4,
+    "neighborhood_checks": 6,
+    "plus_cells": 4,
+    "minus_cells": 4
+  },
+  {
+    "dimension": 4,
+    "radius": 2,
+    "quote": [
+      0,
+      0,
+      -1,
+      -1
+    ],
+    "objective_evaluations": 8,
+    "neighborhood_checks": 10,
+    "plus_cells": 11,
+    "minus_cells": 8
+  },
+  {
+    "dimension": 4,
+    "radius": 3,
+    "quote": [
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "objective_evaluations": 14,
+    "neighborhood_checks": 20,
+    "plus_cells": 11,
+    "minus_cells": 8
+  },
+  {
+    "dimension": 5,
+    "radius": 2,
+    "quote": [
+      0,
+      0,
+      0,
+      -1,
+      -1
+    ],
+    "objective_evaluations": 8,
+    "neighborhood_checks": 10,
+    "plus_cells": 28,
+    "minus_cells": 16
+  }
+]

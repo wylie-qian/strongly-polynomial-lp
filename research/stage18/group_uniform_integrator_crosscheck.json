@@ -1,0 +1,209 @@
+{
+  "source": "Completed output of the original FixedTypeMarket integration run, captured before cancelling redundant remaining computation.",
+  "compared_rounds": 8,
+  "checks": [
+    {
+      "round": 1,
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "stable_counts_after": null,
+      "matched_reference": true
+    },
+    {
+      "round": 2,
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "stable_counts_after": [
+        10208,
+        6048
+      ],
+      "matched_reference": true
+    },
+    {
+      "round": 3,
+      "physical_price": [
+        0,
+        10,
+        10,
+        -29,
+        -29,
+        -29,
+        -29
+      ],
+      "labels": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "stable_counts_after": null,
+      "matched_reference": true
+    },
+    {
+      "round": 4,
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "stable_counts_after": [
+        867680,
+        1208928
+      ],
+      "matched_reference": true
+    },
+    {
+      "round": 5,
+      "physical_price": [
+        0,
+        10,
+        10,
+        -23,
+        -23,
+        -23,
+        -23
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "stable_counts_after": null,
+      "matched_reference": true
+    },
+    {
+      "round": 6,
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "stable_counts_after": [
+        141383008,
+        124077408
+      ],
+      "matched_reference": true
+    },
+    {
+      "round": 7,
+      "physical_price": [
+        0,
+        9,
+        9,
+        -20,
+        -20,
+        -20,
+        -20
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "stable_counts_after": [
+        64384080,
+        65660000
+      ],
+      "matched_reference": true
+    },
+    {
+      "round": 8,
+      "physical_price": [
+        0,
+        4,
+        26,
+        -5,
+        -5,
+        -5,
+        -27
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "stable_counts_after": [
+        48555804,
+        14835450
+      ],
+      "matched_reference": true
+    }
+  ],
+  "pricing_optimality": "Both pricing engines exhaust all up/down subset neighbors on the final unit grid and break ties lexicographically. The reference integral uses support cells; the range-index integral uses a different history partition. They share lower-level integer lattice moment helpers for singleton classes.",
+  "weighted_potential_quarter_checks": 10,
+  "complete_reference_trace": "group_uniform_trace_7d_reference.json",
+  "scope": "No claim that the slow range-index implementation completed rounds 9 through 11."
+}

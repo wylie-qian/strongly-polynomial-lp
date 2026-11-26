@@ -1,0 +1,13 @@
+{
+  "group_max_compatibility_checks": 36864,
+  "physical_dimension": 5,
+  "virtual_dimension_after_first_refinement": 3,
+  "uniform_virtual_counts_after_restart": [
+    36,
+    36
+  ],
+  "mixed_replies_filtered_before_restart": false,
+  "refinement_count_checked": 2,
+  "single_coordinate_cases": 2,
+  "scope": "The compatibility lemma is exact for every tested tie and absence; the tests do not assert bounded type count for arbitrary LPs."
+}

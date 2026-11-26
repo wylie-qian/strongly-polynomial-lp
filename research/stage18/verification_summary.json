@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-27",
+  "base_commit": "d78e79c097f386dd18c5b2c1b57f0d62c1fb61fa",
+  "general_bound_changed": false,
+  "general_bound_ceiling": "185.86",
+  "restricted_uniform_quotient_bounds": {
+    "four_types": "N^29",
+    "five_types": "N^30",
+    "six_types": "N^34"
+  },
+  "uniform_quotient_per_round_pricing": {
+    "four_types": "N^20",
+    "five_types": "N^24"
+  },
+  "uniform_quotient_total_quotes": "N^6 under a fixed type cap throughout the reduction",
+  "physical_uniform_four_type_bound": "N^33",
+  "physical_uniform_four_type_price_certification": "N^22",
+  "new_public_theorems": 40,
+  "kernel_replayed_local_modules": 13,
+  "audited_public_theorems": 151,
+  "full_library_build": "passed",
+  "full_library_build_jobs": 2858,
+  "lean_source_hashes_match": true,
+  "relative_report_links_exist": true,
+  "old_market_real_trace_rounds": 22,
+  "old_market_consecutive_four_type_quotes": 19,
+  "new_market_real_trace_rounds_to_six_types": 11,
+  "new_market_type_cap_five_result": "generic_fallback_required; target undecided by the market; original ray certificate available",
+  "test_data": {
+    "four_type_checks.json": {
+      "seed": 1804,
+      "value_and_count_checks": 84,
+      "split_reply_checks": 84,
+      "full_quote_checks": 2,
+      "max_types_observed": 6,
+      "max_cells": 70,
+      "anchor_only_checks": 2
+    },
+    "group_uniform_checks.json": {
+      "group_max_compatibility_checks": 36864,
+      "physical_dimension": 5,
+      "virtual_dimension_after_first_refinement": 3,
+      "uniform_virtual_counts_after_restart": [
+        36,
+        36
+      ],
+      "mixed_replies_filtered_before_restart": false,
+      "refinement_count_checked": 2,
+      "single_coordinate_cases": 2,
+      "scope": "The compatibility lemma is exact for every tested tie and absence; the tests do not assert bounded type count for arbitrary LPs."
+    },
+    "four_type_real_quote_check.json": {
+      "round": 4,
+      "price": [
+        0,
+        12,
+        1,
+        -13,
+        -40
+      ],
+      "counts_before": [
+        19118110,
+        42478666
+      ],
+      "counts_after": [
+        6573750,
+        27106890
+      ],
+      "unit_neighbors_checked": 30,
+      "criterion": "exact L-natural optimality including lexicographic ties",
+      "independent_history_decomposition_agreement": true,
+      "shared_low_level_difference_zone_moments": true,
+      "seconds": 59.648777
+    }
+  },
+  "scope": "Paper arithmetic/short-bit budget inherited from stage17; fixed type caps are hypotheses. Lean proves witness, progress, certificate and explicit-budget implications, not complete LP code runtime. Reference integration traces validate prices, not the fixed-index complexity bound.",
+  "sha256": {
+    "lean/LPBounds/GroupRestart.lean": "304a874cddf79d850be2cbee659e31409ace8fa8154090d004f19edb68d63f62",
+    "lean/LPBounds/HistoryClassCertificate.lean": "b6032f64ae1ac5abaa28583d0004de6310e0b100883579deb22da2f63c6e890d",
+    "lean/LPBounds/Stage18.lean": "d78ff3337c9237c87404f07d37644c325568b2e44a892e1c373a1e250424c5f8",
+    "research/stage18/.gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+    "research/stage18/README.md": "8acf0863346a846990dcb5bf675a0ec3d56aff86c2160cb106a3ae3a359c39da",
+    "research/stage18/check_fixed_type_quote.py": "5f43363e44970435d858c0d9bc230eb14a13bc9a1887049f349aa8f8cc0864a2",
+    "research/stage18/fixed_type_pricing.md": "c49921879c87949456aacb07780d1bec33bc5ac0c0a91f1f481b91754b1f963b",
+    "research/stage18/four_type_checks.json": "2d38a6067ecb820c1c8860653a60b6d50ae62892220a65ed34a7d45038f59dd5",
+    "research/stage18/four_type_market.py": "670b95c44ec70f38ba594443d72726ad1e992362ea2bbe4531e36c61a4f026b5",
+    "research/stage18/four_type_real_quote_check.json": "34a5b34c72a41c4defeb9112bff8ee634fa48f7e561de7f1b97db7269f59d545",
+    "research/stage18/group_uniform.md": "ea168f5f7544034d88efaac744a6853c212f84e4a221c39d997eb3c073734344",
+    "research/stage18/group_uniform.py": "d4a9b1060e85e35f3313f4c42161c56eb6f38401790345519df3f662947a461f",
+    "research/stage18/group_uniform_checks.json": "c1f38d40827dfe2526ac7f5b283f81ce37c665e64e1849a5fb5f7f8b4e5ea22b",
+    "research/stage18/group_uniform_integrator_crosscheck.json": "9599872c2d88cb9af2f3150a430462ba373f05f4362ae06c4463160e9aa1666c",
+    "research/stage18/group_uniform_trace.py": "cc5346408a454b2d49d5d46932de9b9bfa8b5ae37e9580f11e98ae91c222b02f",
+    "research/stage18/group_uniform_trace_7d_reference.json": "4655ec64b5059bc763e75d93b78bf3292406206c715d999a916f1d8749761dd9",
+    "research/stage18/group_uniform_trace_notes.md": "0c66cc7fe20a64be5e713572365d41a2e15bc82a162bdfdbcd198358a37573e6",
+    "research/stage18/higher_types.json": "08035021e76046653a83b0972a56825e3f052acd41382f4204a19a2c9efad1f7",
+    "research/stage18/lean_notes.md": "4aebdc060888be25f6ec29965107910e55b20aa4146b76003deabef58cd8afae",
+    "research/stage18/lean_verification.json": "f79004eb795ffd853230e3f22a494e9daa23b81e22226bf0154cb62a74e36bf7",
+    "research/stage18/long_history.py": "b14e8e7d0a436660ff7a6411acf72e337934266b3ec97f90a00f23c7f8211483",
+    "research/stage18/long_history_4096.json": "3e214cba7d3253f43651a2cded31460b37a78e26a824bf1088dfb92089cfcb6f",
+    "research/stage18/long_history_64.json": "884230936b72718522e9d2f2b48a5f4a222ae53a4413122de474a894ff7e1fb0",
+    "research/stage18/long_history_notes.md": "2beff4f2012597e846d85a38ba7ae098929b81e94cc347154abf8e43d690e8a3",
+    "research/stage18/pricing_regression.json": "2c926dc60bbd912438dc8b49c44aac74de7e9f6830fc0f2dad9a853f457e9e2e",
+    "research/stage18/selector_checks.json": "b9eee1b403004bdd454c08205332acf88697fbd9103f30bdb392334e831ae1da",
+    "research/stage18/selector_checks.py": "c1f866ce4db5a035291e5eec725e7c0c40db5fde0b9362f15632e41a8b3907ab",
+    "research/stage18/selector_theory.md": "0c3e5cdf5cdebb3e9ea5d5349266bb854a1db1d53d5461538e08d7df72a7197a",
+    "research/stage18/stationary_four_type.json": "79308130a6e32589452e0cba349c29732c66dd4aead885fd197b5d483754c18d"
+  }
+}

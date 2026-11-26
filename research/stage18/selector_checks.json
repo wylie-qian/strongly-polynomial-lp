@@ -1,0 +1,179 @@
+{
+  "four_type_real_prefix": {
+    "cache_proposal_before_first_graph_query": {
+      "price": [
+        0,
+        12,
+        -8,
+        -8,
+        -8
+      ],
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidate_counts": [
+        19118110,
+        42478666
+      ],
+      "objective": 51591414695561336,
+      "unit_directions_checked": 30,
+      "minimum_delta": -614593055649404,
+      "minimum_delta_over_pairs": "-153648263912351/203027952310315",
+      "witness_direction": {
+        "sign": -1,
+        "group_indices": [
+          2,
+          3
+        ],
+        "physical_coordinates": [
+          3,
+          4
+        ]
+      },
+      "allowed_slack": "1/2",
+      "accepted": false,
+      "guaranteed_pair_retention_if_accepted": "9/16"
+    },
+    "canonical_price_on_same_history": {
+      "price": [
+        0,
+        12,
+        1,
+        -13,
+        -40
+      ],
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidate_counts": [
+        19118110,
+        42478666
+      ],
+      "objective": 37798950766943020,
+      "unit_directions_checked": 30,
+      "minimum_delta": 0,
+      "minimum_delta_over_pairs": "0",
+      "witness_direction": {
+        "sign": 0,
+        "group_indices": [],
+        "physical_coordinates": []
+      },
+      "allowed_slack": "1/2",
+      "accepted": true,
+      "guaranteed_pair_retention_if_accepted": "9/16"
+    },
+    "nonoptimal_price_accepted": {
+      "price": [
+        0,
+        13,
+        1,
+        -13,
+        -40
+      ],
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidate_counts": [
+        19118110,
+        42478666
+      ],
+      "objective": 37826558803316640,
+      "unit_directions_checked": 30,
+      "minimum_delta": -27608036373620,
+      "minimum_delta_over_pairs": "-1380401818681/40605590462063",
+      "witness_direction": {
+        "sign": -1,
+        "group_indices": [
+          0
+        ],
+        "physical_coordinates": [
+          1
+        ]
+      },
+      "allowed_slack": "1/2",
+      "accepted": true,
+      "guaranteed_pair_retention_if_accepted": "9/16"
+    },
+    "cache_proposal_at_fixed_point": {
+      "price": [
+        0,
+        12,
+        -8,
+        -8,
+        -8
+      ],
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidate_counts": [
+        19118110,
+        29679663
+      ],
+      "objective": 38433715966340163,
+      "unit_directions_checked": 30,
+      "minimum_delta": -567419061996930,
+      "minimum_delta_over_pairs": "-1",
+      "witness_direction": {
+        "sign": -1,
+        "group_indices": [
+          3
+        ],
+        "physical_coordinates": [
+          4
+        ]
+      },
+      "allowed_slack": "1/2",
+      "accepted": false,
+      "guaranteed_pair_retention_if_accepted": "9/16"
+    },
+    "scope": "Actual cold LP labels, with declared demand radius 64 as in long_history_64.json."
+  },
+  "all_replies_including_class_splits": {
+    "certificate": {
+      "price": [
+        0,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "class_sizes": [
+        1,
+        3
+      ],
+      "candidate_counts": [
+        297,
+        699
+      ],
+      "objective": 336156,
+      "unit_directions_checked": 6,
+      "minimum_delta": 0,
+      "minimum_delta_over_pairs": "0",
+      "witness_direction": {
+        "sign": 0,
+        "group_indices": [],
+        "physical_coordinates": []
+      },
+      "allowed_slack": "1/2",
+      "accepted": true,
+      "guaranteed_pair_retention_if_accepted": "9/16"
+    },
+    "reply_checks": 32,
+    "old_class_split_reply_checks": 24,
+    "worst_retention": "1204/7689",
+    "same_class_self_loop_spread": "5"
+  },
+  "algorithmic_scope": "An acceptance certificate for a supplied price; not a universal polynomial-time price generator."
+}

@@ -1,0 +1,934 @@
+{
+  "dimension": 5,
+  "rank": 2,
+  "declared_radius": 4096,
+  "lengths": [
+    8,
+    1000
+  ],
+  "cutoff": 250006,
+  "restarts": 1,
+  "rounds": [
+    {
+      "round": 1,
+      "price": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 1,
+      "history_types_after": 2,
+      "candidate_counts_before": [
+        4503599627370496,
+        4503599627370496
+      ],
+      "candidate_counts_after": [
+        1336765633789952,
+        3166146748477440
+      ],
+      "pair_retention": "246357880817984744445/1180591620717411303424",
+      "seconds": 0.0061
+    },
+    {
+      "round": 2,
+      "price": [
+        0,
+        707,
+        -1210,
+        -1210,
+        -1210
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "history_types_before": 2,
+      "history_types_after": 3,
+      "candidate_counts_before": [
+        1336765633789952,
+        3166146748477440
+      ],
+      "candidate_counts_after": [
+        567152745149636,
+        1822107177371650
+      ],
+      "pair_retention": "1987332860775357715908527345/8139223394039309277063020544",
+      "seconds": 0.0663
+    },
+    {
+      "round": 3,
+      "price": [
+        0,
+        437,
+        -411,
+        -411,
+        -1724
+      ],
+      "labels": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        2,
+        1,
+        5,
+        8,
+        9
+      ],
+      "history_types_before": 3,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        567152745149636,
+        1822107177371650
+      ],
+      "candidate_counts_after": [
+        280406086858169,
+        920726664004091
+      ],
+      "pair_retention": "258177360919363325819552769379/1033413087603186012272434219400",
+      "seconds": 39.8745
+    },
+    {
+      "round": 4,
+      "price": [
+        0,
+        1326,
+        548,
+        -291,
+        -2017
+      ],
+      "labels": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        3,
+        7,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        280406086858169,
+        920726664004091
+      ],
+      "candidate_counts_after": [
+        93263265685528,
+        614080942216510
+      ],
+      "pair_retention": "57271194066357739660949667280/258177360919363325819552769379",
+      "seconds": 28.8945,
+      "objective_evaluations": 584,
+      "neighborhood_checks": 782,
+      "plus_cells": 20,
+      "minus_cells": 65
+    },
+    {
+      "round": 5,
+      "price": [
+        0,
+        947,
+        -98,
+        -231,
+        -2735
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        93263265685528,
+        614080942216510
+      ],
+      "candidate_counts_after": [
+        35314528507995,
+        381049316366144
+      ],
+      "pair_retention": "168207211822052475093141516/715889925829471745761870841",
+      "seconds": 47.4012,
+      "objective_evaluations": 592,
+      "neighborhood_checks": 778,
+      "plus_cells": 32,
+      "minus_cells": 95
+    },
+    {
+      "round": 6,
+      "price": [
+        0,
+        1134,
+        405,
+        191,
+        -2971
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        35314528507995,
+        381049316366144
+      ],
+      "candidate_counts_after": [
+        17218698658243,
+        194975770081742
+      ],
+      "pair_retention": "1678614515348193318916049653/6728288472882099003725660640",
+      "seconds": 67.7357,
+      "objective_evaluations": 609,
+      "neighborhood_checks": 832,
+      "plus_cells": 36,
+      "minus_cells": 125
+    },
+    {
+      "round": 7,
+      "price": [
+        0,
+        1264,
+        144,
+        199,
+        -3376
+      ],
+      "labels": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        3,
+        7,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        17218698658243,
+        194975770081742
+      ],
+      "candidate_counts_after": [
+        6872909166700,
+        117032018812783
+      ],
+      "pair_retention": "402175217447891565918963050/1678614515348193318916049653",
+      "seconds": 41.7727,
+      "objective_evaluations": 514,
+      "neighborhood_checks": 668,
+      "plus_cells": 56,
+      "minus_cells": 176
+    },
+    {
+      "round": 8,
+      "price": [
+        0,
+        1402,
+        -33,
+        414,
+        -3605
+      ],
+      "labels": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        2,
+        1,
+        5,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        6872909166700,
+        117032018812783
+      ],
+      "candidate_counts_after": [
+        3124040994741,
+        63536783333389
+      ],
+      "pair_retention": "198491515807483961398707249/804350434895783131837926100",
+      "seconds": 33.6129,
+      "objective_evaluations": 591,
+      "neighborhood_checks": 766,
+      "plus_cells": 52,
+      "minus_cells": 175
+    },
+    {
+      "round": 9,
+      "price": [
+        0,
+        1786,
+        118,
+        757,
+        -3700
+      ],
+      "labels": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        3,
+        7,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        3124040994741,
+        63536783333389
+      ],
+      "candidate_counts_after": [
+        1344316983272,
+        35503822178709
+      ],
+      "pair_retention": "15909463708635869782518616/66163838602494653799569083",
+      "seconds": 29.9091,
+      "objective_evaluations": 614,
+      "neighborhood_checks": 818,
+      "plus_cells": 50,
+      "minus_cells": 167
+    },
+    {
+      "round": 10,
+      "price": [
+        0,
+        1898,
+        33,
+        894,
+        -3845
+      ],
+      "labels": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        3,
+        7,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        1344316983272,
+        35503822178709
+      ],
+      "candidate_counts_after": [
+        487379854592,
+        22436006533227
+      ],
+      "pair_retention": "455619066741222386522016/1988682963579483722814827",
+      "seconds": 31.9058,
+      "objective_evaluations": 586,
+      "neighborhood_checks": 758,
+      "plus_cells": 54,
+      "minus_cells": 184
+    },
+    {
+      "round": 11,
+      "price": [
+        0,
+        1860,
+        -8,
+        868,
+        -3946
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        5,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        487379854592,
+        22436006533227
+      ],
+      "candidate_counts_after": [
+        320073569845,
+        7243589882218
+      ],
+      "pair_retention": "1159240836047319173258105/5467428800894668638264192",
+      "seconds": 32.73,
+      "objective_evaluations": 529,
+      "neighborhood_checks": 690,
+      "plus_cells": 52,
+      "minus_cells": 212
+    },
+    {
+      "round": 12,
+      "price": [
+        0,
+        2017,
+        31,
+        1019,
+        -4015
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        320073569845,
+        7243589882218
+      ],
+      "candidate_counts_after": [
+        217798470447,
+        2263391770231
+      ],
+      "pair_retention": "492963265578639467863257/2318481672094638346516210",
+      "seconds": 17.3922,
+      "objective_evaluations": 551,
+      "neighborhood_checks": 748,
+      "plus_cells": 98,
+      "minus_cells": 153
+    },
+    {
+      "round": 13,
+      "price": [
+        0,
+        2496,
+        74,
+        1499,
+        -4046
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        217798470447,
+        2263391770231
+      ],
+      "candidate_counts_after": [
+        126805779370,
+        932480710148
+      ],
+      "pair_retention": "118243943197808208046760/492963265578639467863257",
+      "seconds": 11.9011,
+      "objective_evaluations": 555,
+      "neighborhood_checks": 748,
+      "plus_cells": 104,
+      "minus_cells": 12
+    },
+    {
+      "round": 14,
+      "price": [
+        0,
+        2859,
+        23,
+        1862,
+        -4065
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        126805779370,
+        932480710148
+      ],
+      "candidate_counts_after": [
+        73206798583,
+        391057787570
+      ],
+      "pair_retention": "2862808868895059101331/11824394319780820804676",
+      "seconds": 17.9636,
+      "objective_evaluations": 565,
+      "neighborhood_checks": 770,
+      "plus_cells": 113,
+      "minus_cells": 16
+    },
+    {
+      "round": 15,
+      "price": [
+        0,
+        3144,
+        2,
+        2148,
+        -4077
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        73206798583,
+        391057787570
+      ],
+      "candidate_counts_after": [
+        32179417434,
+        209323968040
+      ],
+      "pair_retention": "673592334650043480936/2862808868895059101331",
+      "seconds": 19.1355,
+      "objective_evaluations": 563,
+      "neighborhood_checks": 778,
+      "plus_cells": 122,
+      "minus_cells": 20
+    },
+    {
+      "round": 16,
+      "price": [
+        0,
+        3264,
+        -8,
+        2262,
+        -4085
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        3,
+        5,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        32179417434,
+        209323968040
+      ],
+      "candidate_counts_after": [
+        22268066977,
+        63310746355
+      ],
+      "pair_retention": "281961588039399723767/1347184669300086961872",
+      "seconds": 17.9191,
+      "objective_evaluations": 558,
+      "neighborhood_checks": 774,
+      "plus_cells": 127,
+      "minus_cells": 34
+    },
+    {
+      "round": 17,
+      "price": [
+        0,
+        3452,
+        93,
+        2453,
+        -4090
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        22268066977,
+        63310746355
+      ],
+      "candidate_counts_after": [
+        12121971184,
+        22569466050
+      ],
+      "pair_retention": "54717283419273260640/281961588039399723767",
+      "seconds": 11.0007,
+      "objective_evaluations": 581,
+      "neighborhood_checks": 778,
+      "plus_cells": 145,
+      "minus_cells": 20
+    },
+    {
+      "round": 18,
+      "price": [
+        0,
+        3605,
+        45,
+        2607,
+        -4093
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        12121971184,
+        22569466050
+      ],
+      "candidate_counts_after": [
+        6471732736,
+        6403337254
+      ],
+      "pair_retention": "1295021478948754592/8549575534261446975",
+      "seconds": 12.004,
+      "objective_evaluations": 551,
+      "neighborhood_checks": 754,
+      "plus_cells": 156,
+      "minus_cells": 24
+    },
+    {
+      "round": 19,
+      "price": [
+        0,
+        3730,
+        9,
+        2732,
+        -4094
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        6471732736,
+        6403337254
+      ],
+      "candidate_counts_after": [
+        3838445846,
+        2159530290
+      ],
+      "pair_retention": "2072310017740418835/10360171831590036736",
+      "seconds": 11.0997,
+      "objective_evaluations": 544,
+      "neighborhood_checks": 724,
+      "plus_cells": 167,
+      "minus_cells": 28
+    },
+    {
+      "round": 20,
+      "price": [
+        0,
+        3820,
+        -1,
+        2822,
+        -4095
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        3838445846,
+        2159530290
+      ],
+      "candidate_counts_after": [
+        2009309601,
+        41621500
+      ],
+      "pair_retention": "1393841325967025/138154001182694589",
+      "seconds": 9.6963,
+      "objective_evaluations": 600,
+      "neighborhood_checks": 862,
+      "plus_cells": 178,
+      "minus_cells": 32
+    },
+    {
+      "round": 21,
+      "price": [
+        0,
+        3892,
+        -11,
+        2894,
+        -4092
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        2,
+        1,
+        5,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        2009309601,
+        41621500
+      ],
+      "candidate_counts_after": [
+        1525591357,
+        8187634
+      ],
+      "pair_retention": "20887932549631/139850300264250",
+      "seconds": 7.2888,
+      "objective_evaluations": 547,
+      "neighborhood_checks": 768,
+      "plus_cells": 77,
+      "minus_cells": 12
+    },
+    {
+      "round": 22,
+      "price": [
+        0,
+        3936,
+        -10,
+        2939,
+        -4095
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        2,
+        1,
+        5,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        1525591357,
+        8187634
+      ],
+      "candidate_counts_after": [
+        1266765309,
+        0
+      ],
+      "pair_retention": "0",
+      "seconds": 6.0767,
+      "objective_evaluations": 549,
+      "neighborhood_checks": 774,
+      "plus_cells": 89,
+      "minus_cells": 8
+    }
+  ],
+  "declared_radius_scope": "The actual same-side circuit log ranges are covered; this is not the published compressor uniform radius.",
+  "original_space_witness_available_from_start": true,
+  "balanced_price": [
+    0,
+    992,
+    -8,
+    -8,
+    -8
+  ],
+  "balanced_spread": "0",
+  "balanced_labels": [
+    1,
+    1,
+    1,
+    1,
+    -1
+  ],
+  "true_circuit_audit": {
+    "all_nonnegative_circuits_enumerated": true,
+    "positive_supports": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "positive_normalized_demands": [
+      [
+        0,
+        -8
+      ],
+      [
+        0,
+        -1000
+      ]
+    ],
+    "negative_supports": [
+      [
+        4
+      ]
+    ],
+    "negative_normalized_demands": [
+      [
+        0
+      ]
+    ],
+    "checked_circuit_replies": 66,
+    "target_zero_true_candidate_survives_every_reply": true,
+    "max_true_demand_span": 1000
+  }
+}

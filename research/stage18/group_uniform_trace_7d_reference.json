@@ -1,0 +1,1087 @@
+{
+  "algorithm": "uniform quotient, reset before filtering a mixed physical reply",
+  "dimension": 7,
+  "radius": 64,
+  "lengths": [
+    8,
+    8,
+    32
+  ],
+  "max_types": 5,
+  "pricing_integrator": "independent support cells",
+  "calibration_cutoff": 490006,
+  "calibration_restarts": 1,
+  "refinement_restarts": 5,
+  "stable_quarter_cuts": 6,
+  "actual_max_groups": 6,
+  "status": "generic_fallback_required",
+  "decision": null,
+  "verified_true_side": 1,
+  "records": [
+    {
+      "round": 1,
+      "phase": 1,
+      "groups_before": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        0
+      ],
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        128,
+        128
+      ],
+      "weighted_virtual_potential_before": 8148143905337944345073782753637512644205873574663745002544561797417525199053346824733589504,
+      "event": "refine_and_restart_without_filtering",
+      "groups_after": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "split_group_count": 1,
+      "candidate_counts_after": null,
+      "pair_retention": null,
+      "requires_generic_fallback": false,
+      "new_phase_initial_counts": [
+        16384,
+        16384
+      ],
+      "weighted_virtual_potential_after": 28269553036454149273332760011886696253239742350009903329945699220681916416,
+      "weighted_virtual_potential_retention": "1/288230376151711744",
+      "pivots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        -8
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        -8
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.0194
+    },
+    {
+      "round": 2,
+      "phase": 2,
+      "groups_before": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        0,
+        0
+      ],
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        16384,
+        16384
+      ],
+      "weighted_virtual_potential_before": 28269553036454149273332760011886696253239742350009903329945699220681916416,
+      "event": "stable_quarter_cut",
+      "virtual_labels": [
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_after": [
+        10208,
+        6048
+      ],
+      "pair_retention": "60291/262144",
+      "decision": null,
+      "weighted_virtual_potential_after": 6501768578036716895441076026446002211777028297517574621832871062141927424,
+      "weighted_virtual_potential_retention": "60291/262144",
+      "pivots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        -8
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        -8
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.0197
+    },
+    {
+      "round": 3,
+      "phase": 2,
+      "groups_before": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        10,
+        -29
+      ],
+      "physical_price": [
+        0,
+        10,
+        10,
+        -29,
+        -29,
+        -29,
+        -29
+      ],
+      "labels": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_before": [
+        10208,
+        6048
+      ],
+      "weighted_virtual_potential_before": 6501768578036716895441076026446002211777028297517574621832871062141927424,
+      "event": "refine_and_restart_without_filtering",
+      "groups_after": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "split_group_count": 1,
+      "candidate_counts_after": null,
+      "pair_retention": null,
+      "requires_generic_fallback": false,
+      "new_phase_initial_counts": [
+        2097152,
+        2097152
+      ],
+      "weighted_virtual_potential_after": 98079714615416886934934209737619787751599303819750539264,
+      "weighted_virtual_potential_retention": "1/66290655550242816",
+      "pivots": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        -8
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        -8,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.0534
+    },
+    {
+      "round": 4,
+      "phase": 3,
+      "groups_before": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        2097152,
+        2097152
+      ],
+      "weighted_virtual_potential_before": 98079714615416886934934209737619787751599303819750539264,
+      "event": "stable_quarter_cut",
+      "virtual_labels": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "candidate_counts_after": [
+        867680,
+        1208928
+      ],
+      "pair_retention": "1024377585/4294967296",
+      "decision": null,
+      "weighted_virtual_potential_after": 23392648714415252769045987609984921716432057957760368640,
+      "weighted_virtual_potential_retention": "1024377585/4294967296",
+      "pivots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        -8,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        -8,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.0115
+    },
+    {
+      "round": 5,
+      "phase": 3,
+      "groups_before": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        10,
+        -23,
+        -23
+      ],
+      "physical_price": [
+        0,
+        10,
+        10,
+        -23,
+        -23,
+        -23,
+        -23
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_before": [
+        867680,
+        1208928
+      ],
+      "weighted_virtual_potential_before": 23392648714415252769045987609984921716432057957760368640,
+      "event": "refine_and_restart_without_filtering",
+      "groups_after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "split_group_count": 1,
+      "candidate_counts_after": null,
+      "pair_retention": null,
+      "requires_generic_fallback": false,
+      "new_phase_initial_counts": [
+        268435456,
+        268435456
+      ],
+      "weighted_virtual_potential_after": 340282366920938463463374607431768211456,
+      "weighted_virtual_potential_retention": "1/68744816036413440",
+      "pivots": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        -8,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.1463
+    },
+    {
+      "round": 6,
+      "phase": 4,
+      "groups_before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        268435456,
+        268435456
+      ],
+      "weighted_virtual_potential_before": 340282366920938463463374607431768211456,
+      "event": "stable_quarter_cut",
+      "virtual_labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "candidate_counts_after": [
+        141383008,
+        124077408
+      ],
+      "pair_retention": "17131286296761/70368744177664",
+      "decision": null,
+      "weighted_virtual_potential_after": 82841817309458629321969742149261983744,
+      "weighted_virtual_potential_retention": "17131286296761/70368744177664",
+      "pivots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.0134
+    },
+    {
+      "round": 7,
+      "phase": 4,
+      "groups_before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        9,
+        9,
+        -20,
+        -20
+      ],
+      "physical_price": [
+        0,
+        9,
+        9,
+        -20,
+        -20,
+        -20,
+        -20
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_before": [
+        141383008,
+        124077408
+      ],
+      "weighted_virtual_potential_before": 82841817309458629321969742149261983744,
+      "event": "stable_quarter_cut",
+      "virtual_labels": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_after": [
+        64384080,
+        65660000
+      ],
+      "pair_retention": "56168403125/233078725126",
+      "decision": null,
+      "weighted_virtual_potential_after": 19963609238594643947891068816588800000,
+      "weighted_virtual_potential_retention": "56168403125/233078725126",
+      "pivots": [
+        3,
+        4,
+        2,
+        7,
+        8,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.7428
+    },
+    {
+      "round": 8,
+      "phase": 4,
+      "groups_before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        4,
+        26,
+        -5,
+        -27
+      ],
+      "physical_price": [
+        0,
+        4,
+        26,
+        -5,
+        -5,
+        -5,
+        -27
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_before": [
+        64384080,
+        65660000
+      ],
+      "weighted_virtual_potential_before": 19963609238594643947891068816588800000,
+      "event": "stable_quarter_cut",
+      "virtual_labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "candidate_counts_after": [
+        48555804,
+        14835450
+      ],
+      "pair_retention": "171511238679/1006537784000",
+      "decision": null,
+      "weighted_virtual_potential_after": 3401743484887295037379111386139852800,
+      "weighted_virtual_potential_retention": "171511238679/1006537784000",
+      "pivots": [
+        0,
+        4,
+        2,
+        10,
+        8,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 9.2567
+    },
+    {
+      "round": 9,
+      "phase": 4,
+      "groups_before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        11,
+        31,
+        3,
+        -41
+      ],
+      "physical_price": [
+        0,
+        11,
+        31,
+        3,
+        3,
+        3,
+        -41
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        48555804,
+        14835450
+      ],
+      "weighted_virtual_potential_before": 3401743484887295037379111386139852800,
+      "event": "refine_and_restart_without_filtering",
+      "groups_after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "split_group_count": 1,
+      "candidate_counts_after": null,
+      "pair_retention": null,
+      "requires_generic_fallback": false,
+      "new_phase_initial_counts": [
+        34359738368,
+        34359738368
+      ],
+      "weighted_virtual_potential_after": 1180591620717411303424,
+      "weighted_virtual_potential_retention": "1/2881388809807200",
+      "pivots": [
+        0,
+        1,
+        2,
+        10,
+        8,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        null,
+        -8,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 7.3247
+    },
+    {
+      "round": 10,
+      "phase": 5,
+      "groups_before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "physical_price": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        34359738368,
+        34359738368
+      ],
+      "weighted_virtual_potential_before": 1180591620717411303424,
+      "event": "stable_quarter_cut",
+      "virtual_labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "candidate_counts_after": [
+        14199705664,
+        19731429312
+      ],
+      "pair_retention": "68403439589946783/288230376151711744",
+      "decision": null,
+      "weighted_virtual_potential_after": 280180488560422023168,
+      "weighted_virtual_potential_retention": "68403439589946783/288230376151711744",
+      "pivots": [
+        0,
+        1,
+        2,
+        10,
+        11,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 0.0182
+    },
+    {
+      "round": 11,
+      "phase": 5,
+      "groups_before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "virtual_price": [
+        0,
+        9,
+        9,
+        -17,
+        -17,
+        -17
+      ],
+      "physical_price": [
+        0,
+        9,
+        9,
+        -17,
+        -17,
+        -17,
+        -17
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "candidate_counts_before": [
+        14199705664,
+        19731429312
+      ],
+      "weighted_virtual_potential_before": 280180488560422023168,
+      "event": "refine_and_restart_without_filtering",
+      "groups_after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "split_group_count": 1,
+      "candidate_counts_after": null,
+      "pair_retention": null,
+      "requires_generic_fallback": true,
+      "weighted_virtual_potential_after": null,
+      "weighted_virtual_potential_retention": null,
+      "pivots": [
+        3,
+        4,
+        2,
+        7,
+        8,
+        12,
+        13
+      ],
+      "true_virtual_demand_before": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null
+      ],
+      "true_virtual_demand_after": [
+        0,
+        null,
+        null,
+        -8,
+        null,
+        null,
+        null
+      ],
+      "true_circuit_preserved": true,
+      "seconds": 3.6647
+    }
+  ],
+  "true_circuit_audit": {
+    "all_nonnegative_circuits_enumerated": true,
+    "positive_supports": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "positive_normalized_demands": [
+      [
+        0,
+        -8
+      ],
+      [
+        0,
+        -8
+      ],
+      [
+        0,
+        -32
+      ]
+    ],
+    "negative_supports": [
+      [
+        6
+      ]
+    ],
+    "negative_normalized_demands": [
+      [
+        0
+      ]
+    ],
+    "checked_circuit_replies": 44,
+    "target_zero_true_candidate_survives_every_reply": true,
+    "max_true_demand_span": 32
+  },
+  "scope": "Actual cofactor calibration and label LP at original precision; the explicit radius covers all genuine circuits of this family, not the generic compressor bound. Direct original ray certificates are available throughout."
+}

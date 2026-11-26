@@ -1,0 +1,245 @@
+{
+  "prefix": [
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    [
+      [
+        0,
+        11,
+        -19,
+        -19,
+        -19
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ]
+    ],
+    [
+      [
+        0,
+        7,
+        -6,
+        -6,
+        -27
+      ],
+      [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ]
+    ]
+  ],
+  "radius": 64,
+  "lengths": [
+    8,
+    20
+  ],
+  "nonanchor_history_types": 4,
+  "probes": [
+    {
+      "price": [
+        0,
+        12,
+        -8,
+        -8,
+        -8
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "spread": "0",
+      "proxy_rows": [
+        [
+          1,
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              -8
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              -20
+            ]
+          ]
+        ],
+        [
+          -1,
+          [
+            [
+              0,
+              -8
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          -1,
+          [
+            [
+              1,
+              -28
+            ],
+            [
+              3,
+              -8
+            ]
+          ]
+        ],
+        [
+          -1,
+          [
+            [
+              4,
+              -28
+            ]
+          ]
+        ]
+      ],
+      "proxy_rows_sha256": "32c7c100f1f5b0ae98677613bf17ee260f34945267fd0a67c71457dda7a5ee90",
+      "edge_cache_sha256": "268d11e876ad092dd1bd951c2df2da8c1620e6f59c9b466a1819b135ca933050",
+      "candidate_counts_before": [
+        19118110,
+        42478666
+      ],
+      "candidate_counts_after": [
+        19118110,
+        29679663
+      ],
+      "pair_retention": "29679663/42478666",
+      "all_cached_edge_weights_unchanged": true
+    },
+    {
+      "price": [
+        0,
+        12,
+        -8,
+        -8,
+        -8
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "spread": "0",
+      "proxy_rows": [
+        [
+          1,
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              -8
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              -20
+            ]
+          ]
+        ],
+        [
+          -1,
+          [
+            [
+              0,
+              -8
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          -1,
+          [
+            [
+              1,
+              -28
+            ],
+            [
+              3,
+              -8
+            ]
+          ]
+        ],
+        [
+          -1,
+          [
+            [
+              4,
+              -28
+            ]
+          ]
+        ]
+      ],
+      "proxy_rows_sha256": "32c7c100f1f5b0ae98677613bf17ee260f34945267fd0a67c71457dda7a5ee90",
+      "edge_cache_sha256": "268d11e876ad092dd1bd951c2df2da8c1620e6f59c9b466a1819b135ca933050",
+      "candidate_counts_before": [
+        19118110,
+        29679663
+      ],
+      "candidate_counts_after": [
+        19118110,
+        29679663
+      ],
+      "pair_retention": "1",
+      "all_cached_edge_weights_unchanged": true
+    }
+  ],
+  "scope": "No further shrinkage under repeated pure spread pricing; original ray certificates are already available and a certificate-aware algorithm should exit."
+}

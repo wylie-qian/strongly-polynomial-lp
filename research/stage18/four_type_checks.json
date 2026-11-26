@@ -1,0 +1,9 @@
+{
+  "seed": 1804,
+  "value_and_count_checks": 84,
+  "split_reply_checks": 84,
+  "full_quote_checks": 2,
+  "max_types_observed": 6,
+  "max_cells": 70,
+  "anchor_only_checks": 2
+}

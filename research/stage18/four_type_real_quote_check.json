@@ -1,0 +1,23 @@
+{
+  "round": 4,
+  "price": [
+    0,
+    12,
+    1,
+    -13,
+    -40
+  ],
+  "counts_before": [
+    19118110,
+    42478666
+  ],
+  "counts_after": [
+    6573750,
+    27106890
+  ],
+  "unit_neighbors_checked": 30,
+  "criterion": "exact L-natural optimality including lexicographic ties",
+  "independent_history_decomposition_agreement": true,
+  "shared_low_level_difference_zone_moments": true,
+  "seconds": 59.648777
+}

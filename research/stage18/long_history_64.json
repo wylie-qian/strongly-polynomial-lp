@@ -1,0 +1,454 @@
+{
+  "dimension": 5,
+  "rank": 2,
+  "declared_radius": 64,
+  "lengths": [
+    8,
+    20
+  ],
+  "cutoff": 250006,
+  "restarts": 1,
+  "rounds": [
+    {
+      "round": 1,
+      "price": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 1,
+      "history_types_after": 2,
+      "candidate_counts_before": [
+        268435456,
+        268435456
+      ],
+      "candidate_counts_after": [
+        78777344,
+        187024320
+      ],
+      "pair_retention": "224811999405/1099511627776",
+      "seconds": 0.0064
+    },
+    {
+      "round": 2,
+      "price": [
+        0,
+        11,
+        -19,
+        -19,
+        -19
+      ],
+      "labels": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "history_types_before": 2,
+      "history_types_after": 3,
+      "candidate_counts_before": [
+        78777344,
+        187024320
+      ],
+      "candidate_counts_after": [
+        32466042,
+        106168350
+      ],
+      "pair_retention": "2735608023945/11693078724608",
+      "seconds": 0.0457
+    },
+    {
+      "round": 3,
+      "price": [
+        0,
+        7,
+        -6,
+        -6,
+        -27
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 3,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        32466042,
+        106168350
+      ],
+      "candidate_counts_after": [
+        19118110,
+        42478666
+      ],
+      "pair_retention": "40605590462063/172343305508535",
+      "seconds": 17.4442
+    },
+    {
+      "round": 4,
+      "price": [
+        0,
+        12,
+        1,
+        -13,
+        -40
+      ],
+      "labels": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        3,
+        7,
+        6,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        19118110,
+        42478666
+      ],
+      "candidate_counts_after": [
+        6573750,
+        27106890
+      ],
+      "pair_retention": "8909695906875/40605590462063",
+      "seconds": 13.2939,
+      "objective_evaluations": 291,
+      "neighborhood_checks": 384,
+      "plus_cells": 40,
+      "minus_cells": 30
+    },
+    {
+      "round": 5,
+      "price": [
+        0,
+        7,
+        -7,
+        -11,
+        -49
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        6573750,
+        27106890
+      ],
+      "candidate_counts_after": [
+        4975912,
+        5899355
+      ],
+      "pair_retention": "1467733566838/8909695906875",
+      "seconds": 13.7115,
+      "objective_evaluations": 282,
+      "neighborhood_checks": 380,
+      "plus_cells": 69,
+      "minus_cells": 41
+    },
+    {
+      "round": 6,
+      "price": [
+        0,
+        16,
+        -2,
+        -2,
+        -56
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        4975912,
+        5899355
+      ],
+      "candidate_counts_after": [
+        2511800,
+        2364376
+      ],
+      "pair_retention": "21210141560/104838111917",
+      "seconds": 6.1548,
+      "objective_evaluations": 260,
+      "neighborhood_checks": 336,
+      "plus_cells": 96,
+      "minus_cells": 8
+    },
+    {
+      "round": 7,
+      "price": [
+        0,
+        26,
+        -6,
+        8,
+        -59
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        2511800,
+        2364376
+      ],
+      "candidate_counts_after": [
+        1673530,
+        687940
+      ],
+      "pair_retention": "5756441141/29694198184",
+      "seconds": 4.9098,
+      "objective_evaluations": 294,
+      "neighborhood_checks": 398,
+      "plus_cells": 104,
+      "minus_cells": 12
+    },
+    {
+      "round": 8,
+      "price": [
+        0,
+        34,
+        1,
+        16,
+        -61
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        1673530,
+        687940
+      ],
+      "candidate_counts_after": [
+        901829,
+        262463
+      ],
+      "pair_retention": "236696744827/1151288228200",
+      "seconds": 4.5569,
+      "objective_evaluations": 278,
+      "neighborhood_checks": 386,
+      "plus_cells": 117,
+      "minus_cells": 12
+    },
+    {
+      "round": 9,
+      "price": [
+        0,
+        40,
+        -4,
+        22,
+        -62
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        901829,
+        262463
+      ],
+      "candidate_counts_after": [
+        534868,
+        90635
+      ],
+      "pair_retention": "48477761180/236696744827",
+      "seconds": 2.8415,
+      "objective_evaluations": 246,
+      "neighborhood_checks": 336,
+      "plus_cells": 123,
+      "minus_cells": 16
+    },
+    {
+      "round": 10,
+      "price": [
+        0,
+        45,
+        -6,
+        28,
+        -63
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "pivots": [
+        0,
+        1,
+        7,
+        8,
+        9
+      ],
+      "history_types_before": 4,
+      "history_types_after": 4,
+      "candidate_counts_before": [
+        534868,
+        90635
+      ],
+      "candidate_counts_after": [
+        308548,
+        0
+      ],
+      "pair_retention": "0",
+      "seconds": 2.217,
+      "objective_evaluations": 251,
+      "neighborhood_checks": 358,
+      "plus_cells": 129,
+      "minus_cells": 20
+    }
+  ],
+  "declared_radius_scope": "The actual same-side circuit log ranges are covered; this is not the published compressor uniform radius.",
+  "original_space_witness_available_from_start": true,
+  "balanced_price": [
+    0,
+    12,
+    -8,
+    -8,
+    -8
+  ],
+  "balanced_spread": "0",
+  "balanced_labels": [
+    1,
+    1,
+    1,
+    1,
+    -1
+  ],
+  "true_circuit_audit": {
+    "all_nonnegative_circuits_enumerated": true,
+    "positive_supports": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "positive_normalized_demands": [
+      [
+        0,
+        -8
+      ],
+      [
+        0,
+        -20
+      ]
+    ],
+    "negative_supports": [
+      [
+        4
+      ]
+    ],
+    "negative_normalized_demands": [
+      [
+        0
+      ]
+    ],
+    "checked_circuit_replies": 30,
+    "target_zero_true_candidate_survives_every_reply": true,
+    "max_true_demand_span": 20
+  }
+}

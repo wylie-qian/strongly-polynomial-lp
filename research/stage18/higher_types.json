@@ -1,0 +1,376 @@
+{
+  "radius": 64,
+  "dimension": 7,
+  "prefix": [
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    [
+      [
+        0,
+        9,
+        9,
+        -14,
+        -14,
+        -14,
+        -14
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ]
+    ]
+  ],
+  "third_quote_local_optimality_checks": 30,
+  "third_round_cases": [
+    {
+      "lengths": [
+        8,
+        12,
+        40
+      ],
+      "price": [
+        0,
+        4,
+        22,
+        -3,
+        -3,
+        -21,
+        -21
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "types_after": 5,
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "before": [
+        711799845872,
+        1436013133548
+      ],
+      "after": [
+        393430991590,
+        627208133114
+      ],
+      "pair_retention": "8812968490869776232545/36505497397486934018352",
+      "true_circuit_audit": {
+        "all_nonnegative_circuits_enumerated": true,
+        "positive_supports": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "positive_normalized_demands": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -12
+          ],
+          [
+            0,
+            -40
+          ]
+        ],
+        "negative_supports": [
+          [
+            6
+          ]
+        ],
+        "negative_normalized_demands": [
+          [
+            0
+          ]
+        ],
+        "checked_circuit_replies": 12,
+        "target_zero_true_candidate_survives_every_reply": true,
+        "max_true_demand_span": 40
+      },
+      "calibration_restarts": 1,
+      "cutoff": 490006,
+      "pivots": [
+        0,
+        1,
+        5,
+        10,
+        11,
+        9,
+        13
+      ]
+    },
+    {
+      "lengths": [
+        8,
+        8,
+        32
+      ],
+      "price": [
+        0,
+        4,
+        22,
+        -3,
+        -3,
+        -21,
+        -21
+      ],
+      "labels": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "types_after": 6,
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "before": [
+        711799845872,
+        1436013133548
+      ],
+      "after": [
+        362240784158,
+        674769398458
+      ],
+      "pair_retention": "61107249005811969007091/255538481782408538128464",
+      "true_circuit_audit": {
+        "all_nonnegative_circuits_enumerated": true,
+        "positive_supports": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "positive_normalized_demands": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -32
+          ]
+        ],
+        "negative_supports": [
+          [
+            6
+          ]
+        ],
+        "negative_normalized_demands": [
+          [
+            0
+          ]
+        ],
+        "checked_circuit_replies": 12,
+        "target_zero_true_candidate_survives_every_reply": true,
+        "max_true_demand_span": 32
+      },
+      "calibration_restarts": 1,
+      "cutoff": 490006,
+      "pivots": [
+        0,
+        1,
+        5,
+        10,
+        11,
+        9,
+        13
+      ]
+    },
+    {
+      "lengths": [
+        8,
+        16,
+        40
+      ],
+      "price": [
+        0,
+        4,
+        22,
+        -3,
+        -3,
+        -21,
+        -21
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "types_after": 5,
+      "groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "before": [
+        711799845872,
+        1436013133548
+      ],
+      "after": [
+        393430991590,
+        627208133114
+      ],
+      "pair_retention": "8812968490869776232545/36505497397486934018352",
+      "true_circuit_audit": {
+        "all_nonnegative_circuits_enumerated": true,
+        "positive_supports": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "positive_normalized_demands": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -16
+          ],
+          [
+            0,
+            -40
+          ]
+        ],
+        "negative_supports": [
+          [
+            6
+          ]
+        ],
+        "negative_normalized_demands": [
+          [
+            0
+          ]
+        ],
+        "checked_circuit_replies": 12,
+        "target_zero_true_candidate_survives_every_reply": true,
+        "max_true_demand_span": 40
+      },
+      "calibration_restarts": 1,
+      "cutoff": 490006,
+      "pivots": [
+        0,
+        1,
+        5,
+        10,
+        11,
+        9,
+        13
+      ]
+    }
+  ],
+  "scope": "Real original-precision LP label replay; explicit valid circuit radius, not the published compressor uniform radius; direct original ray certificates already available."
+}
