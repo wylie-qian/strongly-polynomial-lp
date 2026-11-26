@@ -1,0 +1,100 @@
+{
+  "commit": "92b516ef8e2abf66c3db7aa31438d3010bc7956f",
+  "files": [
+    {
+      "name": "abstract.tex",
+      "sha256": "f599b4144d21ea14721f9c36313db809daddd3eee1a44dffb617ee9246b9f6da",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/abstract.tex"
+    },
+    {
+      "name": "architecture.tex",
+      "sha256": "44cebfb6ba52d0a5a3519bbbaee6a9ee0641d3272e0a313151a59c16b18840aa",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/architecture.tex"
+    },
+    {
+      "name": "band.tex",
+      "sha256": "56e6a5c2b916654c1dfb84ad8aa7d6e4bbc374409767e338b6190413eaa78401",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/band.tex"
+    },
+    {
+      "name": "calibration.tex",
+      "sha256": "96291ec3a714f8d0c454c9a9a226d9567ca92e2d47016581a3bc1edcdaeabc7c",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/calibration.tex"
+    },
+    {
+      "name": "closing.tex",
+      "sha256": "d614b6d82d09d7a57ee9128882c5b299ef5a4fd57ac6062c299f90986cb56086",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/closing.tex"
+    },
+    {
+      "name": "compression.tex",
+      "sha256": "49c47bacac59ba6f6d811b00671bf5195774f0833a02f441bf77d10c70438763",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/compression.tex"
+    },
+    {
+      "name": "contractions.tex",
+      "sha256": "226a11de327924bb65ed3bd5bfadc2fcaca3fa523d6e7dd7882e694addf648a7",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/contractions.tex"
+    },
+    {
+      "name": "games.tex",
+      "sha256": "2458d887fdef593f6bc07a1e03ba51c61711d924792707af495d84b7d979c422",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/games.tex"
+    },
+    {
+      "name": "history.tex",
+      "sha256": "32a3bfd8b10964ea8181e656006268e17b64d52b0471d959da5b0b5a68e58aa4",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/history.tex"
+    },
+    {
+      "name": "introduction.tex",
+      "sha256": "e750376d6a4ab832d7103dc07a2eed055795716643255423974f0d419bc4b541",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/introduction.tex"
+    },
+    {
+      "name": "invest.tex",
+      "sha256": "3413dea4637c00f2278856facd16fbd889acefe08d6d628a5866adb6b5f14c6a",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/invest.tex"
+    },
+    {
+      "name": "lp.tex",
+      "sha256": "717e23bf00735010844a6023a4daeb93ea219f8d47db10a662c1f7ef0dbd404d",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/lp.tex"
+    },
+    {
+      "name": "main.tex",
+      "sha256": "b8634cc258a9207086265a7b33d99ab9874df55e40423e1038f6409b312675af",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/main.tex"
+    },
+    {
+      "name": "overview.tex",
+      "sha256": "8d9c6cdc271a2ef22aaf73b05ca43fced9d83f0482a6c8c4d7ab2d6b4dce2698",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/overview.tex"
+    },
+    {
+      "name": "prices.tex",
+      "sha256": "af50ecfceedb905d539f1257aca7c063b538f1e5fd44d749d8aa4b25a923b950",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/prices.tex"
+    },
+    {
+      "name": "quadratic.tex",
+      "sha256": "6a435d8be7a8585c77606b0307bf9202ab2c7d9b67ad130dba28fec336348313",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/quadratic.tex"
+    },
+    {
+      "name": "references.tex",
+      "sha256": "956202a5244e5c03b85083819e77aa9512a3a90420916282484ec6e067fc2ab8",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/references.tex"
+    },
+    {
+      "name": "scale.tex",
+      "sha256": "093712a0ef7dbe200fe1f3a97fcc940c9ad0d012bfebacc4114bb02aac009d77",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/scale.tex"
+    },
+    {
+      "name": "update.tex",
+      "sha256": "55c855ffae91df37e87cf0937aa7234d1ccc1735ddd26bf69d93d950f828128a",
+      "url": "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/update.tex"
+    }
+  ]
+}

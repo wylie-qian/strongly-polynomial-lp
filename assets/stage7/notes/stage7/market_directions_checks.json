@@ -1,0 +1,69 @@
+{
+  "arithmetic": "fractions.Fraction throughout",
+  "explicit_random_markets": 100,
+  "flow_deficit_equals_min_residual_equals_ternary_steepness": true,
+  "signed_coarea_checks": 100,
+  "bisubmodular_pair_checks": 1000,
+  "first_affine_step_nonincrease_checks": 98,
+  "clipping_checks": 100,
+  "full_ray_counterexample": [
+    {
+      "price": [
+        "-1",
+        "-2"
+      ],
+      "objective": "22",
+      "delta": "4",
+      "unique_steepest": [
+        1,
+        1
+      ],
+      "unique_ray_minimum_step": "5/2"
+    },
+    {
+      "price": [
+        "3/2",
+        "1/2"
+      ],
+      "objective": "33/2",
+      "delta": "5",
+      "unique_steepest": [
+        -1,
+        1
+      ],
+      "unique_ray_minimum_step": "1"
+    },
+    {
+      "price": [
+        "1/2",
+        "3/2"
+      ],
+      "objective": "23/2",
+      "delta": "1",
+      "unique_steepest": [
+        1,
+        1
+      ],
+      "unique_ray_minimum_step": "1/2"
+    },
+    {
+      "price": [
+        "1",
+        "2"
+      ],
+      "objective": "11",
+      "delta": "0",
+      "steepest": [
+        0,
+        0
+      ]
+    }
+  ],
+  "first_tie_direction_repetition_verified": true,
+  "not_proved_by_tests": [
+    "implicit aggregation algorithm",
+    "global strong polynomial step bound",
+    "whole LP correctness",
+    "formal max-flow/min-cut"
+  ]
+}

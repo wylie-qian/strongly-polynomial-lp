@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "source_paper_files_verified": 19,
+  "source_commit": "92b516ef8e2abf66c3db7aa31438d3010bc7956f",
+  "unified_lean_build_exit": 0,
+  "individual_axiom_audit_exit": 0,
+  "named_theorems": 319,
+  "modules": 24,
+  "new_named_theorems": 40,
+  "axioms_observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sorryAx_observed": false,
+  "all_audited_source_hashes_match": true,
+  "root_scaling_check_exit": 0,
+  "root_scaling_exact_cases": 4,
+  "root_market_check_exit": 0,
+  "market_results": "market_directions_checks.json",
+  "full_lp_solver_formalized": false,
+  "new_total_complexity_claim": null
+}

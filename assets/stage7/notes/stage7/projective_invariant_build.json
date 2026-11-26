@@ -1,0 +1,27 @@
+{
+  "module": "LPCompression.ProjectiveInvariant",
+  "file": "lp_lean/LPCompression/ProjectiveInvariant.lean",
+  "source_sha256": "2ec31cf4f3779dcadac4d13b59ad7e8b78fe68d088631ca0395d3a3ece76c54c",
+  "lean_version": "4.34.1",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "command": "PATH=/workspace/scratch/0e7d6a16db91/tmp/toolchain/lean-4.34.1-linux/bin:$PATH lake env lean LPCompression/ProjectiveInvariant.lean",
+  "working_directory": "/workspace/scratch/0e7d6a16db91/lp_lean",
+  "observed_exit_code": 0,
+  "observed_stdout": "",
+  "observed_stderr": "",
+  "observed_tool_chunk_id": "442a5c",
+  "named_theorems": [
+    "path_cost_add_constant",
+    "path_cost_neg",
+    "closed_walk_defect_bound",
+    "exists_common_potential_iff_cycle_defect",
+    "exists_exact_common_potential_iff_zero_cycles",
+    "normalized_ratio_obstruction",
+    "scaled_family_ratio_identity",
+    "no_common_lift_four_two",
+    "rank_two_plucker_identity",
+    "any_two_cycle_charts_fit",
+    "all_three_cycle_charts_fail"
+  ],
+  "scope": "Standalone module; aggregate verification and complete axiom audit are handled separately."
+}

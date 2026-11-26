@@ -1,0 +1,11 @@
+{
+  "cases": 120,
+  "certificate_counts": {
+    "balanced": 6,
+    "descent": 114
+  },
+  "dense_sparse_status_agrees": true,
+  "exact_allocation_and_hall_checks": true,
+  "sparse_graph_size_checked": true,
+  "not_a_global_or_implicit_market_solver": true
+}

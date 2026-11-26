@@ -1,0 +1,400 @@
+{
+  "status": "all_exact_checks_passed",
+  "arithmetic": "fractions.Fraction",
+  "scope": "Finite examples of preprocessing only; no LP or runtime proof.",
+  "cases": [
+    {
+      "case": "signed_tree",
+      "input_X": [
+        [
+          "2",
+          "-3",
+          "0"
+        ],
+        [
+          "0",
+          "5",
+          "7"
+        ]
+      ],
+      "output": {
+        "alpha": [
+          "1",
+          "3/5"
+        ],
+        "beta": [
+          "1/2",
+          "1/3",
+          "5/21"
+        ],
+        "normalized_X": [
+          [
+            "1",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1"
+          ]
+        ],
+        "tree": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "chords": [],
+        "components": [
+          [
+            0,
+            2,
+            3,
+            1,
+            4
+          ]
+        ],
+        "coordinate_scale_D": [
+          "1",
+          "5/3",
+          "1/2",
+          "1/3",
+          "5/21"
+        ],
+        "positive_map_back": [
+          "1",
+          "3/5",
+          "2",
+          "3",
+          "21/5"
+        ],
+        "dual_map_back": [
+          "1",
+          "5/3",
+          "1/2",
+          "1/3",
+          "5/21"
+        ]
+      },
+      "positive_scaling_invariance": true,
+      "tree_edges_abs_one": true,
+      "forest_primal_dual_minor_counts": [
+        21,
+        56
+      ]
+    },
+    {
+      "case": "isolated_vertices",
+      "input_X": [
+        [
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-5",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "output": {
+        "alpha": [
+          "1",
+          "1",
+          "1"
+        ],
+        "beta": [
+          "1/2",
+          "1/5",
+          "1"
+        ],
+        "normalized_X": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "tree": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "chords": [],
+        "components": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            5
+          ]
+        ],
+        "coordinate_scale_D": [
+          "1",
+          "1",
+          "1",
+          "1/2",
+          "1/5",
+          "1"
+        ],
+        "positive_map_back": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "5",
+          "1"
+        ],
+        "dual_map_back": [
+          "1",
+          "1",
+          "1",
+          "1/2",
+          "1/5",
+          "1"
+        ]
+      },
+      "positive_scaling_invariance": true,
+      "tree_edges_abs_one": true,
+      "forest_primal_dual_minor_counts": [
+        84,
+        84
+      ]
+    },
+    {
+      "case": "one_cycle",
+      "input_X": [
+        [
+          "2",
+          "3"
+        ],
+        [
+          "5",
+          "7"
+        ]
+      ],
+      "output": {
+        "alpha": [
+          "1",
+          "2/5"
+        ],
+        "beta": [
+          "1/2",
+          "1/3"
+        ],
+        "normalized_X": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "14/15"
+          ]
+        ],
+        "tree": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "chords": [
+          [
+            1,
+            1
+          ]
+        ],
+        "components": [
+          [
+            0,
+            2,
+            3,
+            1
+          ]
+        ],
+        "coordinate_scale_D": [
+          "1",
+          "5/2",
+          "1/2",
+          "1/3"
+        ],
+        "positive_map_back": [
+          "1",
+          "2/5",
+          "2",
+          "3"
+        ],
+        "dual_map_back": [
+          "1",
+          "5/2",
+          "1/2",
+          "1/3"
+        ]
+      },
+      "positive_scaling_invariance": true,
+      "tree_edges_abs_one": true,
+      "forest_primal_dual_minor_counts": null
+    },
+    {
+      "case": "signed_cycle_with_leaf",
+      "input_X": [
+        [
+          "2",
+          "-3",
+          "0"
+        ],
+        [
+          "5",
+          "7",
+          "11"
+        ]
+      ],
+      "output": {
+        "alpha": [
+          "1",
+          "2/5"
+        ],
+        "beta": [
+          "1/2",
+          "1/3",
+          "5/22"
+        ],
+        "normalized_X": [
+          [
+            "1",
+            "-1",
+            "0"
+          ],
+          [
+            "1",
+            "14/15",
+            "1"
+          ]
+        ],
+        "tree": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "chords": [
+          [
+            1,
+            1
+          ]
+        ],
+        "components": [
+          [
+            0,
+            2,
+            3,
+            1,
+            4
+          ]
+        ],
+        "coordinate_scale_D": [
+          "1",
+          "5/2",
+          "1/2",
+          "1/3",
+          "5/22"
+        ],
+        "positive_map_back": [
+          "1",
+          "2/5",
+          "2",
+          "3",
+          "22/5"
+        ],
+        "dual_map_back": [
+          "1",
+          "5/2",
+          "1/2",
+          "1/3",
+          "5/22"
+        ]
+      },
+      "positive_scaling_invariance": true,
+      "tree_edges_abs_one": true,
+      "forest_primal_dual_minor_counts": null
+    }
+  ],
+  "one_cycle_cancellation": [
+    {
+      "gamma": "1208925819614629174706175/1208925819614629174706176",
+      "minor": "-1/1208925819614629174706176",
+      "expected_gamma_minus_one": "-1/1208925819614629174706176"
+    },
+    {
+      "gamma": "1",
+      "minor": "0",
+      "expected_gamma_minus_one": "0"
+    },
+    {
+      "gamma": "1208925819614629174706177/1208925819614629174706176",
+      "minor": "1/1208925819614629174706176",
+      "expected_gamma_minus_one": "1/1208925819614629174706176"
+    }
+  ]
+}

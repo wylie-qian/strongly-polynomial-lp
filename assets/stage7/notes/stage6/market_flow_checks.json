@@ -1,0 +1,22 @@
+{
+  "cases": 244,
+  "certificate_counts": {
+    "balanced": 13,
+    "descent": 231
+  },
+  "arithmetic": "fractions.Fraction throughout",
+  "checked": [
+    "active allocation mass",
+    "coordinate balance",
+    "strict Hall deficit",
+    "descent gain lower bound",
+    "exact affine decrease to the first inactive tie",
+    "averaging bids changes the optimum"
+  ],
+  "not_checked": [
+    "implicit expert implementation",
+    "asymptotic global solver",
+    "number of successive price updates",
+    "whole LP correctness"
+  ]
+}

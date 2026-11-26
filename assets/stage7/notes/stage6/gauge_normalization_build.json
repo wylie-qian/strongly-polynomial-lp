@@ -1,0 +1,47 @@
+{
+  "build": {
+    "command": [
+      "lake",
+      "build",
+      "LPCompression.GaugeNormalization"
+    ],
+    "exit_code": 0,
+    "log": "notes/stage6/gauge_normalization_build.log"
+  },
+  "axioms": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Stage6GaugeAudit.lean"
+    ],
+    "exit_code": 0,
+    "log": "notes/stage6/gauge_normalization_axioms.log"
+  },
+  "module": "LPCompression.GaugeNormalization",
+  "source_sha256": "0a0c12f2975ede55ef93ee220734615726e55e5db885941420f6bd3a1cbc0d7c",
+  "theorem_count": 19,
+  "theorems": [
+    "scale_zero_iff",
+    "scale_support",
+    "scale_nonneg_iff",
+    "scale_pos_iff",
+    "reciprocal_pos",
+    "scale_reciprocal_cancel",
+    "scale_reciprocal_cancel_reverse",
+    "positiveSide_scaled_iff",
+    "reciprocal_pairing",
+    "reciprocal_orthogonal_iff",
+    "tree_edge_factor_pos",
+    "tree_edge_normalized",
+    "tree_edge_abs_one",
+    "pivot_column_preserved",
+    "four_cycle_ratio_invariant",
+    "small_affine_extension_obstruction",
+    "small_affine_local_agreement",
+    "rational_minor_product_chain",
+    "negative_cycle_obstruction"
+  ],
+  "forbidden_source_constructs": false,
+  "scope": "Local diagonal scaling algebra, exact affine/cycle obstructions. No spanning-forest, determinant or full LP proof."
+}

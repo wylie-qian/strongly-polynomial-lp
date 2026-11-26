@@ -1,0 +1,49 @@
+{
+  "lean_modules": 21,
+  "named_theorems": 279,
+  "build_exit_code": 0,
+  "audit_exit_code": 0,
+  "lean_source_hashes_match_audit": true,
+  "pinned_source_files_verified": 19,
+  "new_structure_theorems": 60,
+  "recovered_stage5_local_theorems": 10,
+  "full_solver_or_global_runtime_formalized": false,
+  "market_dense_checks": {
+    "cases": 244,
+    "certificate_counts": {
+      "balanced": 13,
+      "descent": 231
+    },
+    "arithmetic": "fractions.Fraction throughout",
+    "checked": [
+      "active allocation mass",
+      "coordinate balance",
+      "strict Hall deficit",
+      "descent gain lower bound",
+      "exact affine decrease to the first inactive tie",
+      "averaging bids changes the optimum"
+    ],
+    "not_checked": [
+      "implicit expert implementation",
+      "asymptotic global solver",
+      "number of successive price updates",
+      "whole LP correctness"
+    ]
+  },
+  "market_port_checks": {
+    "cases": 120,
+    "certificate_counts": {
+      "balanced": 6,
+      "descent": 114
+    },
+    "dense_sparse_status_agrees": true,
+    "exact_allocation_and_hall_checks": true,
+    "sparse_graph_size_checked": true,
+    "not_a_global_or_implicit_market_solver": true
+  },
+  "gauge_checks": {
+    "status": "all_exact_checks_passed",
+    "forest_minor_checks": 245,
+    "cancellation_cases": 3
+  }
+}
