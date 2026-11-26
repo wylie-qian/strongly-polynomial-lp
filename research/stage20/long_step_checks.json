@@ -1,0 +1,781 @@
+{
+  "scope": "Exact O(log L) line search and finite-pool prototype; no bound on number of long steps and no general-history counting oracle.",
+  "convex_sequence_cases": 393,
+  "market_line_cases": 1040,
+  "large_distance_cases": [
+    {
+      "height_bits": 8,
+      "unit_steps_required": 256,
+      "long_steps": 1,
+      "line_value_calls": 15,
+      "final_price_is_exact_height": true
+    },
+    {
+      "height_bits": 40,
+      "unit_steps_required": 1099511627776,
+      "long_steps": 1,
+      "line_value_calls": 79,
+      "final_price_is_exact_height": true
+    },
+    {
+      "height_bits": 257,
+      "unit_steps_required": 231584178474632390847141970017375815706539969331281128078915168015826259279872,
+      "long_steps": 1,
+      "line_value_calls": 513,
+      "final_price_is_exact_height": true
+    },
+    {
+      "height_bits": 1024,
+      "unit_steps_required": 179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216,
+      "long_steps": 1,
+      "line_value_calls": 2047,
+      "final_price_is_exact_height": true
+    }
+  ],
+  "fixed_history_runs": [
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -2
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            0,
+            0
+          ],
+          "price_after": [
+            0,
+            0,
+            -2
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 420,
+          "energy_after": 201,
+          "certificate_calls": 5,
+          "line": {
+            "step": 2,
+            "value": 201,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-22/63",
+      "final_certificate_calls": 9,
+      "dimension": 3,
+      "radius": 3,
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "worst_pair_retention": "13/63"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        -1,
+        -2
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            -1,
+            0
+          ],
+          "price_after": [
+            0,
+            -1,
+            -2
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 528,
+          "energy_after": 261,
+          "certificate_calls": 5,
+          "line": {
+            "step": 2,
+            "value": 261,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-11/27",
+      "final_certificate_calls": 13,
+      "dimension": 3,
+      "radius": 3,
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "start": [
+        0,
+        -1,
+        0
+      ],
+      "worst_pair_retention": "8/21"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        2,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            2,
+            2
+          ],
+          "price_after": [
+            0,
+            2,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 672,
+          "energy_after": 267,
+          "certificate_calls": 5,
+          "line": {
+            "step": 3,
+            "value": 267,
+            "value_calls": 3,
+            "difference_queries": 2,
+            "line_bound_bits": 3
+          }
+        }
+      ],
+      "certificate_lower_bound": "-29/63",
+      "final_certificate_calls": 5,
+      "dimension": 3,
+      "radius": 3,
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "start": [
+        0,
+        2,
+        2
+      ],
+      "worst_pair_retention": "8/21"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -2
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            -2,
+            -2
+          ],
+          "price_after": [
+            0,
+            0,
+            -2
+          ],
+          "direction_sign": 1,
+          "coordinates": [
+            1
+          ],
+          "normalized_unit_descent": "-2/3",
+          "energy_before": 387,
+          "energy_after": 201,
+          "certificate_calls": 9,
+          "line": {
+            "step": 2,
+            "value": 201,
+            "value_calls": 3,
+            "difference_queries": 2,
+            "line_bound_bits": 3
+          }
+        }
+      ],
+      "certificate_lower_bound": "-22/63",
+      "final_certificate_calls": 9,
+      "dimension": 3,
+      "radius": 3,
+      "candidate_counts": [
+        21,
+        9
+      ],
+      "start": [
+        0,
+        -2,
+        -2
+      ],
+      "worst_pair_retention": "13/63"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "price_after": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2,
+            3
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 630,
+          "energy_after": 189,
+          "certificate_calls": 6,
+          "line": {
+            "step": 1,
+            "value": 189,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 1
+          }
+        }
+      ],
+      "certificate_lower_bound": "-5/21",
+      "final_certificate_calls": 11,
+      "dimension": 4,
+      "radius": 2,
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "start": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "worst_pair_retention": "8/63"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "long_steps": 2,
+      "records": [
+        {
+          "price_before": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "price_after": [
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2,
+            3
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 903,
+          "energy_after": 462,
+          "certificate_calls": 6,
+          "line": {
+            "step": 1,
+            "value": 462,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 1
+          }
+        },
+        {
+          "price_before": [
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "price_after": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "direction_sign": 1,
+          "coordinates": [
+            1
+          ],
+          "normalized_unit_descent": "-13/21",
+          "energy_before": 462,
+          "energy_after": 189,
+          "certificate_calls": 11,
+          "line": {
+            "step": 1,
+            "value": 189,
+            "value_calls": 3,
+            "difference_queries": 2,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-5/21",
+      "final_certificate_calls": 11,
+      "dimension": 4,
+      "radius": 2,
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "start": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "worst_pair_retention": "8/63"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "price_after": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2,
+            3
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 882,
+          "energy_after": 252,
+          "certificate_calls": 6,
+          "line": {
+            "step": 2,
+            "value": 252,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-3/14",
+      "final_certificate_calls": 11,
+      "dimension": 4,
+      "radius": 2,
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "start": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "worst_pair_retention": "17/63"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "price_after": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "direction_sign": 1,
+          "coordinates": [
+            1
+          ],
+          "normalized_unit_descent": "-13/21",
+          "energy_before": 462,
+          "energy_after": 189,
+          "certificate_calls": 11,
+          "line": {
+            "step": 1,
+            "value": 189,
+            "value_calls": 3,
+            "difference_queries": 2,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-5/21",
+      "final_certificate_calls": 11,
+      "dimension": 4,
+      "radius": 2,
+      "candidate_counts": [
+        21,
+        21
+      ],
+      "start": [
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "worst_pair_retention": "8/63"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "price_after": [
+            0,
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2,
+            3,
+            4
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 8658,
+          "energy_after": 2997,
+          "certificate_calls": 7,
+          "line": {
+            "step": 1,
+            "value": 2997,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 1
+          }
+        }
+      ],
+      "certificate_lower_bound": "-566/1887",
+      "final_certificate_calls": 13,
+      "dimension": 5,
+      "radius": 2,
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "start": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "worst_pair_retention": "16/153"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "long_steps": 2,
+      "records": [
+        {
+          "price_before": [
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "price_after": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2,
+            3,
+            4
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 12543,
+          "energy_after": 6882,
+          "certificate_calls": 7,
+          "line": {
+            "step": 1,
+            "value": 6882,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 1
+          }
+        },
+        {
+          "price_before": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "price_after": [
+            0,
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "direction_sign": 1,
+          "coordinates": [
+            1
+          ],
+          "normalized_unit_descent": "-35/51",
+          "energy_before": 6882,
+          "energy_after": 2997,
+          "certificate_calls": 13,
+          "line": {
+            "step": 1,
+            "value": 2997,
+            "value_calls": 3,
+            "difference_queries": 2,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-566/1887",
+      "final_certificate_calls": 13,
+      "dimension": 5,
+      "radius": 2,
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "start": [
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "worst_pair_retention": "16/153"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "price_after": [
+            0,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "direction_sign": -1,
+          "coordinates": [
+            2,
+            3,
+            4
+          ],
+          "normalized_unit_descent": "-1",
+          "energy_before": 11322,
+          "energy_after": 3996,
+          "certificate_calls": 7,
+          "line": {
+            "step": 2,
+            "value": 3996,
+            "value_calls": 2,
+            "difference_queries": 1,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-16/51",
+      "final_certificate_calls": 13,
+      "dimension": 5,
+      "radius": 2,
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "start": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "worst_pair_retention": "43/153"
+    },
+    {
+      "status": "certified",
+      "price": [
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "long_steps": 1,
+      "records": [
+        {
+          "price_before": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "price_after": [
+            0,
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "direction_sign": 1,
+          "coordinates": [
+            1
+          ],
+          "normalized_unit_descent": "-35/51",
+          "energy_before": 6882,
+          "energy_after": 2997,
+          "certificate_calls": 13,
+          "line": {
+            "step": 1,
+            "value": 2997,
+            "value_calls": 3,
+            "difference_queries": 2,
+            "line_bound_bits": 2
+          }
+        }
+      ],
+      "certificate_lower_bound": "-566/1887",
+      "final_certificate_calls": 13,
+      "dimension": 5,
+      "radius": 2,
+      "candidate_counts": [
+        51,
+        111
+      ],
+      "start": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "worst_pair_retention": "16/153"
+    }
+  ],
+  "iteration_cap_reported_honestly": true,
+  "invalid_input_contracts_rejected": 7,
+  "general_total_exponent_improvement_claimed": false
+}

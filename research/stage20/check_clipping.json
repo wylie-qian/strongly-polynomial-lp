@@ -1,0 +1,23 @@
+{
+  "scope": "Independent finite boundary audit; no bound on the number of long steps.",
+  "dimension": 3,
+  "box_bound": 1,
+  "candidate_pool_sizes": [
+    1,
+    1
+  ],
+  "nonanchor_demand_alphabet": [
+    null,
+    -1,
+    0,
+    1
+  ],
+  "prices": "All anchor-zero integer prices in [-1,1]^3.",
+  "directions": "Both signs on every nonempty subset of the two nonanchor coordinates.",
+  "boundary_cases": 13824,
+  "strict_descent_cases": 2040,
+  "strict_descent_with_blocked_coordinates": 128,
+  "deleting_blocked_coordinates_equals_clipping": "passed",
+  "clipping_energy_nonincrease": "passed",
+  "strong_descent_retained": "passed"
+}

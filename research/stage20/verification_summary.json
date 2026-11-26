@@ -1,0 +1,129 @@
+{
+  "stage": 20,
+  "research_date": "2026-11-27",
+  "timezone": "Asia/Taipei",
+  "remote_parent_commit": "70d61114ada0414e84ea32f05c924e1ac834ffd4",
+  "fixed_upstream_commit": "92b516ef8e2abf66c3db7aa31438d3010bc7956f",
+  "general_exponent_improvement_this_stage": false,
+  "cost_status": {
+    "mixed_scalar_register_and_explicit_control_general_upper_exponent": 181.86,
+    "all_short_market_arithmetic_on_bitstrings_general_upper_exponent": 185.86,
+    "uniform_quotient_with_global_five_type_cap": 29,
+    "uniform_quotient_with_global_six_type_cap": 30,
+    "conditional_Q_cubed_exponent": 139.39458853804123,
+    "conditional_Q_cubed_two_decimal_upper_exponent": 139.4,
+    "conditional_Q_cubed_achieved": false,
+    "general_N30_achieved": false,
+    "long_step_budget": "If J=softO(N^u) and the unified value oracle costs softO(N^c), u+c<=19 and u<=15 suffice for the mixed-model N^23 quote budget. Neither general bound is proved."
+  },
+  "lean": {
+    "entry": "LPBounds.Stage20",
+    "toolchain": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "new_modules": 5,
+    "new_public_theorems": 45,
+    "replayed_local_modules": 22,
+    "audited_public_theorems": 245,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "lake_build": "passed",
+    "leanchecker_local_modules": "passed",
+    "full_library_build": "passed",
+    "full_library_build_jobs": 3432,
+    "all_22_audited_source_hashes_rechecked": true,
+    "stage19_gap_hypothesis_removed": true,
+    "stage20_projection_barriers_or_block_embedding_formalized": false,
+    "general_runtime_or_total_long_step_count_formalized": false
+  },
+  "exact_checks": {
+    "python_sources_parsed": 5,
+    "independent_root_replays": [
+      "projection_barriers.py",
+      "cached_minor_escape.py",
+      "cached_block_merge.py",
+      "long_step.py",
+      "check_clipping.py"
+    ],
+    "pivot_interface_cases": 2,
+    "pivot_feedback_coordinate_checks": 340,
+    "nonzero_projection_crease_checks": 17184,
+    "one_update_rank_entry_checks": 385,
+    "one_update_exact_determinant_checks": 10,
+    "actual_calibrated_fixed_point_dimension": 8,
+    "actual_calibrated_fixed_point_quote_count": 2,
+    "actual_calibration_precision": "Stage16 P=31,E=39, not the original-paper E=640006",
+    "arbitrary_rank_family_exact_algebra_cases": 3,
+    "block_projection_and_lift_checks": 32,
+    "block_merge_original_basis_count": 5,
+    "block_merge_cumulative_cache_checked": true,
+    "block_merge_online_calibration_executed": false,
+    "block_merge_bad_minor_triggered_steps": [
+      1
+    ],
+    "block_merge_subsequent_prescribed_basis_steps": [
+      2,
+      3,
+      4
+    ],
+    "convex_sequence_cases": 393,
+    "market_line_cases": 1040,
+    "large_distance_height_bits": [
+      8,
+      40,
+      257,
+      1024
+    ],
+    "large_distance_value_calls": [
+      15,
+      79,
+      513,
+      2047
+    ],
+    "large_distance_cases_each_use_one_long_step": true,
+    "fixed_history_candidate_pool_runs": 12,
+    "maximum_observed_long_steps_in_these_runs": 2,
+    "invalid_input_contracts_rejected": 7,
+    "iteration_cap_reported_honestly": true,
+    "boundary_clipping_cases": 13824,
+    "strict_descent_clipping_cases": 2040,
+    "strict_descent_with_blocked_coordinates": 128
+  },
+  "scope": [
+    "The full deterministic value-oracle certificate is proved in Lean; the generic value-oracle implementation cost remains open.",
+    "The three representation barriers are specific interface or representation obstructions, not a general Q^3 impossibility result.",
+    "The 24-coordinate block example is exact original-number algebra, not a newly executed online LP price history.",
+    "Only the first block transition is produced by the failed short-circuit minor; subsequent tested bases are prescribed.",
+    "The real fixed point refutes the row-max progress claim, not all prior certificate heuristics; Stage17 whole-tail basis selection handles this family.",
+    "Finite-pool long-step trials do not prove a general bound on long-step count or general LP runtime."
+  ],
+  "sha256": {
+    "README.md": "2371f7323916e466b1e9bb49c216b12780d3bd3f0e8f6447d640b815e08a40b5",
+    "lean/LPBounds.lean": "effe3a856faeecc93b68d9620ea745cc1d9c381dc89061bb855da8acdb5f3fae",
+    "lean/LPBounds/Stage20.lean": "419952a83b4cf000829300c43a9d30ed5f6b0cc9e32d6c5a4b14cf5871cba7c4",
+    "lean/LPBounds/Stage20Certificate.lean": "b379023d7102c3a8cf94e18fd0fbaacf233a376161fa84f759238e4c89ad3e50",
+    "lean/LPBounds/Stage20Greedy.lean": "c529146e8734ec6a0644a5169b26223cd72fbfe8acd02314213c66d129e6e8e9",
+    "lean/LPBounds/Stage20Regret.lean": "77cbf1f5ec8e254c0559aba65e7ecb97068591283cf13fa173065b0a3534d7b3",
+    "lean/LPBounds/Stage20Sort.lean": "8fce8978e83c588927856c1cefc80aea6ced9e05245e9422055ebff9ad6824b7",
+    "research/stage20/.gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+    "research/stage20/README.md": "9f3a9b349e493b682df1e4c56754c67c11dc8284e7cbeb56a26dae8c826d35cd",
+    "research/stage20/cached_block_merge.json": "ab8192b843f77862dd8b77a01f3b903a15be58f82de1da9968e23ab78c2ff745",
+    "research/stage20/cached_block_merge.py": "83381e51269c919ae88a4ec8e9aa5452a61150b00cdd6f23d8526a73ab34f4d9",
+    "research/stage20/cached_minor_escape.json": "d40c97c4a7c878219e7c241ff7dcf9d378a1213fcbb08aecd967b538f91e0340",
+    "research/stage20/cached_minor_escape.md": "833a18937562dda8f1c83ea706adf89d95b90b8b924fdd2e8b9495c0ba8cba53",
+    "research/stage20/cached_minor_escape.py": "74d8b807d10d5189c981e560d48174d484e59b3fa2fbebef37855de820f3665f",
+    "research/stage20/check_clipping.json": "8237915fb417fde20a8ddc3049d3d04ce8ecbf470941acce77f9970bbf0f4f7a",
+    "research/stage20/check_clipping.py": "ff0e9ef888c0d539b503da10ed9f66b378814b024bdef8175c605c99f527b3d4",
+    "research/stage20/lean_notes.md": "c72d6897d4592386988d292863aa9755f753c13371fb0ff0926b27f0d2bcffb9",
+    "research/stage20/lean_verification.json": "864b5acbe654af888063a069bfd9c6ddf61ffb80e15cffbd694b8d25cd8694c2",
+    "research/stage20/long_step.md": "e8a350228bc0d3988966a259116d3f3f3456e502a90267dcb387391f56643c9e",
+    "research/stage20/long_step.py": "28bd04ae7869414c5835a5b45a4d683674a792fdd8127cab88e26e986ce93525",
+    "research/stage20/long_step_checks.json": "5c8ec1f9b1905d166ba25d26214c0310a11f73ee658db425b203fd3c2e1ef8e0",
+    "research/stage20/projection_barriers.json": "ac0c2f53f95e369f4faa40fd1920739a6986a853d79fc63de8988702a72d1ae2",
+    "research/stage20/projection_barriers.md": "f9d55044739026368fc57cf8ad87a676e606a0c932adb839a1fa1a9f508099b1",
+    "research/stage20/projection_barriers.py": "53f1a7ac3f5052daf3a63acaedd8979d1bc004abf49c078dc94213460f8c4895"
+  },
+  "relative_markdown_path_check": "passed"
+}

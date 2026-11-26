@@ -1,0 +1,221 @@
+{
+  "conclusion": "No Q^3 general selector theorem follows from forcing an old pivot, explicitly integrating common-translation fibers, or assuming polynomial exact separable rank.",
+  "not_claimed": [
+    "Canonical LP reachability of these proposal histories",
+    "A lower bound on every implicit integration data structure",
+    "A change to the general exponent 181.86"
+  ],
+  "one_feedback_rank_barrier": {
+    "below_diagonal_wealth": "35848087/33554432",
+    "cases": [
+      {
+        "determinant": "31260777/33554432",
+        "exact_rank": 1,
+        "matrix_entries_checked": 1,
+        "minimum_separable_terms": 1,
+        "slice_size": 1
+      },
+      {
+        "determinant": "-71701437469935/562949953421312",
+        "exact_rank": 2,
+        "matrix_entries_checked": 4,
+        "minimum_separable_terms": 2,
+        "slice_size": 2
+      },
+      {
+        "determinant": "164458360560103762425/9444732965739290427392",
+        "exact_rank": 3,
+        "matrix_entries_checked": 9,
+        "minimum_separable_terms": 3,
+        "slice_size": 3
+      },
+      {
+        "determinant": "-377210740990484795204913375/158456325028528675187087900672",
+        "exact_rank": 4,
+        "matrix_entries_checked": 16,
+        "minimum_separable_terms": 4,
+        "slice_size": 4
+      },
+      {
+        "determinant": "865191302126530402945725587135625/2658455991569831745807614120560689152",
+        "exact_rank": 5,
+        "matrix_entries_checked": 25,
+        "minimum_separable_terms": 5,
+        "slice_size": 5
+      },
+      {
+        "determinant": "-1984450356079027091368478221561561959375/44601490397061246283071436545296723011960832",
+        "exact_rank": 6,
+        "matrix_entries_checked": 36,
+        "minimum_separable_terms": 6,
+        "slice_size": 6
+      },
+      {
+        "determinant": "4551644481472440883252766915275784395930265625/748288838313422294120286634350736906063837462003712",
+        "exact_rank": 7,
+        "matrix_entries_checked": 49,
+        "minimum_separable_terms": 7,
+        "slice_size": 7
+      },
+      {
+        "determinant": "-10439902123151671394077125099056879258647433402109375/12554203470773361527671578846415332832204710888928069025792",
+        "exact_rank": 8,
+        "matrix_entries_checked": 64,
+        "minimum_separable_terms": 8,
+        "slice_size": 8
+      },
+      {
+        "determinant": "23945533704277446851381968369077306395992978859915178515625/210624583337114373395836055367340864637790190801098222508621955072",
+        "exact_rank": 9,
+        "matrix_entries_checked": 81,
+        "minimum_separable_terms": 9,
+        "slice_size": 9
+      },
+      {
+        "determinant": "-54922793108484487357906508659576009201701275926938748778255859375/3533694129556768659166595001485837031654967793751237916243212402585239552",
+        "exact_rank": 10,
+        "matrix_entries_checked": 100,
+        "minimum_separable_terms": 10,
+        "slice_size": 10
+      }
+    ],
+    "determinant_formula": "b*(b-a)^(r-1)",
+    "diagonal_and_above_wealth": "31260777/33554432",
+    "eta": "35/512",
+    "excluded": "exact sum of fewer than r products of one-coordinate functions",
+    "investment": "3/65536",
+    "not_excluded": [
+      "piecewise comparison-region representation",
+      "triangular or semiseparable kernels",
+      "approximate low-rank representation with a separate error proof",
+      "a general Q^3 implicit data structure"
+    ],
+    "scope": "one completed leaf-probe update on a four-slot market slice; no full canonical LP trace asserted",
+    "total_entry_checks": 385
+  },
+  "pivot_counterexamples": [
+    {
+      "all_child_labels": 1,
+      "all_current_feedback_checks": 80,
+      "all_demands": 10,
+      "boost": "4",
+      "child_return_all_coordinates": 6,
+      "delta": "1/5",
+      "dimension": 80,
+      "forced_old_pivot_and_three_draws_mean_gain": "-44119/1048576",
+      "four_independent_draws_mean_gain": "21666975/134217728",
+      "gamma_checked": "3/16",
+      "heavy_correct_mass": "25/128",
+      "new_pivot_child_band_interval": [
+        "3/16",
+        "25/128"
+      ],
+      "new_pivot_index": 16,
+      "old_pivot_group_first_active_level": 1,
+      "old_pivot_group_root_gain": 0,
+      "old_pivot_index": 15,
+      "old_pivot_mass_after_full_boost": "1/32",
+      "old_pivot_root_band_interval": [
+        "3/16",
+        "1/5"
+      ],
+      "scope": "valid threshold/boost/child-success/feedback interface, not a proved canonical LP market trajectory",
+      "three_draw_log_gain_upper_bound_eta_35_512": "-1544165/536870912",
+      "valid_gamma_closed_lower": "3/16",
+      "valid_gamma_open_upper": "25/128"
+    },
+    {
+      "all_child_labels": 1,
+      "all_current_feedback_checks": 260,
+      "all_demands": 10,
+      "boost": "251001/62500",
+      "child_return_all_coordinates": 6,
+      "delta": "47/260",
+      "dimension": 260,
+      "forced_old_pivot_and_three_draws_mean_gain": "-1472232528459518619454/15831301980514401010323",
+      "four_independent_draws_mean_gain": "42291738748313907598732195120/397516821150919436345552853681",
+      "gamma_checked": "9/50",
+      "heavy_correct_mass": "4580518/25109547",
+      "new_pivot_child_band_interval": [
+        "1506006/8369849",
+        "4580518/25109547"
+      ],
+      "new_pivot_index": 47,
+      "old_pivot_group_first_active_level": 1,
+      "old_pivot_group_root_gain": 0,
+      "old_pivot_index": 46,
+      "old_pivot_mass_after_full_boost": "83667/8369849",
+      "old_pivot_root_band_interval": [
+        "23/130",
+        "47/260"
+      ],
+      "scope": "valid threshold/boost/child-success/feedback interface, not a proved canonical LP market trajectory",
+      "three_draw_log_gain_upper_bound_eta_35_512": "-25764069248041575840445/4052813307011686658642688",
+      "valid_gamma_closed_lower": "1506006/8369849",
+      "valid_gamma_open_upper": "47/260"
+    }
+  ],
+  "projection_examples": [
+    {
+      "alpha": "2",
+      "distinct_reference_collision_cuts_per_projected_axis": 1,
+      "independent_brute_fiber_checks": 3,
+      "nonzero_second_difference_checks": 12,
+      "original_four_dimensional_constant_regions": 16,
+      "projected_affine_region_lower_bound": 8,
+      "radius": 2640,
+      "scope": "separable synthetic wealth; exact explicit-affine-partition obstruction, not a general data-structure lower bound",
+      "thresholds_per_coordinate": 1,
+      "total_historical_outside_thresholds": 4
+    },
+    {
+      "alpha": "2",
+      "distinct_reference_collision_cuts_per_projected_axis": 4,
+      "independent_brute_fiber_checks": 3,
+      "nonzero_second_difference_checks": 300,
+      "original_four_dimensional_constant_regions": 81,
+      "projected_affine_region_lower_bound": 125,
+      "radius": 5960,
+      "scope": "separable synthetic wealth; exact explicit-affine-partition obstruction, not a general data-structure lower bound",
+      "thresholds_per_coordinate": 2,
+      "total_historical_outside_thresholds": 8
+    },
+    {
+      "alpha": "2",
+      "distinct_reference_collision_cuts_per_projected_axis": 9,
+      "independent_brute_fiber_checks": 0,
+      "nonzero_second_difference_checks": 2700,
+      "original_four_dimensional_constant_regions": 256,
+      "projected_affine_region_lower_bound": 1000,
+      "radius": 10640,
+      "scope": "separable synthetic wealth; exact explicit-affine-partition obstruction, not a general data-structure lower bound",
+      "thresholds_per_coordinate": 3,
+      "total_historical_outside_thresholds": 12
+    },
+    {
+      "alpha": "2",
+      "distinct_reference_collision_cuts_per_projected_axis": 16,
+      "independent_brute_fiber_checks": 0,
+      "nonzero_second_difference_checks": 13872,
+      "original_four_dimensional_constant_regions": 625,
+      "projected_affine_region_lower_bound": 4913,
+      "radius": 16680,
+      "scope": "separable synthetic wealth; exact explicit-affine-partition obstruction, not a general data-structure lower bound",
+      "thresholds_per_coordinate": 4,
+      "total_historical_outside_thresholds": 16
+    },
+    {
+      "alpha": "35848087/33554432",
+      "distinct_reference_collision_cuts_per_projected_axis": 4,
+      "independent_brute_fiber_checks": 3,
+      "nonzero_second_difference_checks": 300,
+      "original_four_dimensional_constant_regions": 81,
+      "projected_affine_region_lower_bound": 125,
+      "radius": 5960,
+      "scope": "separable synthetic wealth; exact explicit-affine-partition obstruction, not a general data-structure lower bound",
+      "thresholds_per_coordinate": 2,
+      "total_historical_outside_thresholds": 8
+    }
+  ],
+  "total_nonzero_crease_checks": 17184
+}

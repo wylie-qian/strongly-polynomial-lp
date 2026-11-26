@@ -1,0 +1,306 @@
+{
+  "actual_trace": {
+    "physical_dimension": 8,
+    "positive_rank": 4,
+    "family": "G=(I-P_cycle)/16 + 2^(-L) H; C=row[I|G]",
+    "H": [
+      [
+        0,
+        0,
+        -4,
+        16
+      ],
+      [
+        1,
+        0,
+        0,
+        -16
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "L": 59,
+    "parameters": {
+      "n": 8,
+      "D": 7359,
+      "K": 49,
+      "q_bits": 65,
+      "type_radius_bits": 926240,
+      "P": 31,
+      "E": 39
+    },
+    "original_paper_cutoff": 640006,
+    "precision_scope": "Actual Stage16 stable-basis reduced precision. At original-paper E=640006 this same L=59 matrix is not truncated.",
+    "actual_prices": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "actual_labels": [
+      [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "actual_pivots": [
+      [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "positive_slot_maxima": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "3/8000",
+      "3/8000",
+      "3/8000",
+      "3/8000"
+    ],
+    "calibration_restarts": 1,
+    "proxy_pairs": [
+      [
+        -59,
+        -59
+      ],
+      [
+        -57,
+        -57
+      ],
+      [
+        -55,
+        -55
+      ],
+      [
+        -4,
+        -4
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "one_or_two_cached_original_rows_exit": false,
+    "both_gain_seeds_on_both_sides_exit": false,
+    "both_one_sided_eliminations_exit": false,
+    "cold_exact_diagonal_chart": false,
+    "cold_error_rank": 4,
+    "row_max_repeat_table_identical": true,
+    "row_max_repeat_original_cache_identical": true,
+    "new_original_row_span_dimension_on_repeat": 0,
+    "new_proxy_value_on_repeat": false,
+    "true_coordinate_sides": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "strict_original_negative_witness": [
+      "13510798882111491/10384593717069655257060992658440192",
+      "6755399441055741/5192296858534827628530496329220096",
+      "108086391056891853/83076749736557242056487941267521536",
+      "108086391056891961/83076749736557242056487941267521536",
+      "1",
+      "144115188075855923/144115188075855872",
+      "72057594037927933/72057594037927936",
+      "144115188075855869/144115188075855872"
+    ],
+    "short_circuit_zero_columns": [
+      4,
+      5,
+      6
+    ],
+    "failed_original_maximal_minor_columns": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "failed_original_minor": "-8769009823985417752611024240117635118911553798141/6901746346790563787434755862277025452451108972170386555162524223799296",
+    "escape_kind": "one direct original basis change, no third calibrated quote",
+    "new_positive_basis": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "new_negative_basis": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "new_negative_fundamental_rows_nonnegative": true,
+    "target_certificate": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "576460752303423488/3",
+      "5196450266065434761514570461391565239733196947456/27043212804868893898596335048021",
+      "576460752303423488/3",
+      "15589350798196297794172638215640340200064274137088/81129638414606681695789005144063"
+    ],
+    "combined_original_certificate_covers_all_coordinates": true,
+    "combined_original_certificate": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "9230749970728583091232829366861824/12009599006321323",
+      "748887407420851422390883315741938826066621305284145767248109240320/974334424887268639179002693346403902101283755349",
+      "2305843009213693952/3",
+      "20785801064261730824921589165422719948830040653824/27043212804868893898596335048021"
+    ],
+    "candidate_radius_scope": "No numerical candidate radius is required. For every valid published R>=2, explicit false-positive and negative candidate words survive the first zero reply, and the repeated reply deletes none.",
+    "scope": "A real cold fixed point of the specified cheap filters and row-max rule, followed by an exact original-minor basis escape. It does not refute a solver that tries this escape immediately, or the full rank/codimension enumeration from Stage17."
+  },
+  "arbitrary_rank_family_checks": [
+    {
+      "dimension": 8,
+      "rank": 4,
+      "L": 59,
+      "cofactor_positivity_norm_condition": true,
+      "all_inverse_entries_negative": true,
+      "perturbation_rank": 4,
+      "cold_basic_single_and_pair_scan": false,
+      "cold_gain_and_one_sided_elimination": false,
+      "new_basis_one_row_target_exit": true,
+      "new_basis_rows_cover_all_coordinates": true,
+      "minimum_old_negative_basis_rows_in_any_nonzero_nonnegative_combination": 4,
+      "calibration_executed_for_this_case": true,
+      "scope": "Original exact algebra checks. Only dimension 8 is actually calibrated; the larger cold-pivot and truncation statements are the separately stated family proof."
+    },
+    {
+      "dimension": 16,
+      "rank": 8,
+      "L": 62,
+      "cofactor_positivity_norm_condition": true,
+      "all_inverse_entries_negative": true,
+      "perturbation_rank": 8,
+      "cold_basic_single_and_pair_scan": false,
+      "cold_gain_and_one_sided_elimination": false,
+      "new_basis_one_row_target_exit": true,
+      "new_basis_rows_cover_all_coordinates": true,
+      "minimum_old_negative_basis_rows_in_any_nonzero_nonnegative_combination": 8,
+      "calibration_executed_for_this_case": false,
+      "scope": "Original exact algebra checks. Only dimension 8 is actually calibrated; the larger cold-pivot and truncation statements are the separately stated family proof."
+    },
+    {
+      "dimension": 24,
+      "rank": 12,
+      "L": 64,
+      "cofactor_positivity_norm_condition": true,
+      "all_inverse_entries_negative": true,
+      "perturbation_rank": 12,
+      "cold_basic_single_and_pair_scan": false,
+      "cold_gain_and_one_sided_elimination": false,
+      "new_basis_one_row_target_exit": true,
+      "new_basis_rows_cover_all_coordinates": true,
+      "minimum_old_negative_basis_rows_in_any_nonzero_nonnegative_combination": 12,
+      "calibration_executed_for_this_case": false,
+      "scope": "Original exact algebra checks. Only dimension 8 is actually calibrated; the larger cold-pivot and truncation statements are the separately stated family proof."
+    }
+  ],
+  "repeat_guard": {
+    "valid_for_every_radius_at_least": 2,
+    "explicit_positive_survivor": [
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "explicit_negative_survivor": [
+      0,
+      null,
+      null,
+      null,
+      1,
+      null,
+      null,
+      null
+    ],
+    "repeated_reply_pair_retention": "1",
+    "old_positive_reply_direction_value": "-1",
+    "anchored_descent_direction": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "independent_tie_and_absence_cases": 20,
+    "no_global_compressor_radius_replaced": true
+  }
+}
