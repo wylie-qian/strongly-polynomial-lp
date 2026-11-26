@@ -1,14 +1,15 @@
 # 强多项式线性规划研究
 
-这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的第八轮独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
+这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的后续独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
 
-**从[第八轮研究报告](research/stage8/README.md)开始。** 本轮给出仅凭坐标标签判断一族真实 LP 可行性的匹配查询下界，并将原专家池的逐事件路径下界、精确校准行与矩阵乘法的归约分别落实到具体实例。对一般显式 LP，另外给出一个条件数有界、最优值相差常数的二次输入访问下界。
+**最新进展见[第九轮研究报告](research/stage9/README.md)。** 在一般显式 LP 上，仅输出一个精确最优值已经需要二次量级的非线性算术门。本轮提供可重建的 Lean 证明。
 
 | 资产 | 内容 |
 |---|---|
 | [原始 ZIP](assets/lp_structure7_proofs_2026_11_26.zip) | 收到的归档原件 |
 | [第七轮报告](assets/stage7/lp_structure7_2026_11_26.md) · [第六轮报告](assets/stage7/lp_structure6_2026_11_26.md) | 原始数学推导与尚缺的算法接口 |
 | [原 Lean 项目](assets/stage7/lean) | 固定依赖、源码、原构建日志、319 条具名定理清单及公理审计 |
+| [第九轮算术下界与 Lean](research/stage9/README.md) | 固定目标与右端的实际 LP、比较程序及乘除门计费 |
 | [第八轮验证与文献](research/stage8/README.md#复现与证据) | 独立精确实验、各命题的证据与适用范围 |
 
 原始 ZIP 的 SHA-256 为 `f018342b12d2cff24cd8b4995b51dbee0a8c2099e483de42b7f80b2e4ea99739`。执行 `python3 assets/verify.py` 会核对 ZIP、自带清单的 58 个条目和全部 59 个解压文件。另加 `--upstream` 可核对引用的 19 个公开 TeX 文件。第七轮清单存的是每个上游 Git blob **再附加一个 LF 字节**后的 SHA-256；按此约定 19 项均吻合。该脚本同时打印各上游文件的原始 SHA-256。[来源清单](assets/stage7/source_manifest.json)
