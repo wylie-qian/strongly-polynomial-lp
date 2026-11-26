@@ -2,13 +2,14 @@
 
 这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的后续独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
 
-**最新进展见[第十轮研究报告](research/stage10/README.md)。** 如果先从矩阵保存 $k$ 个可微实数，再按查询求一个精确 LP 最优值，某次查询的在线乘除次数 $g$ 满足 $k+2g\ge mn$。
+**最新进展见[第十一轮研究报告](research/stage11/README.md)。** 对一个显式 LP 族，仅返回最优值就至少需要 $mn$ 次乘除。若查询向量的连续函数可以免费读取，这个门数恰好可达。
 
 | 资产 | 内容 |
 |---|---|
 | [原始 ZIP](assets/lp_structure7_proofs_2026_11_26.zip) | 收到的归档原件 |
 | [第七轮报告](assets/stage7/lp_structure7_2026_11_26.md) · [第六轮报告](assets/stage7/lp_structure6_2026_11_26.md) | 原始数学推导与尚缺的算法接口 |
 | [原 Lean 项目](assets/stage7/lean) | 固定依赖、源码、原构建日志、319 条具名定理清单及公理审计 |
+| [第十一轮乘除下界与 Lean](research/stage11/README.md) | 最坏至少 $mn$ 次乘除及达到下界的计费模型 |
 | [第十轮预处理下界与 Lean](research/stage10/README.md) | 可微矩阵缓存和在线乘除次数的权衡 |
 | [第九轮算术下界与 Lean](research/stage9/README.md) | 固定目标与右端的实际 LP、比较程序及乘除门计费 |
 | [第八轮验证与文献](research/stage8/README.md#复现与证据) | 独立精确实验、各命题的证据与适用范围 |
