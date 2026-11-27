@@ -1,0 +1,273 @@
+{
+  "calibration.py": {
+    "arguments": [],
+    "sha256": "0429bbf3ea864413a182d468891852e7fc948f8ae93654782f99dc9320be2ca4",
+    "result": {
+      "affine_signs": 1155,
+      "cache_family": {
+        "batches": 350,
+        "cache_hits": 2780,
+        "distinct_mother_values": 70,
+        "max_batch": 6,
+        "mother_decodes": 70
+      },
+      "cold": {
+        "dyadic_rays": [
+          {
+            "batches": 5,
+            "cache_hits": 7,
+            "max_batch": 2,
+            "mother_decodes": 3,
+            "restarts": 1
+          },
+          {
+            "batches": 5,
+            "cache_hits": 7,
+            "max_batch": 2,
+            "mother_decodes": 3,
+            "restarts": 1
+          }
+        ],
+        "exchanges": 1,
+        "exchanging_chart": {
+          "batches": 5,
+          "cache_hits": 17,
+          "max_batch": 6,
+          "mother_decodes": 21
+        },
+        "labels": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "dense_swaps": {
+        "distinct_sweep_neighbors": 118,
+        "exchanges": 2
+      },
+      "power_decodes": {
+        "digit rejection": 1804,
+        "success": 854,
+        "terminal rejection": 414
+      },
+      "projection_certificates": 847
+    }
+  },
+  "cells.py": {
+    "arguments": [],
+    "sha256": "3eb707b33698b5e5d4eba426718ea69ec8998f750191f7553b1c2c57de1b36e6",
+    "result": {
+      "dense_marginal_checks": 42,
+      "refinements": 42,
+      "seven_slot_tied_cells": 2786,
+      "strict_phantom_losses": 42,
+      "witnessed_cells": 23140
+    }
+  },
+  "charge.py": {
+    "arguments": [],
+    "sha256": "1587110d7220864cae7ddb78faab40b02d8dba464c3f8b239288b3fc10a21352",
+    "result": [
+      "k=4: r=21907, boundary=23115, a<38.441, eps=0.004435143862, sigma=0.001054897569, M<3, regular margin=5.31e-07, boundary margin=4.64e-05",
+      "k=5: r=50387, boundary=53165, a<32.777, eps=0.004823322332, sigma=0.00150503233, M<4, regular margin=8.87e-07, boundary margin=2.94e-05",
+      "k=6: r=141177, boundary=148943, a<30.821, eps=0.004649215445, sigma=0.001714495044, M<7, regular margin=3.65e-07, boundary margin=1.48e-05",
+      "k=7: r=425235, boundary=448625, a<30.509, eps=0.004172105042, sigma=0.001706543589, M<12, regular margin=2.57e-07, boundary margin=7.1e-06",
+      "mixed quotes 34.52671 total 47.52671 peak 20.25",
+      "market bits quotes 34.79525 total 47.79525 peak 20.25",
+      "k=4: relaxed condition forces a>29.2 (57 exact intervals)",
+      "k=5: relaxed condition forces a>27.8 (108 exact intervals)",
+      "k=6: relaxed condition forces a>27.9 (83 exact intervals)",
+      "k=7: relaxed condition forces a>28.7 (78 exact intervals)",
+      "consistent-label and pointwise-transfer sharpness examples passed"
+    ]
+  },
+  "hit.py": {
+    "arguments": [],
+    "sha256": "dbed8917af002cae5e311386c9aa84e18cb1e1834b787157e5ca06cbc6e93699",
+    "result": {
+      "current_effective_widths": {
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "exponent_certificate": {
+        "intervals_by_effective_width": {
+          "2": 5,
+          "3": 13,
+          "4": 25,
+          "5": 195,
+          "6": 65,
+          "7": 17,
+          "8": 9,
+          "9": 7,
+          "10": 5,
+          "11": 3,
+          "12": 3
+        },
+        "strict_lower_bound": "139/5"
+      },
+      "finite_witness": {
+        "alleged_cap": 2350.930491176306,
+        "joint_mass_required": 0.029724947229192795,
+        "joint_mass_upper": 0.020071464476267894,
+        "nested_layers": 95,
+        "saturation_layers": 13,
+        "slots_decimal_digits": 143
+      },
+      "real_feedback": {
+        "menu_gains": 124754,
+        "successful_quotes": 10,
+        "top_sets": 114
+      },
+      "systematic_counterexample": {
+        "child_tuple_mass": "1/5",
+        "parent_tuple_mass": 0
+      }
+    }
+  },
+  "market.py": {
+    "arguments": [
+      "--delayed"
+    ],
+    "sha256": "00841e4365c244dad702790897a675e5cfda398640a29d31a471e5f311e0d74d",
+    "result": [
+      "circulation: {'one_bit_negative_arcs': 1549, 'phases': 10516, 'frozen_arcs': 305, 'frozen_at_capacity': 66, 'exhaustive_circulations': 197}",
+      "market: {'all_feedback_settlements': 384, 'reference_markets': 72, 'one_bit_negative_arcs': 12489, 'phases': 9969, 'exhaustive_price_grids': 54, 'frozen_arcs': 44, 'frozen_at_capacity': 0}",
+      "empty-history market: {'strictly_rounded_real_markets': 72, 'real_market_feedback': 308, 'quantized_real_market_feedback': 308, 'real_markets': 77, 'one_bit_negative_arcs': 1981, 'phases': 154} [[-1, 0, 1], [1, 0, -1], [1]]",
+      "dormant capital: {'strict_group_rounding': 5166, 'idle_holdouts': 2880, 'group_fee_checks': 5760, 'pooled_balance_checks': 480}",
+      "explicit-bit schedule: {'unchanged_tree_total': '47.545274', 'funded_dormant_queries': '34.52470318', 'funded_dormant_total': '47.52470318', 'peak': '20.25'}",
+      "delayed quantized market: {'scaling_phases': 176, 'quantized_quotes': 84, 'rounded_markets': 82, 'all_feedback_checks': 336} [(-1, 42, 2), (1, 42, 2)]"
+    ]
+  },
+  "rates.py": {
+    "arguments": [],
+    "sha256": "92d3720abdf3d508386ab8ec40ac1a17b118785bca841825217ace1e89dafa7c",
+    "result": {
+      "schedule_limit_not_claimed_as_an_attained_bound": "1786088791078942323/38833863829397000",
+      "certificates": {
+        "stage25": {
+          "slots": [
+            7,
+            6,
+            5,
+            4
+          ],
+          "quotas": [
+            "27993050661/1000000000",
+            "1",
+            "1",
+            "75003/100000"
+          ],
+          "blocks": [
+            5598611,
+            175000,
+            150000,
+            93754
+          ],
+          "blocks_total": 6017365,
+          "leaf_credit": "1184782351583945864671417/1184782351571073073000000",
+          "queries_per_epoch": "34743080661/1000000000",
+          "calibration": "925001/100000",
+          "mixed_total": "45993090661/1000000000",
+          "market_bit_total": "45993090661/1000000000",
+          "reported": "459931/10000",
+          "worst_quote": "81/4",
+          "mixed_gain_at_reported_bound": "776087/500000",
+          "market_bit_gain_at_reported_bound": "910449/500000"
+        },
+        "fewer_blocks": {
+          "slots": [
+            7,
+            6,
+            5,
+            4
+          ],
+          "quotas": [
+            "27985931551/1000000000",
+            "1",
+            "1",
+            "759/1000"
+          ],
+          "blocks": [
+            22389,
+            700,
+            600,
+            380
+          ],
+          "blocks_total": 24069,
+          "leaf_credit": "1184782351606665710604747/1184782351571073073000000",
+          "queries_per_epoch": "34744931551/1000000000",
+          "calibration": "9251/1000",
+          "mixed_total": "45995931551/1000000000",
+          "market_bit_total": "45995931551/1000000000",
+          "reported": "11499/250",
+          "worst_quote": "81/4",
+          "mixed_gain_at_reported_bound": "774637/500000",
+          "market_bit_gain_at_reported_bound": "908999/500000"
+        },
+        "soda_2024": {
+          "slots": [
+            7,
+            6,
+            5,
+            4
+          ],
+          "quotas": [
+            "7047872231/250000000",
+            "1",
+            "1",
+            "1/2"
+          ],
+          "blocks": [
+            225532,
+            7000,
+            6000,
+            2500
+          ],
+          "blocks_total": 241032,
+          "leaf_credit": "296195587895477062774707/296195587892768268250000",
+          "queries_per_epoch": "8672872231/250000000",
+          "calibration": "9501/1000",
+          "mixed_total": "11548122231/250000000",
+          "market_bit_total": "11548122231/250000000",
+          "reported": "46192489/1000000",
+          "worst_quote": "81/4",
+          "mixed_gain_at_reported_bound": "270557/200000",
+          "market_bit_gain_at_reported_bound": "1621509/1000000"
+        },
+        "fewer_quotes": {
+          "slots": [
+            7,
+            6,
+            5
+          ],
+          "quotas": [
+            "292864217/10000000",
+            "1",
+            "1/4"
+          ],
+          "blocks": [
+            234292,
+            7000,
+            1500
+          ],
+          "blocks_total": 242792,
+          "leaf_credit": "308207994642509989/308207994477530000",
+          "queries_per_epoch": "345364217/10000000",
+          "calibration": "9251/1000",
+          "mixed_total": "472874217/10000000",
+          "market_bit_total": "472874217/10000000",
+          "reported": "23643711/500000",
+          "worst_quote": "81/4",
+          "mixed_gain_at_reported_bound": "64463/250000",
+          "market_bit_gain_at_reported_bound": "32911/62500"
+        }
+      }
+    }
+  }
+}
