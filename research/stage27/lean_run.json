@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-27T23:27:38+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.PooledMarket24",
+    "replaying LPBounds.Decoder24"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "6ec53cdbb38124dc52154dd7e00b8d1946675d8d633cdf92575d4fd5d005739a",
+  "axioms": [
+    "'Stage27Audit.exactOfShortKernel' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage27Audit.mixtureError' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage27Audit.cashAfterCuts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage27Audit.mixedSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage27Audit.marketBitSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "Existing library, actual kernel replays, short-kernel implication, mixture error, settled cash, and the two rational schedules."
+}

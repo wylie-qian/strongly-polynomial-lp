@@ -1,0 +1,565 @@
+{
+  "decoder.py": {
+    "sha256": "bbaed526432f4e403066910f1935e794b7372387c53d57cbf653772b3296c9f3",
+    "result": {
+      "budgets": {
+        "lattice_reduction": "57/4",
+        "ordinary_quote": 8,
+        "separating_modulus": "73/4",
+        "verified_mother_request": 6
+      },
+      "market": {
+        "cold_restarts": 2,
+        "market_quotes": 77
+      },
+      "moduli": {
+        "bounded_vectors": 14437,
+        "inputs": 85,
+        "nonzero_kernel_vectors": 62
+      },
+      "peeled_residual": {
+        "exact_peeled_residual_tests": 5103
+      },
+      "projection": {
+        "exact_alias_rejections": 15,
+        "near_targets": 4789,
+        "powered_small": 4,
+        "wide_targets": 27
+      }
+    }
+  },
+  "width.py": {
+    "sha256": "01ba8a98c2ff48cb36f146543758558ac13a753fafa863b12c2e6401e3e9c9a6",
+    "result": [
+      "Large-log certificates: 1250, accepted: 7",
+      "Small-log certificates: 4025",
+      "A new target can alias zero under a modulus with a saturated short kernel.",
+      "Canonical tables under exact positive column scaling: 81",
+      "Two real four-column matrices have the same minor signs and order, with distinct cycle sums.",
+      "Exact-cover circuit ratios: 64, exact covers: 3"
+    ]
+  },
+  "market.py": {
+    "sha256": "ac1ecd6cda8068773e38005179774b43239ff19917fbd28f2f9a59f270c9a293",
+    "result": {
+      "flow": {
+        "changes": 5,
+        "feedbacks": 1984,
+        "longest_potential": 13,
+        "markets": 80
+      },
+      "partition": {
+        "bands": 1367,
+        "refunds": 72,
+        "sparse_carry": 72,
+        "telescoping": 5756
+      },
+      "real_labels": {
+        "calibrated_quotes": 8,
+        "clearings": 32,
+        "cold_restarts": 2
+      },
+      "schedules": {
+        "bits": {
+          "block_counts": [
+            229,
+            7,
+            6
+          ],
+          "credit": "30820799448350537463/30820799447753000000",
+          "overall": "45588327139/1000000000",
+          "queries_per_epoch": "34588317139/1000000000",
+          "quotas": [
+            "28.588327139",
+            "1",
+            ".99999"
+          ],
+          "slots": [
+            7,
+            6,
+            5
+          ],
+          "worst_quote": "81/4"
+        },
+        "bits_c8": {
+          "block_counts": [
+            223,
+            7,
+            6,
+            5
+          ],
+          "credit": "592391175792080520756869/592391175785536536500000",
+          "overall": "22397333977/500000000",
+          "queries_per_epoch": "17397328977/500000000",
+          "quotas": [
+            "27.794667954",
+            "1",
+            "1",
+            ".99999"
+          ],
+          "slots": [
+            7,
+            6,
+            5,
+            4
+          ],
+          "worst_quote": "81/4"
+        },
+        "mixed": {
+          "block_counts": [
+            237,
+            7
+          ],
+          "credit": "940317889027549/940317889000000",
+          "overall": "45519132969/1000000000",
+          "queries_per_epoch": "34519122969/1000000000",
+          "quotas": [
+            "29.519122969",
+            "1"
+          ],
+          "slots": [
+            7,
+            6
+          ],
+          "worst_quote": "81/4"
+        },
+        "mixed_c8": {
+          "block_counts": [
+            229,
+            7,
+            6
+          ],
+          "credit": "30820799448350537463/30820799447753000000",
+          "overall": "44588327139/1000000000",
+          "queries_per_epoch": "34588317139/1000000000",
+          "quotas": [
+            "28.588327139",
+            "1",
+            ".99999"
+          ],
+          "slots": [
+            7,
+            6,
+            5
+          ],
+          "worst_quote": "81/4"
+        },
+        "mixed_shared_c8": {
+          "block_counts": [
+            237,
+            7
+          ],
+          "credit": "940317889003807/940317889000000",
+          "overall": "44519132867/1000000000",
+          "queries_per_epoch": "34519122867/1000000000",
+          "quotas": [
+            "29.519132867",
+            ".99999"
+          ],
+          "slots": [
+            7,
+            6
+          ],
+          "worst_quote": "81/4"
+        }
+      }
+    }
+  },
+  "flow.py": {
+    "sha256": "49ecaa14e89d5bd34ff8a96236170048166ee8cbb30704829554be6e109f8dd2",
+    "result": {
+      "markets": {
+        "changes": 6179,
+        "component_cdf": 8303,
+        "feedbacks": 192,
+        "fine_cells": 33900,
+        "first_discard": 24,
+        "flow_oracles": 24,
+        "markets": 24,
+        "menus": 16748,
+        "non_singleton_bands": 914,
+        "pivot_merges": 7454,
+        "preserved_gains": 176200,
+        "second_discard": 24
+      },
+      "ranks": {
+        "negative_cycles": 256,
+        "rank_checks": 8064,
+        "shared_half_keys": 255,
+        "tight_cycles": 3536
+      }
+    }
+  },
+  "trajectory.py": {
+    "sha256": "63a7f07d1c727e76d0aebee1252bb9476a203f726fca9da7bbe06d6fa193d359",
+    "result": [
+      {
+        "cross_group_refunds": 168,
+        "cross_pivot_representatives": 1008,
+        "distinct_price_and_label_pairs": 3,
+        "feedback_checks": 84,
+        "groupwise_signatures": 3688,
+        "joint_signatures": 1400,
+        "markets": 21,
+        "physical_cash_checks": 7728,
+        "returned_roots": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "side": -1,
+        "successful_quotes": 21
+      },
+      {
+        "cross_group_refunds": 168,
+        "cross_pivot_representatives": 216,
+        "distinct_price_and_label_pairs": 3,
+        "feedback_checks": 84,
+        "groupwise_signatures": 888,
+        "joint_signatures": 384,
+        "markets": 21,
+        "physical_cash_checks": 2544,
+        "returned_roots": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "side": 1,
+        "successful_quotes": 21
+      },
+      {
+        "cross_group_refunds": 56,
+        "cross_pivot_representatives": 116,
+        "distinct_price_and_label_pairs": 2,
+        "feedback_checks": 44,
+        "groupwise_signatures": 420,
+        "joint_signatures": 160,
+        "markets": 11,
+        "physical_cash_checks": 1168,
+        "returned_roots": [
+          [
+            0,
+            0
+          ]
+        ],
+        "side": 1,
+        "successful_quotes": 11
+      }
+    ]
+  },
+  "cash.py": {
+    "sha256": "9738eff3ac42454aa81c83c21135333f58d3828ae9dfd8abbbcb192370113bb9",
+    "result": {
+      "high_slots": 50,
+      "parent_high_mass": 0.11017382707569913,
+      "calibrated_labels_of_representative_lp": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "miniature_exact_market": {
+        "unique_optimal_prices": 23,
+        "leaf_level_cash_checks": 9
+      },
+      "tail": [
+        {
+          "fanout": 263001,
+          "child_high_mass": 0.36078722439837246,
+          "cash_tail_fraction_strict_lower": 0.9909950717228713,
+          "band_to_parent_worst_density": 16538.13015341699
+        },
+        {
+          "fanout": 425235,
+          "child_high_mass": 0.36078722439837246,
+          "cash_tail_fraction_strict_lower": 0.9909950717327001,
+          "band_to_parent_worst_density": 16538.13015341699
+        }
+      ],
+      "legal_tail": [
+        {
+          "main_support": 81543249,
+          "high_slots": 2779451,
+          "depth": 45,
+          "fanout": 263001,
+          "filtered_tail_fraction_strict_lower": 0.8188440050764604
+        },
+        {
+          "main_support": 81543249,
+          "high_slots": 2779451,
+          "depth": 45,
+          "fanout": 425235,
+          "filtered_tail_fraction_strict_lower": 0.8774714284984703
+        }
+      ],
+      "general_tree": {
+        "dormant_horizon": 60,
+        "rows": [
+          {
+            "slots": 7,
+            "fanout": 425123,
+            "exponent_strict_upper": "30.507769",
+            "regular_margin": 7.514725698903084e-09,
+            "boundary_margin": 6.654956206788378e-06,
+            "epsilon": 0.004172105042,
+            "sigma": 0.001706993183
+          },
+          {
+            "slots": 6,
+            "fanout": 141145,
+            "exponent_strict_upper": "30.8201248",
+            "regular_margin": 2.363499983112198e-08,
+            "boundary_margin": 1.442461754563087e-05,
+            "epsilon": 0.004649215445,
+            "sigma": 0.00171488375
+          },
+          {
+            "slots": 5,
+            "fanout": 50367,
+            "exponent_strict_upper": "32.77456",
+            "regular_margin": 3.413962370531337e-08,
+            "boundary_margin": 2.8838450322122393e-05,
+            "epsilon": 0.004823322332,
+            "sigma": 0.001505629957
+          },
+          {
+            "slots": 4,
+            "fanout": 21903,
+            "exponent_strict_upper": "38.4401005",
+            "regular_margin": 1.7690796730441752e-07,
+            "boundary_margin": 4.617095054864851e-05,
+            "epsilon": 0.004435143862,
+            "sigma": 0.001055090218
+          }
+        ],
+        "stage26_cost_model_total_bound": 45.79346257,
+        "worst_quote": 20.25
+      }
+    }
+  },
+  "alternatives.py": {
+    "sha256": "88632391a999ea5b53f22c61b90f4983fdc5b8f2827b07bb829d51bd65ff7959",
+    "result": {
+      "actual_calibration": {
+        "actual_restarts": 2,
+        "successful_actual_quotes": 10,
+        "wrong_initial_labels": 2,
+        "integer_repairs": 8
+      },
+      "LP_outputs": [
+        {
+          "side": 1,
+          "outcome": "feasible",
+          "bisection_successes_in_final_epoch": 4
+        },
+        {
+          "side": -1,
+          "outcome": "infeasible",
+          "bisection_successes_in_final_epoch": 4
+        }
+      ],
+      "signed_widths": 1500,
+      "integer_feedback": 140,
+      "directed_history_inequalities": 19600,
+      "slow_exact_iterations": 95,
+      "delayed_cover_prefixes": 4096
+    }
+  },
+  "rates.py": {
+    "sha256": "39768051b29ffdddec9fb05890abf7bd08d33408d5ba46488511ea6f8136925e",
+    "result": {
+      "conditional_on_internal_cash_tail": {
+        "market_bits": {
+          "complete_searches_per_epoch": 4,
+          "credit": "570397445252281849109642569707156766356689/570397445237792827990533563624841270000000",
+          "including_restart_per_quote": "20.250000000",
+          "quotes_per_epoch": "33.765993766",
+          "rows": [
+            {
+              "blocks": 215,
+              "cost_through_segment": "43.765994766",
+              "market_per_quote": "11.000001000",
+              "quota": "26.765993766",
+              "slots": 7
+            },
+            {
+              "blocks": 7,
+              "cost_through_segment": "43.765994766",
+              "market_per_quote": "10.000001000",
+              "quota": "1.000000000",
+              "slots": 6
+            },
+            {
+              "blocks": 6,
+              "cost_through_segment": "43.765994766",
+              "market_per_quote": "9.000001000",
+              "quota": "1.000000000",
+              "slots": 5
+            },
+            {
+              "blocks": 3000000,
+              "cost_through_segment": "43.765994766",
+              "market_per_quote": "8.000001000",
+              "quota": "1.000000000",
+              "slots": 4
+            }
+          ],
+          "total": "43.765994766"
+        },
+        "mixed": {
+          "complete_searches_per_epoch": 4,
+          "credit": "905495266301746527163/905495266300820000000",
+          "including_restart_per_quote": "20.250000000",
+          "quotes_per_epoch": "33.426726767",
+          "rows": [
+            {
+              "blocks": 228,
+              "cost_through_segment": "43.426726767",
+              "market_per_quote": "9.000000000",
+              "quota": "28.426726767",
+              "slots": 7
+            },
+            {
+              "blocks": 7,
+              "cost_through_segment": "43.426726767",
+              "market_per_quote": "8.000000000",
+              "quota": "1.000000000",
+              "slots": 6
+            }
+          ],
+          "total": "43.426726767"
+        },
+        "required_fraction": "18/25"
+      },
+      "market_bits": {
+        "complete_searches_per_epoch": 4,
+        "credit": "1184584988758288761492535245087194729146703/1184584988726044412915091701976255150677691",
+        "improvement_since_stage24": "3.020574459",
+        "improvement_this_activation": "1.001276477",
+        "including_restart_per_quote": "20.250000000",
+        "quotes_per_epoch": "34.793422541",
+        "rows": [
+          {
+            "blocks": 223,
+            "cost_through_segment": "44.793423541",
+            "market_per_quote": "11.000001000",
+            "quota": "27.793422541",
+            "slots": 7
+          },
+          {
+            "blocks": 7,
+            "cost_through_segment": "44.793423541",
+            "market_per_quote": "10.000001000",
+            "quota": "1.000000000",
+            "slots": 6
+          },
+          {
+            "blocks": 6,
+            "cost_through_segment": "44.793423541",
+            "market_per_quote": "9.000001000",
+            "quota": "1.000000000",
+            "slots": 5
+          },
+          {
+            "blocks": 3000000,
+            "cost_through_segment": "44.793423541",
+            "market_per_quote": "8.000001000",
+            "quota": "1.000000000",
+            "slots": 4
+          }
+        ],
+        "total": "44.793423541"
+      },
+      "mixed": {
+        "complete_searches_per_epoch": 4,
+        "credit": "940253246924654552842/940253246905122870853",
+        "improvement_since_stage24": "3.027370222",
+        "improvement_this_activation": "1.276796240",
+        "including_restart_per_quote": "20.250000000",
+        "quotes_per_epoch": "34.517903778",
+        "rows": [
+          {
+            "blocks": 237,
+            "cost_through_segment": "44.517903778",
+            "market_per_quote": "9.000000000",
+            "quota": "29.517903778",
+            "slots": 7
+          },
+          {
+            "blocks": 7,
+            "cost_through_segment": "44.517903778",
+            "market_per_quote": "8.000000000",
+            "quota": "1.000000000",
+            "slots": 6
+          }
+        ],
+        "total": "44.517903778"
+      },
+      "ordinary_fanout": {
+        "4": 21903,
+        "5": 50367,
+        "6": 141145,
+        "7": 425123
+      },
+      "seven_slots_only": {
+        "market_bits": {
+          "complete_searches_per_epoch": 4,
+          "credit": "30507768978/30507768977",
+          "including_restart_per_quote": "20.250000000",
+          "quotes_per_epoch": "34.507768978",
+          "rows": [
+            {
+              "blocks": 245,
+              "cost_through_segment": "47.507769978",
+              "market_per_quote": "11.000001000",
+              "quota": "30.507768978",
+              "slots": 7
+            }
+          ],
+          "total": "47.507769978"
+        },
+        "mixed": {
+          "complete_searches_per_epoch": 4,
+          "credit": "30507768978/30507768977",
+          "including_restart_per_quote": "20.250000000",
+          "quotes_per_epoch": "34.507768978",
+          "rows": [
+            {
+              "blocks": 245,
+              "cost_through_segment": "45.507768978",
+              "market_per_quote": "9.000000000",
+              "quota": "30.507768978",
+              "slots": 7
+            }
+          ],
+          "total": "45.507768978"
+        }
+      },
+      "tree_rate_upper": {
+        "4": "38.440100459",
+        "5": "32.774559933",
+        "6": "30.820124789",
+        "7": "30.507768977"
+      }
+    }
+  }
+}
