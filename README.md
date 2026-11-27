@@ -2,7 +2,9 @@
 
 这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的后续独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
 
-**第二十一轮将通用 LP 的最坏总上界从混合模型的 181.86 次方降到 79.75 次方。市场短数全部逐位付费时，从 185.86 次方降到 83.75 次方。** 六个价格搜索块各自初始化专家财富，保留完整祖先报价和共享校准器。只用旧四槽参数已经达到 87.99/91.99。按五、五、四、四、三、三槽分配深度，再用代表市场选价和每价 $\widetilde O(N^{13})$ 的校准，即得这轮的主结果。总成本目前由更新实际财富索引决定。Lean 核验了分块的成功保证、局部支付、价格误差和指数账本。完整 LP 的运行时间还使用纸面的索引、重启与恢复证明。[第二十一轮报告与复现](research/stage21/README.md) · [完整账本](research/stage21/block-cost.md) · [Lean 核验记录](research/stage21/lean_verification.json)
+**第二十二轮将通用 LP 的确定性最坏总上界从混合模型的 79.75 次方降到 69.70 次方。显式支付市场短数的位运算时，从 83.75 次方降到 71.33 次方。** 两份排程同时将每次真实报价的最坏开销压到 $\widetilde O(N^{20.25})$，包含财富结算、历史合并、后台工作和失败时的同步重建。两列沿用原稿对原始 LP 系数的标量计费。Lean 覆盖财富更新与误差、延迟发布、真实反馈的选支及指数账本，完整几何与算法的时间界另有构造证明。[第二十二轮结果与复现](research/stage22/README.md) · [单次报价与全程的证明](research/stage22/execution.md) · [Lean 核验记录](research/stage22/lean_verification.json)
+
+第二十一轮将通用 LP 的混合总上界从 181.86 次方降到 79.75 次方，市场短数逐位计费从 185.86 次方降到 83.75 次方。六个价格搜索块各自初始化专家财富，保留完整祖先报价和共享校准器，并用确定性代表市场选价。[第二十一轮报告与复现](research/stage21/README.md) · [完整账本](research/stage21/block-cost.md) · [Lean 核验记录](research/stage21/lean_verification.json)
 
 第二十轮完成了价格认证器的实际排序、投影迭代和 $1/8$ 间隙证明，新增精确长步及真实缓存固定点的原基逃逸。当轮通用上界为混合模型 181.86、全部短市场数值逐位实现 185.86。对 $Q^4\to Q^3$ 的固定枢轴、共同平移投影及少量可分项三种改法给出精确障碍，没有把条件目标 139.40 记成已实现收益。缓存行最大价可能重复原价；坏子式能帮助某些族退出，但一般块合并仍可保留任意子 LP。新增45条Lean定理，22个相关模块及245条公开定理完成内核/公理审计，整库构建通过。[第二十轮完整报告](research/stage20/README.md) · [降维接口审计](research/stage20/projection_barriers.md) · [Lean 范围](research/stage20/lean_notes.md)
 
@@ -19,6 +21,7 @@
 | [原始 ZIP](assets/lp_structure7_proofs_2026_11_26.zip) | 收到的归档原件 |
 | [第七轮报告](assets/stage7/lp_structure7_2026_11_26.md) · [第六轮报告](assets/stage7/lp_structure6_2026_11_26.md) | 原始数学推导与尚缺的算法接口 |
 | [原 Lean 项目](assets/stage7/lean) | 固定依赖、源码、原构建日志、319 条具名定理清单及公理审计 |
+| [第二十二轮真实报价与财富历史](research/stage22/README.md) | 同一排程的通用总界 69.70/71.33 与单价 20.25，延迟重建、显式坐标、实际 LP 及 Lean |
 | [第二十一轮分段报价与总上界](research/stage21/README.md) | 通用上界 79.75/83.75、每价校准 13 次方、真实空历史运行、Lean 与预算复核 |
 | [第二十轮降维尝试、长步与完整认证](research/stage20/README.md) | 移除认证器gap前提；三种降维障碍、缓存固定点、坏子式换基及块合并等价 |
 | [第十九轮寄存器、缓存证书与 Lean](research/stage19/README.md) | 通用混合总界 181.86、五类 N29/六类 N30、任意维数价格认证与实际 LP 缓存选价 |

@@ -1,0 +1,136 @@
+{
+  "closed_pricing.py": {
+    "sha256": "86885545a6a59403be06eb135adccb6a246f54946d22cc5669098aba4c7826cd",
+    "output": [
+      "{'sign': -1, 'actual LP calls': 42, 'distinct proposals': 4, 'replayed frames': 28, 'published wealth tables': 2, 'markets with strictly rounded capacity': 41, 'integer-flow augmentations': 3672, 'representative prices sent': 42, 'full-pool feedback checks': 168}",
+      "{'sign': 1, 'actual LP calls': 42, 'distinct proposals': 4, 'replayed frames': 28, 'published wealth tables': 2, 'markets with strictly rounded capacity': 41, 'integer-flow augmentations': 3731, 'representative prices sent': 42, 'full-pool feedback checks': 168}"
+    ]
+  },
+  "factor.py": {
+    "sha256": "805cd3696763f59a402695454732dcacb794f6c55a87804221384a74160761e7",
+    "output": [
+      "{\"discarded_small_capacities\": 905, \"exact_small_counts\": 36, \"half_sum_comparisons\": 14641, \"implicit_sum_ranks\": 1200, \"isolated_heavy_atoms\": 24, \"nonzero_grid_losses\": 29, \"ordered_shadow_products\": 18, \"quantile_gap_checks\": 177, \"schedule_certificates\": {\"no_peak_cap\": {\"leaf_gain\": \"991978596142/991736963679\", \"lookahead_peak\": \"81/4\", \"peak\": \"64\", \"proposal_exponent\": \"276/5\", \"total\": \"3567/50\", \"two_probe_market_charges\": [\"6692/375\", \"31588/1875\", \"60101/3750\", \"38899/2500\", \"707/50\"]}, \"peak_23\": {\"leaf_gain\": \"300835000/300799807\", \"lookahead_peak\": \"81/4\", \"peak\": \"23\", \"proposal_exponent\": \"743/10\", \"total\": \"897/10\", \"two_probe_market_charges\": [\"-33659/750\", \"-28109/750\", \"-22559/750\", \"-17009/750\", \"-11459/750\", \"-5909/750\", \"-359/750\", \"5191/750\", \"10741/750\", \"67/5\"]}}, \"small_after_cancellation\": 2088, \"strict_shadow_debits\": 72, \"thick_leaves\": 10, \"thin_branches\": 547, \"total_mass_grids\": 32, \"translated_bits\": 271}"
+    ]
+  },
+  "lagged_panels.py": {
+    "sha256": "eda577ed21957708c9ddd6a70b0b0720cfe31a4644816c61560f5ab36812aee0",
+    "output": [
+      "-1/False/8 {'physical_quotes': 56, 'strict_float_debits': 0, 'unit_shadow_checks': 7872, 'nonconstant_cells': 500, 'strict_spatial_debits': 556, 'binary_merges': 7, 'distinct_prices': 4, 'background_groups_prepared': 168, 'background_frames_replayed': 42, 'switched_at_root_boundary': 3, 'strict_switch_debits': 2952}",
+      "1/True/9 {'physical_quotes': 63, 'strict_float_debits': 60024, 'unit_shadow_checks': 8856, 'nonconstant_cells': 524, 'strict_spatial_debits': 612, 'binary_merges': 7, 'distinct_prices': 4, 'background_groups_prepared': 224, 'background_frames_replayed': 42, 'switched_at_root_boundary': 3, 'strict_switch_debits': 2952}",
+      "interrupt/0 {'injected_interrupted_request': 1, 'unreplayed_frames_at_interrupt': 0}",
+      "interrupt/17 {'physical_quotes': 17, 'strict_float_debits': 0, 'unit_shadow_checks': 1968, 'nonconstant_cells': 168, 'strict_spatial_debits': 176, 'binary_merges': 1, 'background_groups_prepared': 24, 'injected_interrupted_request': 1, 'unreplayed_frames_at_interrupt': 3}",
+      "interrupt/25 {'physical_quotes': 25, 'strict_float_debits': 0, 'unit_shadow_checks': 2952, 'nonconstant_cells': 192, 'strict_spatial_debits': 232, 'binary_merges': 1, 'background_groups_prepared': 56, 'background_frames_replayed': 8, 'injected_interrupted_request': 1, 'unreplayed_frames_at_interrupt': 3}"
+    ]
+  },
+  "lookahead_audit.py": {
+    "sha256": "3a16e0eb7d248da2409f047c922c07c0e4c3eda1842508da5873d8bb2560bfb2",
+    "output": [
+      "{\"real_runs\": [{\"actual_labels\": 21, \"actual_refunds\": 12, \"checked_experts\": 25, \"double_refunds\": 3, \"hypothetical_prefixes\": 84, \"independent_children\": 9, \"result\": [0, 0], \"sign\": -1}, {\"actual_labels\": 21, \"actual_refunds\": 12, \"checked_experts\": 25, \"double_refunds\": 3, \"hypothetical_prefixes\": 84, \"independent_children\": 9, \"result\": [0, 0], \"sign\": 1}]}"
+    ]
+  },
+  "lookahead_trace.py": {
+    "sha256": "a9a3ac80be7901d61eb4d050bdf163f7013eb272af3260f90e874039ecc69148",
+    "output": [
+      "{'sign': -1, 'result': (0, 0), 'represented experts': 62000, 'actual calibration calls': 39, 'distinct proposals': 2, 'child report windows': 27, 'prepared branch entry updates': 148800, 'actual parent entries checked': 26040}",
+      "{'sign': 1, 'result': (0, 0), 'represented experts': 62000, 'actual calibration calls': 39, 'distinct proposals': 2, 'child report windows': 27, 'prepared branch entry updates': 148800, 'actual parent entries checked': 26040}"
+    ]
+  },
+  "panel_audit.py": {
+    "sha256": "4d9ad253529931e2a917f5104984c6598a49785a167589b7e643276fe1ba3e0a",
+    "output": [
+      "-1 False {'physical_quotes': 63, 'strict_float_debits': 0, 'unit_shadow_checks': 8856, 'nonconstant_cells': 524, 'strict_spatial_debits': 612, 'binary_merges': 7, 'distinct_prices': 4}",
+      "-1 True {'physical_quotes': 63, 'strict_float_debits': 59784, 'unit_shadow_checks': 8856, 'nonconstant_cells': 524, 'strict_spatial_debits': 612, 'binary_merges': 7, 'distinct_prices': 4}",
+      "1 False {'physical_quotes': 63, 'strict_float_debits': 0, 'unit_shadow_checks': 8856, 'nonconstant_cells': 524, 'strict_spatial_debits': 612, 'binary_merges': 7, 'distinct_prices': 4}",
+      "1 True {'physical_quotes': 63, 'strict_float_debits': 59784, 'unit_shadow_checks': 8856, 'nonconstant_cells': 524, 'strict_spatial_debits': 612, 'binary_merges': 7, 'distinct_prices': 4}"
+    ]
+  },
+  "panel_trace.py": {
+    "sha256": "ddcdcf94135a56b4b00e9a9f20cb421a69f497487127511095c26ec8bfda47f3",
+    "output": [
+      "{'sign': -1, 'bucket budget per probe': '0', 'result': (-1, -1), 'root prices': [(0, 0), (0, 0), (-1, -1), (-1, -1), (-1, -1), (-1, -1), (-2, -2), (-2, -2), (-2, -2)], 'distinct physical proposals': 3, 'represented experts': 42000, 'settlements checked': 36, 'nonempty cells across panel builds': 1954, 'retained directional cut values': 584, 'expert prefix comparisons': 13230, 'binary merges': 7}",
+      "{'sign': -1, 'bucket budget per probe': '4', 'result': (-1, -1), 'root prices': [(0, 0), (0, 0), (0, 0), (-1, -1), (-1, -1), (-1, -1), (-1, -1), (-1, -1), (-1, -1)], 'distinct physical proposals': 2, 'represented experts': 42000, 'settlements checked': 36, 'strictly lowered entries': 2688, 'nonempty cells across panel builds': 480, 'retained directional cut values': 0, 'expert prefix comparisons': 13230, 'binary merges': 7}",
+      "{'sign': 1, 'bucket budget per probe': '0', 'result': (1, 1), 'root prices': [(0, 0), (0, 0), (1, 1), (1, 1), (1, 1), (1, 1), (2, 2), (2, 2), (2, 2)], 'distinct physical proposals': 3, 'represented experts': 42000, 'settlements checked': 36, 'nonempty cells across panel builds': 1954, 'retained directional cut values': 584, 'expert prefix comparisons': 13230, 'binary merges': 7}",
+      "{'sign': 1, 'bucket budget per probe': '4', 'result': (1, 1), 'root prices': [(0, 0), (0, 0), (0, 0), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1)], 'distinct physical proposals': 2, 'represented experts': 42000, 'settlements checked': 36, 'strictly lowered entries': 2688, 'nonempty cells across panel builds': 480, 'retained directional cut values': 0, 'expert prefix comparisons': 13230, 'binary merges': 7}"
+    ]
+  },
+  "rank_history.py": {
+    "sha256": "f35d1f8d364819767badbce9a4e5799345a008ff1c85cf1de9bc2b5464d2b748",
+    "output": [
+      "{'snapshots': 206, 'interval rank checks': 2580}"
+    ]
+  },
+  "reachable.py": {
+    "sha256": "81bf143a7d2f88d7a1089aa1de78bfab61f343447351c528f9d0718365c2b8c6",
+    "output": [
+      "cold {'dimension': 8, 'rank': 4, 'cold_price': (0, 0, 0, 0, 0, 0, 0, 0), 'restarts': 1, 'zeroed_true_entries': 14, 'cutoff': 39, 'row_widths': [287, 283, 291, 288], 'short_height_bits': 7, 'positive_support': 8, 'subsequent_prices': 0}",
+      "ordinary LP ('optimal', 'infeasible', 'unbounded')",
+      "reachable {'case': 'negative_ray', 'result': (-1, -1), 'prices': {(0, 0): 6, (-1, -1): 18, (-2, -2): 6}, 'feedback': {(-1, -1): 30}, 'all_thresholds': 480, 'cross_thresholds': 336, 'max_cross_per_direction': 3, 'nonzero_ancestors': 15, 'labels': 30, 'peak_classes': 1, 'same_class_options_removed': 14000, 'aggregate_gain_checks': 44100}",
+      "reachable {'case': 'positive_ray', 'result': (1, 1), 'prices': {(0, 0): 8, (1, 1): 19, (2, 2): 3}, 'feedback': {(1, 1): 23, (-1, -1): 7}, 'all_thresholds': 480, 'cross_thresholds': 336, 'max_cross_per_direction': 3, 'nonzero_ancestors': 15, 'labels': 30, 'peak_classes': 1, 'same_class_options_removed': 14000, 'aggregate_gain_checks': 44100}",
+      "reachable {'case': 'mixed_rank_two', 'result': (0, 0, 0), 'prices': {(0, 0, 0): 35, (1, 1, 0): 11, (1, 1, 1): 10}, 'feedback': {(1, 1, -1): 51, (-1, -1, -1): 5}, 'all_thresholds': 2232, 'cross_thresholds': 1872, 'max_cross_per_direction': 2, 'nonzero_ancestors': 14, 'labels': 56, 'peak_classes': 2, 'same_class_options_removed': 35784, 'aggregate_gain_checks': 134064}",
+      "reachable {'case': 'separating_ray', 'result': (0, 0, 0), 'prices': {(0, 0, 0): 35, (0, -1, -1): 10, (-1, -1, -1): 11}, 'feedback': {(1, -1, -1): 46, (1, 1, -1): 8, (-1, -1, -1): 2}, 'all_thresholds': 2232, 'cross_thresholds': 1872, 'max_cross_per_direction': 2, 'nonzero_ancestors': 14, 'labels': 56, 'peak_classes': 3, 'same_class_options_removed': 4320, 'aggregate_gain_checks': 134064}"
+    ]
+  },
+  "rebuild.py": {
+    "sha256": "66679bafcf8de6a9d01d333d0ae2e9d22b3f0be1b78aa8c435bc0c5651611e6a",
+    "output": [
+      "131 square graph completions recover a unimodular graph prefix",
+      "exact size reduction preserves Gram-Schmidt vectors; exponents 65/4, 81/4, 89/4"
+    ]
+  },
+  "recursion.py": {
+    "sha256": "b34d48438f303e828386f7bd4217ea69c69534f544066d0b31f44b0fc9e3ee79",
+    "output": [
+      "{\"real_traces\": [{\"cash_weight_cut_values\": 24, \"checked_pairs\": 162, \"distinct_quotes\": 3, \"effective_upper_in_millionths\": 1000257, \"groups\": 42, \"labels\": 39, \"ordered_experts\": 62000, \"physical_events_per_probe\": 13, \"root_probes\": 3, \"sign\": -1, \"unit_weight_cut_values\": 240}, {\"cash_weight_cut_values\": 24, \"checked_pairs\": 162, \"distinct_quotes\": 3, \"effective_upper_in_millionths\": 1000257, \"groups\": 42, \"labels\": 39, \"ordered_experts\": 62000, \"physical_events_per_probe\": 13, \"root_probes\": 3, \"sign\": 1, \"unit_weight_cut_values\": 240}], \"target_sets_checked\": 1470}"
+    ]
+  },
+  "schedules.py": {
+    "sha256": "653bed359a45b3ed3b34684a75da1813fc3b36a3d0980d9527bc3b3ce49ef2f3",
+    "output": [
+      "stage21 79.75 83.75",
+      "panels-mixed total 69.70 peak 63.70 proposals 54.00 leaf gain 18028519/18024699",
+      "panels-short total 73.48 peak 67.44 proposals 58.36 leaf gain 991739417456/991736963679",
+      "panels-short-directed total 72.67 peak 66.60 proposals 57.67 leaf gain 300834735/300799807",
+      "panels-mixed-peak23 total 88.19 peak 23.00 proposals 73.19 leaf gain 18027565/18024699",
+      "panels-short-peak23 total 100.52 peak 23.00 proposals 85.44 leaf gain 141699477280/141676709097",
+      "flat-mixed total 79.65 peak 63.32 proposals 64.65 leaf gain 867548889255997/867439264231232",
+      "flat-short total 82.87 peak 66.68 proposals 67.35 leaf gain 3253608468879217/3252897240867120",
+      "flat-mixed-peak23 total 115.86 peak 23.00 proposals 99.03 leaf gain 55030/55021",
+      "flat-short-peak23 total 139.39 peak 23.00 proposals 124.26 leaf gain 721905073/721875520",
+      "panels-short-directed-core total 72.44 peak 66.40 proposals 57.44 leaf gain 18025792/18024699",
+      "immediate-mixed total 71.46 peak 23.00 proposals 56.46 leaf gain 991992731962/991736963679",
+      "immediate-short-directed-core total 73.58 peak 22.98 proposals 58.33 leaf gain 47233910789/47225569699",
+      "immediate-short-exact-core total 75.04 peak 22.98 proposals 58.54 leaf gain 47228900868/47225569699",
+      "pipelined-panels-mixed total 69.70 peak 20.25 proposals 54.00 leaf gain 18028519/18024699",
+      "pipelined-panels-short total 73.48 peak 20.25 proposals 58.36 leaf gain 991739417456/991736963679",
+      "pipelined-panels-short-directed total 72.67 peak 20.25 proposals 57.67 leaf gain 300834735/300799807",
+      "pipelined-panels-short-directed-core total 72.44 peak 20.25 proposals 57.44 leaf gain 18025792/18024699",
+      "pipelined-factor-short-core total 71.33 peak 20.25 proposals 55.19 leaf gain 1652904829841/1652894939465",
+      "quantized representative markets {'markets': 32, 'replies': 288, 'capacity_losses': 32, 'augmentations': 56}"
+    ]
+  },
+  "short.py": {
+    "sha256": "99c4d303b8a67cfe78fa7a6088eeb4f4145db3483c6c54d3a9f2e2db08f28cc1",
+    "output": [
+      "signed-prefix checks, ties, negatives: 320 55 157",
+      "leaves, points with multiplicity, boxes, omitted mass, maximum test error: 144 30140 19221 1965 4/7",
+      "goods prices, feedbacks, reassigned units, zero quantized weights: 50 900 1 107",
+      "forced exchange chains (two to seven goods): 6"
+    ]
+  },
+  "update_geometry.py": {
+    "sha256": "b059e41d5d1edf3ae906586dc843e0700b5f54544961002777d2f4f21ee5cbd2",
+    "output": [
+      "{\"cell_support_cases\": 96, \"crossing_cases\": 90, \"payoff_cases\": 1554, \"prefix_charging\": {\"certified\": {\"panels-mixed\": {\"index\": [\"137/10\", \"1369/100\", \"1367/100\", \"1367/100\", \"137/10\"], \"successful\": \"137/10\", \"with_restart\": \"81/4\"}, \"panels-short\": {\"index\": [\"327/25\", \"131/10\", \"1309/100\", \"327/25\", \"328/25\", \"328/25\"], \"successful\": \"406/25\", \"with_restart\": \"81/4\"}}, \"tree_prefixes\": 223}, \"runs\": [{\"calls\": 15, \"checked_profiles\": 32550, \"depth\": 3, \"distinct_quotes\": 2, \"full_distinct_faces\": 3504, \"gain_distinct_faces\": 912, \"instances\": 4, \"result\": [0, 0], \"sign\": -1}, {\"calls\": 24, \"checked_profiles\": 102480, \"depth\": 6, \"distinct_quotes\": 2, \"full_distinct_faces\": 54080, \"gain_distinct_faces\": 11008, \"instances\": 16, \"result\": [-1, -1], \"sign\": -1}, {\"calls\": 15, \"checked_profiles\": 32550, \"depth\": 3, \"distinct_quotes\": 2, \"full_distinct_faces\": 3504, \"gain_distinct_faces\": 912, \"instances\": 4, \"result\": [0, 0], \"sign\": 1}, {\"calls\": 24, \"checked_profiles\": 102480, \"depth\": 6, \"distinct_quotes\": 2, \"full_distinct_faces\": 54080, \"gain_distinct_faces\": 11008, \"instances\": 16, \"result\": [1, 1], \"sign\": 1}]}"
+    ]
+  },
+  "updates.py": {
+    "sha256": "89fb73564595b0211f239d6dccd1947655f3035bd97752e6998e3f3d3925c28f",
+    "output": [
+      "three-slot mixed leaf gain, segment proposal exponent, worst delay, total: 55000/54993 95 23 120",
+      "three-slot short bits leaf gain, segment proposal exponent, worst delay, total: 55000/54993 119 23 142",
+      "longest single-insertion split cascade: 8",
+      "real LP sign, cut, returned price, distinct proposals, label calls: -1 1 (0, 0) 2 21",
+      "real LP sign, cut, returned price, distinct proposals, label calls: 1 2 (0, 0) 2 15"
+    ]
+  }
+}
