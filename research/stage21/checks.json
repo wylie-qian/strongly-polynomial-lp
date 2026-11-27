@@ -1,0 +1,98 @@
+{
+  "check_block_cost.py": {
+    "sha256": "353e85d795dfd467e6485eb0c8cbea5e6143e2656f10f4bd0542620a521c4882",
+    "output": [
+      "3 slots: a < 55021/1000, local transfers and payments passed",
+      "4 slots: a < 7693/200, local transfers and payments passed",
+      "5 slots: a < 16401/500, local transfers and payments passed",
+      "range calibration 13 register 84.69 short 88.69 leaf gains > 1: True proposal exponents 6381/100 6381/100",
+      "range calibration 17 register 84.69 short 88.69 leaf gains > 1: True proposal exponents 6381/100 6381/100",
+      "range calibration 23 register 85.25 short 88.75 leaf gains > 1: True proposal exponents 241/4 6157/100",
+      "batch calibration 13 register 81.05 short 85.05 leaf gains > 1: True proposal exponents 637/10 637/10",
+      "batch calibration 17 register 81.14 short 85.05 leaf gains > 1: True proposal exponents 6147/100 637/10",
+      "batch calibration 23 register 82.90 short 85.54 leaf gains > 1: True proposal exponents 2841/50 301/5",
+      "summary calibration 13 register 79.75 short 83.75 leaf gains > 1: True proposal exponents 6157/100 6157/100",
+      "summary calibration 17 register 80.06 short 83.75 leaf gains > 1: True proposal exponents 3049/50 6157/100",
+      "summary calibration 23 register 81.81 short 84.48 leaf gains > 1: True proposal exponents 5681/100 1487/25"
+    ]
+  },
+  "full_market.py": {
+    "sha256": "596cf8a5786fec582f7379e7a08b30c166070c08b9c773cfb26e11d5c7c069ca",
+    "output": [
+      "(-1, {0: 4, 1: 4}, (-1, -1), {'unit starts': 4, 'actual label calls': 21, 'detached transfers': 3, 'nonzero inherited prices': 2, 'distinct proposals': 2, 'experts at arity 4': 620000})",
+      "(-1, {0: 4, 2: 4}, (-1, -1), {'unit starts': 4, 'actual label calls': 15, 'detached transfers': 3, 'nonzero inherited prices': 2, 'distinct proposals': 3, 'experts at arity 4': 620000})",
+      "(-1, {0: 5, 1: 3}, (-1, -1), {'unit starts': 4, 'actual label calls': 21, 'detached transfers': 3, 'nonzero inherited prices': 2, 'distinct proposals': 2, 'experts at arity 3': 62000, 'experts at arity 5': 6200000})",
+      "(-1, {0: 3, 2: 5}, (0, 0), {'unit starts': 4, 'actual label calls': 15, 'detached transfers': 3, 'nonzero inherited prices': 1, 'distinct proposals': 2, 'experts at arity 3': 62000, 'experts at arity 5': 6200000})",
+      "(-1, {0: 5, 1: 5, 2: 4, 3: 4, 4: 3, 5: 3}, (-1, -1), {'unit starts': 16, 'actual label calls': 24, 'detached transfers': 15, 'nonzero inherited prices': 10, 'distinct proposals': 2, 'experts at arity 3': 122000, 'experts at arity 4': 1220000, 'experts at arity 5': 12200000})",
+      "(1, {0: 4, 1: 4}, (1, 1), {'unit starts': 4, 'actual label calls': 21, 'detached transfers': 3, 'nonzero inherited prices': 2, 'distinct proposals': 2, 'experts at arity 4': 620000})",
+      "(1, {0: 4, 2: 4}, (1, 1), {'unit starts': 4, 'actual label calls': 15, 'detached transfers': 3, 'nonzero inherited prices': 2, 'distinct proposals': 3, 'experts at arity 4': 620000})",
+      "(1, {0: 5, 1: 3}, (1, 1), {'unit starts': 4, 'actual label calls': 21, 'detached transfers': 3, 'nonzero inherited prices': 2, 'distinct proposals': 2, 'experts at arity 3': 62000, 'experts at arity 5': 6200000})",
+      "(1, {0: 3, 2: 5}, (0, 0), {'unit starts': 4, 'actual label calls': 15, 'detached transfers': 3, 'nonzero inherited prices': 1, 'distinct proposals': 2, 'experts at arity 3': 62000, 'experts at arity 5': 6200000})",
+      "(1, {0: 5, 1: 5, 2: 4, 3: 4, 4: 3, 5: 3}, (1, 1), {'unit starts': 16, 'actual label calls': 24, 'detached transfers': 15, 'nonzero inherited prices': 10, 'distinct proposals': 2, 'experts at arity 3': 122000, 'experts at arity 4': 1220000, 'experts at arity 5': 12200000})"
+    ]
+  },
+  "implicit_index.py": {
+    "sha256": "d042d8293f543943df483b72f1edc6150950e00bff931598ed6ddcb2347cbff7",
+    "output": [
+      "Upper bounds on six mixed-model market exponents: [87.98933852, 87.98933897, 87.98933942, 87.98933986, 87.98930185, 87.98934076]",
+      "Exact escrow / inherited-price / calibration checks: {'unit accounts': 54, 'calibration responses': 234, 'inherited outer pivot uses': 5040, 'nontrivial local returns': 24, 'different external accounts': 48, 'escrows': 48, 'runs': 6, 'distinct prices over runs': 20}"
+    ]
+  },
+  "check_calibration_digits.py": {
+    "sha256": "c9292a88f63a023adb8b5cb8e71ff780da079376ab14caeee080598d671d13dc",
+    "output": [
+      "6565 exact cases",
+      "boundary/digit rejection: 64",
+      "boundary/success: 48",
+      "integer/digit rejection: 3564",
+      "integer/success: 299",
+      "integer/terminal rejection: 1834",
+      "mixed/digit rejection: 348",
+      "mixed/success: 156",
+      "mixed/terminal rejection: 252",
+      "2 matching cold LP runs, 38 minor requests including initialization"
+    ]
+  },
+  "check_market_summary.py": {
+    "sha256": "0246381b93ab95a1af2d1a3d02b56ee8515e8fdfafc3c787733e7e193116e88f",
+    "output": [
+      "{'finite leaf cells': 230, 'raw expert multiplicity': 2910, 'gain queries': 100, 'nonzero gain errors': 92, 'component mass checks': 70, 'updated feedback checks': 140, 'spatial error certificates': 28, 'certificates below half the mass': 28, 'all-feedback settlements': 34, 'positive uncharged gains': 1, 'network feedback checks': 144, 'network vs grid optima': 36}"
+    ]
+  },
+  "aggregation.py": {
+    "sha256": "ceca86be6418997373de6cd79859a336cc70269a3f4a8c0e41bc3810f2da54b4",
+    "output": [
+      "{'compiled nonempty basis tables': 1088, 'weighted range-and-moment comparisons': 60, 'wide equality slices': 5, 'full market score and worst-tie payoff after zero or one update': 12}"
+    ]
+  },
+  "market_table_audit.py": {
+    "sha256": "918318bbeada54e1057b278f42b28001bda1827e42fc140b7cc0b596a1864650",
+    "output": [
+      "{'leaf cells': 8, 'dominance records': 3633, 'templates': 342, 'exact queries': 132}"
+    ]
+  },
+  "scaling.py": {
+    "sha256": "e365d6be69bfe15d88f892e06eebe8b00c70e22224fe0ac34a4fa85b397dc351",
+    "output": [
+      "{'markets': 17, 'feedback checks': 388, 'near-max increments': 1164, 'subgradient supports': 612, 'dyadic strong moves': 12, 'ellipsoid centers': 118, 'calibrated LP traces': 6, 'calibrated replies': 11, 'actual histories': [[((0, 0), (1, -1)), ((0, -8), (1, 1))], [((0, 0), (1, -1)), ((0, -8), (1, 1))], [((0, 0), (-1, 1)), ((0, 8), (1, 1))], [((0, 0), (-1, 1)), ((0, 9), (1, -1)), ((0, 4), (1, 1))], [((0, 0), (-1, -1))], [((0, 0), (-1, -1))]]}"
+    ]
+  },
+  "radius_checks.py": {
+    "sha256": "db2c88cb43f607687ef49f9e117df72cf6531781cb951687b83fd0fade32f6ff",
+    "output": [
+      "3x3 graphs, feasible 512 247",
+      "zero-price signed charts, exact signed minors 16 96",
+      "original recoded zero quote: requests, restarts, labels 27 1 (1, 1, -1, -1)",
+      "bounded affine tests, exact ties 108545 49",
+      "successive exponents exceeding old acceptance bound 9"
+    ]
+  },
+  "tree_candidate.py": {
+    "sha256": "45d208a91fa9193da5d5a95e05846fbe50cc528141d2c90d5772f378611b3b69",
+    "output": [
+      "k=3  r=15059  a<54.993  parent charge slack>1.37e-07",
+      "k=4  r=21919  a<38.445  parent charge slack>1.05e-07",
+      "k=5  r=50761  a<32.782  parent charge slack>8.64e-08"
+    ]
+  }
+}
