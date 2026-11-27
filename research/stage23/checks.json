@@ -1,0 +1,48 @@
+{
+  "dyadic.py": {
+    "sha256": "11927d6497f3c15ebb80fc14ff0ce5e98e6210b0fa1bea900a23da27f0f05a98",
+    "output": [
+      "{'partitions': 306, 'cdf': 3954, 'quantiles': 7296, 'frozen': 809, 'wide': 360, 'mixtures': 160}"
+    ]
+  },
+  "feedback.py": {
+    "sha256": "aa5fdc6a2659754b98c6b8d743d006d02d53cf8fbe5ff986dbafcc860b497217",
+    "output": [
+      "{\"rays\": [{\"calibration_restarts\": 0, \"feedback\": [[[0, 0], [1, -1]], [[128, -128], [1, -1]]], \"side\": -1, \"slope\": \"0\", \"successful_quotes\": 2, \"target\": 1, \"width\": 127}, {\"calibration_restarts\": 0, \"feedback\": [[[0, 0], [1, 1]]], \"side\": 1, \"slope\": \"1/2\", \"successful_quotes\": 1, \"target\": 1, \"width\": 16}, {\"calibration_restarts\": 0, \"feedback\": [[[0, 0], [-1, -1]]], \"side\": -1, \"slope\": \"-1/2\", \"successful_quotes\": 1, \"target\": 1, \"width\": 16}, {\"calibration_restarts\": 1, \"feedback\": [[[0, 0], [1, -1]], [[128, -128], [-1, 1]], [[0, -128], [-1, 1]], [[0, 128], [1, -1]], [[0, -64], [-1, 1]], [[0, -32], [-1, 1]], [[0, -16], [1, -1]], [[0, -24], [1, 1]]], \"side\": 1, \"slope\": \"1/8388608\", \"successful_quotes\": 8, \"target\": 1, \"width\": 127}, {\"calibration_restarts\": 1, \"feedback\": [[[0, 0], [1, -1]], [[128, -128], [-1, 1]], [[0, -128], [-1, 1]], [[0, 128], [1, -1]], [[0, -64], [-1, 1]], [[0, -32], [-1, 1]], [[0, -16], [-1, -1]]], \"side\": -1, \"slope\": \"-1/8388608\", \"successful_quotes\": 7, \"target\": 1, \"width\": 127}], \"windows\": {\"comparisons\": 1050, \"impossible_sides\": 1290, \"two_sided_targets\": 639}}"
+    ]
+  },
+  "funded.py": {
+    "sha256": "1c0d7e6b2939a435d7e83fccb5c7707e1891d8726a055dcd204b24c878546343",
+    "output": [
+      "[{\"attempts\": [[1, 1], [1, 1], [1, 1]], \"feedback_values\": [[-1, -1]], \"frozen_refunds\": 3, \"funded_returns\": 9, \"independent_starts\": 6, \"median\": [1, 1], \"physical_balances_checked\": 7728, \"proposal_values\": [[0, 0], [1, 1]], \"real_quotes\": 21, \"restarts\": 0, \"slope_sign\": -1}, {\"attempts\": [[1, 1], [1, 1], [1, 1]], \"feedback_values\": [[1, 1]], \"frozen_refunds\": 3, \"funded_returns\": 9, \"independent_starts\": 6, \"median\": [1, 1], \"physical_balances_checked\": 7728, \"proposal_values\": [[1, 1]], \"real_quotes\": 21, \"restarts\": 0, \"slope_sign\": 1}]"
+    ]
+  },
+  "packets.py": {
+    "sha256": "feee8e2f000457b18d5b07279b9011f084f365c32d12dd8070bb308b4d810d0b",
+    "output": [
+      "[{\"K\": 16, \"all_feedback_clearings\": 48, \"cold_feedback\": [-1, -1], \"complete_quotes_including_zero\": 13, \"distinct_feedback\": 1, \"distinct_prices\": 1, \"final_leaves\": 8, \"physical_accounts_checked\": 672, \"pricing_burns\": 4, \"restarts\": 1, \"sign\": -1, \"uncut_packets_checked\": 168, \"winner_burns\": 0}, {\"K\": 16, \"all_feedback_clearings\": 48, \"cold_feedback\": [1, -1], \"complete_quotes_including_zero\": 13, \"distinct_feedback\": 1, \"distinct_prices\": 1, \"final_leaves\": 8, \"physical_accounts_checked\": 672, \"pricing_burns\": 4, \"restarts\": 1, \"sign\": 1, \"uncut_packets_checked\": 168, \"winner_burns\": 0}, {\"K\": 2, \"all_feedback_clearings\": 48, \"cold_feedback\": [1, -1], \"complete_quotes_including_zero\": 13, \"distinct_feedback\": 1, \"distinct_prices\": 1, \"final_leaves\": 7, \"physical_accounts_checked\": 672, \"pricing_burns\": 11, \"restarts\": 1, \"sign\": 1, \"uncut_packets_checked\": 168, \"winner_burns\": 1}]"
+    ]
+  },
+  "rates.py": {
+    "sha256": "28cda833b81acc543f9ea0c294df765bbcab0b980718ea82c43236051daf1d02",
+    "output": [
+      "mixed-joint Q 53973/1000 T 69649/1000 peak 81/4 leaf credit 630164641/630151995",
+      "mixed-fewer-calls Q 1017/20 T 1858/25 peak 2299/100 leaf credit 3822179/3819103",
+      "mixed-intermediate Q 103/2 T 362/5 peak 2808/125 leaf credit 6330158850/6318746891",
+      "bits-joint Q 55169/1000 T 14259/200 peak 81/4 leaf credit 3850481566829/3850438740115",
+      "bits-fewer-calls Q 1277/25 T 5701/75 peak 34457/1500 leaf credit 6320569200/6318746891",
+      "bits-intermediate Q 26971/500 T 42809/600 peak 81/4 leaf credit 1260326717/1260303990",
+      "bits-low-work Q 2787/50 T 3537/50 peak 81/4 leaf credit 6318986686/6318746891",
+      "seven mixed Q, T, peak, credit 36528231/1000000 51528231/1000000 81/4 30528231/30528230",
+      "seven bits Q, T, peak, credit 36528231/1000000 52528231/1000000 81/4 30528231/30528230",
+      "tail bits Q, T, peak, credit 18269171/500000 25769171/500000 81/4 5884331627171/5884331596615",
+      "tail quadratic Q, T, peak, credit 18269171/500000 27081671/500000 81/4 5884331627171/5884331596615"
+    ]
+  },
+  "roots.py": {
+    "sha256": "579e9ea2ced3c34b4095050f2731d3dcf2a9e7ea084b5e9c8d01e613e0823051",
+    "output": [
+      "{'finite checks': {'median completions': 594, 'outward-corner profiles': 182, 'unit-box profiles': 54, 'bisection profiles': 966, 'integral visibility-margin profiles': 2406}, 'real calibrated traces': [{'ray': '-1/2', 'full answered calls': 39, 'shortcut answered calls': 15, 'failed cold calls in each run': 0, 'full attempted calls': 39, 'shortcut attempted calls': 15, 'full output': (0, 0), 'shortcut output': (0, 0), 'face dimension 0': 7, 'singleton returns': 7, 'compatible demand profiles checked': 127, 'new face queries': 0, 'ordinary probes paying for parent work': 0, 'face dimension 2': 2, 'cached outward returns': 1, 'matrix margin attempts including failures': 13, 'certified margin widths': {'new matrix margins at width 1': 1}}, {'ray': '1/2', 'full answered calls': 39, 'shortcut answered calls': 15, 'failed cold calls in each run': 0, 'full attempted calls': 39, 'shortcut attempted calls': 15, 'full output': (0, 0), 'shortcut output': (0, 0), 'face dimension 0': 7, 'singleton returns': 7, 'compatible demand profiles checked': 127, 'new face queries': 0, 'ordinary probes paying for parent work': 0, 'face dimension 2': 2, 'cached outward returns': 1, 'matrix margin attempts including failures': 13, 'certified margin widths': {'new matrix margins at width 1': 1}}, {'ray': '1/8', 'full answered calls': 147, 'shortcut answered calls': 56, 'failed cold calls in each run': 1, 'full attempted calls': 148, 'shortcut attempted calls': 57, 'full output': (0, 0), 'shortcut output': (0, 0), 'face dimension 0': 21, 'singleton returns': 21, 'compatible demand profiles checked': 490, 'new face queries': 14, 'ordinary probes paying for parent work': 0, 'face dimension 1': 14, 'axis returns': 14, 'guarded answered calls': 112, 'guarded attempted calls': 113, 'regular probes paying two-slot quotas': 56}], 'width-four closed run': {'full': {'attempts': 375, 'output': (1, 1)}, 'ordinary': {'attempts': 195, 'output': (2, 2)}, 'margin': {'attempts': 101, 'output': (3, 3), 'certified margin widths': {'new matrix margins at width 1': 1, 'new matrix margins at width 2': 1, 'new matrix margins at width 3': 1, 'new matrix margins at width 4': 2}}}}"
+    ]
+  }
+}
