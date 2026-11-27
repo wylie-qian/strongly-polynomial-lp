@@ -2,6 +2,8 @@
 
 这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的后续独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
 
+**第二十四轮将通用 LP 每个校准时期的完整搜索从六次方压到四次方，最坏单价仍为 20.25 次方。** 新的跨块回款使反号或未定搜索能共用一份加权深度预算。沿用旧校准时，混合与显式市场位模型的全程指数为 49.528231 和 49.538342。采用共享投影解码并重新排程，分别达到 **47.545274 和 47.813998**。这里使用原始 LP 标量计费，整套复杂度仍包含书面证明。[第二十四轮研究与范围](research/stage24/README.md) · [完整账本](research/stage24/arithmetic.md) · [Lean 记录](research/stage24/lean_verification.json)
+
 **第二十三轮将通用 LP 的确定性最坏总上界从混合算术的 69.70 次方降到 51.53 次方，市场数据显式按位时从 71.33 降到 51.54。** 每个校准时期的报价指数从 54.00、55.19 降到 36.53、36.54，单价均为 20.25，包含失败重建。各独立块共用已观测的需求差切值，通过逐电路计数保证短根搜索的多数结果，同时利用校准短矩阵在可判定的块根直接返回。两列保留原输入标量模型，排程使用数千个固定块，完整规模时间界还依赖书面构造证明。[第二十三轮结果](research/stage23/README.md) · [算法和证明](research/stage23/shared-market.md) · [Lean 实跑记录](research/stage23/lean_verification.json)
 
 **第二十二轮将通用 LP 的确定性最坏总上界从混合模型的 79.75 次方降到 69.70 次方。显式支付市场短数的位运算时，从 83.75 次方降到 71.33 次方。** 两份排程同时将每次真实报价的最坏开销压到 $\widetilde O(N^{20.25})$，包含财富结算、历史合并、后台工作和失败时的同步重建。两列沿用原稿对原始 LP 系数的标量计费。Lean 覆盖财富更新与误差、延迟发布、真实反馈的选支及指数账本，完整几何与算法的时间界另有构造证明。[第二十二轮结果与复现](research/stage22/README.md) · [单次报价与全程的证明](research/stage22/execution.md) · [Lean 核验记录](research/stage22/lean_verification.json)
@@ -23,6 +25,7 @@
 | [原始 ZIP](assets/lp_structure7_proofs_2026_11_26.zip) | 收到的归档原件 |
 | [第七轮报告](assets/stage7/lp_structure7_2026_11_26.md) · [第六轮报告](assets/stage7/lp_structure6_2026_11_26.md) | 原始数学推导与尚缺的算法接口 |
 | [原 Lean 项目](assets/stage7/lean) | 固定依赖、源码、原构建日志、319 条具名定理清单及公理审计 |
+| [第二十四轮判错计数与跨块回款](research/stage24/README.md) | 通用每时期完整搜索四次方，全程 47.545274/47.813998 次方，真实轨迹和 Lean 核验 |
 | [第二十三轮需求差与短根探测](research/stage23/README.md) | 每时期报价 36.53/36.54 次方，全程上界 51.53/51.54 次方，真实校准反馈与 Lean 核验 |
 | [第二十二轮真实报价与财富历史](research/stage22/README.md) | 同一排程的通用总界 69.70/71.33 与单价 20.25，延迟重建、显式坐标、实际 LP 及 Lean |
 | [第二十一轮分段报价与总上界](research/stage21/README.md) | 通用上界 79.75/83.75、每价校准 13 次方、真实空历史运行、Lean 与预算复核 |
