@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-28T03:32:45+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage34Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "0fd1b0e065dbe937060a438eb9a39d8d76f41426957b9a54fadd3feb919d046b",
+  "theorem_count": 17,
+  "axioms": [
+    "'Stage34Audit.envelopeNearTop' depends on axioms: [propext]",
+    "'Stage34Audit.envelopeLabel' depends on axioms: [propext]",
+    "'Stage34Audit.signedSupport' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.inversionForcesFailure' depends on axioms: [propext, Quot.sound]",
+    "'Stage34Audit.editsCover' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.coverGivesThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.disjointFailedEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.matchingInventory' depends on axioms: [propext, Quot.sound]",
+    "'Stage34Audit.matchingEqualsBestCut' depends on axioms: [propext, Quot.sound]",
+    "'Stage34Audit.fractionalRejections' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.twoWitnessBudget' depends on axioms: [propext, Quot.sound]",
+    "'Stage34Audit.pairMaxima' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.blockGap' depends on axioms: [propext, Quot.sound]",
+    "'Stage34Audit.twoEndpointFunding' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.contractedMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.rejectionClocks' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage34Audit.priceAndRestarts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The funded charge module and the named local theorems were kernel-replayed. The full market construction and end-to-end solver also use the written proofs."
+}

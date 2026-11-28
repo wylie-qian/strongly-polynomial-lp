@@ -1,0 +1,971 @@
+{
+  "rates.py": {
+    "sha256": "57e25cea0cee839ae0b49dd1a9358b2c93ff215faebc1b575fa4b497045df3b9",
+    "result": {
+      "all_synchronous_rebuilds": "22.25",
+      "deterministic_balanced_dense_lower_bound": 2,
+      "general": {
+        "market_bits": {
+          "epoch_physical_quotes": "33.224234988",
+          "epoch_roots": 4,
+          "gain_from_first_stage24_fourth_power": "7.314106012",
+          "gain_from_stage24_close": "5.589762012",
+          "gain_this_round": 0,
+          "global_roots": 6,
+          "total": "42.224235988"
+        },
+        "mixed": {
+          "epoch_physical_quotes": "33.173010001",
+          "epoch_roots": 4,
+          "gain_from_first_stage24_fourth_power": "7.355219999",
+          "gain_from_stage24_close": "5.372262999",
+          "gain_this_round": 0,
+          "global_roots": 6,
+          "total": "42.173011001"
+        }
+      },
+      "general_sequential_below_one": [
+        32,
+        33,
+        34
+      ],
+      "half_size_conditional": {
+        "bit_five": "1",
+        "bit_six": "13.637729988",
+        "global_root_exponent": "7",
+        "market_bits": "28.637730988",
+        "mixed": "28.586506001",
+        "mixed_six": "14.586505001",
+        "root_exponent_per_epoch": "5"
+      },
+      "library_merge_threshold_met": false,
+      "per_quote_peak": "20.25",
+      "three_edit_conditional": {
+        "bit_five": "1",
+        "bit_six": "27.057314588",
+        "global_root_exponent": "61/10",
+        "market_bits": "41.157315588",
+        "mixed": "41.106090601",
+        "mixed_six": "28.006089601",
+        "root_exponent_per_epoch": "41/10"
+      }
+    }
+  },
+  "decode.py": {
+    "sha256": "f84dcdf13dde4567974898e489baa196a3e620f2bad50e0a872bb106de4b4462",
+    "result": {
+      "actual_cold_roots": {
+        "-1": {
+          "original_result": "infeasible",
+          "quotes": 25,
+          "root": [
+            92,
+            102
+          ]
+        },
+        "1": {
+          "original_result": "feasible",
+          "quotes": 25,
+          "root": [
+            92,
+            102
+          ]
+        }
+      },
+      "envelopes": {
+        "different_supports": 99,
+        "nonempty_families": 146
+      },
+      "fractional": {
+        "per_witness_counts": [
+          2,
+          2,
+          2
+        ],
+        "rejection_incidence_rows": 3,
+        "unused_target": 3,
+        "weight": "3/2"
+      },
+      "order": {
+        "orders_and_targets": 9330,
+        "tied_instances_requiring_edits": 8034
+      },
+      "original_auxiliaries": {
+        "finite": [
+          1,
+          1,
+          1
+        ],
+        "greedy_recovers_before_any_three_edit_cut": true,
+        "infeasible": [
+          1,
+          1,
+          1
+        ],
+        "unbounded": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "profiles.py": {
+    "sha256": "55227b7013ea58a9d7bfbf3d8a3f56e5d4b44fa99a370a7f5568e5326b116cba",
+    "result": {
+      "exhaustive": {
+        "compatible_demands": 13884,
+        "empty_support": 186,
+        "enumerated_demands": 77186,
+        "exact_three_grid_boundary": 2,
+        "populated_groups": 552,
+        "rejected_off_profile": 1,
+        "sides_checked": 340,
+        "wide_integer_bits": 4098
+      },
+      "real_lp": [
+        {
+          "accepted_quotes": 5,
+          "endpoint_displacements": [
+            179,
+            181
+          ],
+          "excluded_coordinates": 4,
+          "extreme_displacements_ambiguous": true,
+          "learned_exponent": 180,
+          "physical_radius": 720,
+          "side": -1
+        },
+        {
+          "accepted_quotes": 5,
+          "endpoint_displacements": [
+            179,
+            181
+          ],
+          "excluded_coordinates": 4,
+          "extreme_displacements_ambiguous": true,
+          "learned_exponent": 180,
+          "physical_radius": 720,
+          "side": 1
+        }
+      ]
+    }
+  },
+  "paths.py": {
+    "sha256": "600c60ab2529c22d5f9af8733c2928f8c95301f5874570f3bd3bc3739aa961a5",
+    "result": {
+      "boundary": {
+        "actual_terminal_reserve": "1329227995784915909797295207699447807/170141183460469231731687303715884105728",
+        "bad_replay_gain": "288230376151711743/576460752303423488",
+        "boolean_cash_test_does_not_certify_optimality": true,
+        "fixed_actual_feedback_gain": "-288230376151711745/576460752303423488",
+        "market_value": "2",
+        "virtual_first_overspend": "288230376151711743/9223372036854775808"
+      },
+      "conic_reduction": {
+        "cascade_rank_drops": 3,
+        "conditional_clock_at_39_over_40": {
+          "market_bits": "41.168630089",
+          "mixed": "41.118685726"
+        },
+        "convex_position_columns_kept": 7,
+        "kept_after_exact_reduction": 1,
+        "previously_unknown_columns": 7,
+        "verified_negative_lifts": 7
+      },
+      "hard_worlds": {
+        "-1": {
+          "baseline": {
+            "actual_cash_accepts": 3,
+            "actual_restarts": 1,
+            "all_feedback_accepts": 3,
+            "calibration_attempts": 26,
+            "chart_invocations": 26,
+            "cleared_markets": 30,
+            "fresh_templates": 5,
+            "lookups": 3,
+            "physical_market_clears": 30,
+            "quotes": 25,
+            "settlements": 10500,
+            "terminal_accepts": 3,
+            "tube_accepts": 0
+          },
+          "certificate": null,
+          "replay": {
+            "actual_cash_accepts": 3,
+            "actual_restarts": 1,
+            "all_feedback_accepts": 3,
+            "calibration_attempts": 14,
+            "chart_invocations": 6,
+            "cleared_markets": 18,
+            "fresh_templates": 2,
+            "lookups": 3,
+            "market_calls_avoided": 12,
+            "physical_market_clears": 18,
+            "projective_cache_hits": 8,
+            "quotes": 13,
+            "reused_children": 3,
+            "settlements": 5460,
+            "terminal_accepts": 3,
+            "tube_accepts": 0
+          },
+          "root": [
+            92,
+            102
+          ],
+          "whole_probe_charged_children": 3,
+          "whole_probe_replay": {
+            "actual_cash_accepts": 2,
+            "actual_restarts": 1,
+            "all_feedback_accepts": 2,
+            "calibration_attempts": 8,
+            "chart_invocations": 6,
+            "cleared_markets": 12,
+            "fresh_templates": 1,
+            "lookups": 2,
+            "market_calls_avoided": 8,
+            "physical_market_clears": 10,
+            "projective_cache_hits": 2,
+            "quotes": 7,
+            "reused_children": 2,
+            "reused_root_probes": 2,
+            "settlements": 2940,
+            "terminal_accepts": 2,
+            "tube_accepts": 0
+          }
+        },
+        "1": {
+          "baseline": {
+            "actual_cash_accepts": 3,
+            "actual_restarts": 1,
+            "all_feedback_accepts": 3,
+            "calibration_attempts": 26,
+            "chart_invocations": 26,
+            "cleared_markets": 30,
+            "fresh_templates": 5,
+            "lookups": 3,
+            "physical_market_clears": 30,
+            "quotes": 25,
+            "settlements": 10500,
+            "terminal_accepts": 3,
+            "tube_accepts": 0
+          },
+          "certificate": "feasible",
+          "replay": {
+            "actual_cash_accepts": 3,
+            "actual_restarts": 1,
+            "all_feedback_accepts": 3,
+            "calibration_attempts": 14,
+            "chart_invocations": 6,
+            "cleared_markets": 18,
+            "fresh_templates": 2,
+            "lookups": 3,
+            "market_calls_avoided": 12,
+            "physical_market_clears": 18,
+            "projective_cache_hits": 8,
+            "quotes": 13,
+            "reused_children": 3,
+            "settlements": 5460,
+            "terminal_accepts": 3,
+            "tube_accepts": 0
+          },
+          "root": [
+            92,
+            102
+          ],
+          "whole_probe_charged_children": 3,
+          "whole_probe_replay": {
+            "actual_cash_accepts": 2,
+            "actual_restarts": 1,
+            "all_feedback_accepts": 2,
+            "calibration_attempts": 8,
+            "chart_invocations": 6,
+            "cleared_markets": 12,
+            "fresh_templates": 1,
+            "lookups": 2,
+            "market_calls_avoided": 8,
+            "physical_market_clears": 10,
+            "projective_cache_hits": 2,
+            "quotes": 7,
+            "reused_children": 2,
+            "reused_root_probes": 2,
+            "settlements": 2940,
+            "terminal_accepts": 2,
+            "tube_accepts": 0
+          }
+        }
+      },
+      "stabilizer": {
+        "preserved_raw_charts": 27,
+        "short_graphs_agree_outside_exact_stabilizer": true,
+        "tested_exact_scalings": 243
+      }
+    }
+  },
+  "epochs.py": {
+    "sha256": "96c24be5a211e3ce83a8e1e866b2415bff0c144e7606a7640a4b1bea00ab0f79",
+    "result": {
+      "identical_observations": {
+        "full_prefix_without_tables": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            null,
+            [
+              1,
+              -1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              -1056,
+              0,
+              0,
+              0,
+              0
+            ],
+            null,
+            [
+              -1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              -37,
+              -37
+            ],
+            [
+              0,
+              4,
+              5
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              -37,
+              -37
+            ],
+            null,
+            [
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              -1056,
+              0,
+              0,
+              0,
+              0
+            ],
+            null,
+            [
+              1,
+              -1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "opposite_certificates": [
+          "primal_point",
+          "farkas_multiplier"
+        ],
+        "raw_scales_and_short_tables_identical": true,
+        "shared_attempts_each": 6
+      },
+      "panel_cadence": {
+        "full_prefix": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            null,
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              -44564480,
+              0,
+              -44564480,
+              0,
+              -44564480,
+              0
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            null
+          ],
+          [
+            [
+              -44564480,
+              0,
+              -44564480,
+              0,
+              -44564480,
+              0
+            ],
+            null,
+            [
+              0,
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              -44564480,
+              0,
+              -44564480,
+              0,
+              0,
+              -44564480
+            ],
+            [
+              2,
+              3,
+              5
+            ],
+            null
+          ],
+          [
+            [
+              -44564480,
+              0,
+              -44564480,
+              0,
+              0,
+              -44564480
+            ],
+            null,
+            [
+              0,
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              -44564480,
+              -44564480,
+              0,
+              0,
+              -44564480,
+              0
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            null
+          ],
+          [
+            [
+              -44564480,
+              -44564480,
+              0,
+              0,
+              -44564480,
+              0
+            ],
+            null,
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              -44564480,
+              -44564480,
+              0,
+              0,
+              0,
+              -44564480
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            null
+          ],
+          [
+            [
+              -44564480,
+              -44564480,
+              0,
+              0,
+              0,
+              -44564480
+            ],
+            null,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ],
+        "learning_events_separated_by_successes": 4
+      },
+      "peak": "20.25",
+      "plural_real_quotes": {
+        "certificate": "primal_point",
+        "each_epoch_has_positive_false_candidate": true,
+        "false_side_good_labels_per_quote": 2,
+        "full_original_component_certified": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "full_prefix": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            null,
+            [
+              1,
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              -2890,
+              -2890,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              -2890,
+              -2890,
+              0,
+              0,
+              0,
+              0,
+              -82,
+              -82
+            ],
+            null,
+            [
+              0,
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              -2890,
+              -2890,
+              0,
+              0,
+              0,
+              0,
+              -82,
+              -82
+            ],
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              1
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              -46331,
+              -46331,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              1
+            ],
+            null
+          ]
+        ],
+        "matrix_contraction_bound": "1/16",
+        "no_singleton_edges": true,
+        "two_quote_gain_product_bound": "1/1000"
+      },
+      "policy_tests": {
+        "all_positive": 63,
+        "all_zero": 33,
+        "some_zero": 1
+      },
+      "reduced_support": {
+        "bit_five": "1",
+        "bit_six": "27.057314588",
+        "market_bits": "41.057315588",
+        "mixed": "41.006090601",
+        "mixed_six": "28.006089601"
+      },
+      "stage33_clocks": {
+        "market_bits": {
+          "4": "40.224235988",
+          "5": "41.224235988",
+          "6": "42.224235988"
+        },
+        "mixed": {
+          "4": "40.173011001",
+          "5": "41.173011001",
+          "6": "42.173011001"
+        }
+      }
+    }
+  },
+  "prior.py": {
+    "sha256": "feda101d829835eb68d1d3dab754513c7bf43e1906b60c4be4be2a9807f7ce56",
+    "result": {
+      "mixture": {
+        "exact_inverse_cdf": 3414,
+        "wide_inverse_cdf": 91
+      },
+      "real_cold_trace": {
+        "actual_successes": 9,
+        "depth_ratio": "2097153/2047",
+        "direct_chart_state_values": [
+          -131072,
+          0
+        ],
+        "final_labels": [
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "lookahead_first_success": true,
+        "lookahead_rows": 6,
+        "required_band": [
+          33309,
+          34275
+        ],
+        "required_width": 967,
+        "same_early_labels": 1,
+        "seen_terminal_hidden": true,
+        "undiscovered_cut_quotes": 6
+      },
+      "root_freezes": {
+        "handoff_checks": 60,
+        "observed_steps": 783,
+        "unseen_steps": 657
+      }
+    }
+  },
+  "recovery.py": {
+    "sha256": "32c963d18155b275bce1f8835bb9c32c3c43583087c459c9f688687afbf2dc68",
+    "result": {
+      "cyclic": {
+        "identical_short_chart_pairs": 4,
+        "isolated_visibility_quotes": 10,
+        "original_cyclic_certificates": 8
+      },
+      "generators": {
+        "few_exception_charts": 30,
+        "original_farkas": 1,
+        "original_feasible": 2,
+        "three_exception_chart": 1
+      },
+      "one_defect": {
+        "original_farkas": 2,
+        "original_feasible": 2,
+        "unit_zero_price_charts": 4
+      },
+      "sign_limits": {
+        "ambiguous_slots": 33,
+        "patterns": 90
+      }
+    }
+  },
+  "funding.py": {
+    "sha256": "3e9b180f8ddc1bf9085c0613f6f8f43ff6739c41a80a08cab02b22700fd45da1",
+    "result": {
+      "common_partition": {
+        "nested_combinations": 60,
+        "totals": {
+          "market_bits": "40.306937392",
+          "mixed": "40.261901001"
+        },
+        "tree_rates": {
+          "5": "1427379/50000",
+          "6": "272619/10000"
+        }
+      },
+      "conditional_clocks": {
+        "market_bits": {
+          "credit": "661228643191207/661228643181200",
+          "ordinary_quotes_per_root": "28.102835225",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1734581455,
+              "blocks_with_logical_history": 3469162910,
+              "exponent_per_block": "1084113409/69383258200000000",
+              "quota": "27.102835225",
+              "slots": 6,
+              "total_at_prefix": "41.102836225"
+            },
+            {
+              "blocks": 64000000,
+              "blocks_with_logical_history": 128000000,
+              "exponent_per_block": "1/64000000",
+              "quota": "1.000000000",
+              "slots": 5,
+              "total_at_prefix": "41.102836225"
+            }
+          ],
+          "total": "41.102836225"
+        },
+        "mixed": {
+          "credit": "28055110001/28055110000",
+          "ordinary_quotes_per_root": "28.055110001",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1795527041,
+              "blocks_with_logical_history": 3591054082,
+              "exponent_per_block": "28055110001/1795527041000000000",
+              "quota": "28.055110001",
+              "slots": 6,
+              "total_at_prefix": "41.055111001"
+            }
+          ],
+          "total": "41.055111001"
+        }
+      },
+      "drift": {
+        "cash_margins": {
+          "5": {
+            "heavy": 0.005476511571247179,
+            "light": 0.004033904722876287,
+            "root": 0.0027786005763027585
+          },
+          "6": {
+            "heavy": 0.009559998751676377,
+            "light": 0.006181789140758288,
+            "root": 0.0013289712188451013
+          }
+        },
+        "copies": 5,
+        "drift_budget": "1/67108864",
+        "fee": "1/16777216",
+        "large_multiplier": 256,
+        "observed_drift": 3.7252902975945523e-09
+      },
+      "genuine_periods": [
+        {
+          "cash_agrees_exactly": true,
+          "endpoint_quotes": 4,
+          "logical_quotes": 18,
+          "side": 1
+        },
+        {
+          "cash_agrees_exactly": true,
+          "endpoint_quotes": 4,
+          "logical_quotes": 18,
+          "side": -1
+        }
+      ],
+      "ordinary": {
+        "5": {
+          "attempted_periods": 5357,
+          "effective_fanout": 10714,
+          "logical_fanout": 16069,
+          "rate_upper": "589223/20000"
+        },
+        "6": {
+          "attempted_periods": 13120,
+          "effective_fanout": 26240,
+          "logical_fanout": 39359,
+          "rate_upper": "2805511/100000"
+        }
+      },
+      "rational_chords": 4158,
+      "simultaneous_funding": {
+        "copies": 3,
+        "false_compound_excess_lower": 0.01318359375
+      },
+      "three_strict_tiers": {
+        "endpoint_price": 0,
+        "middle_excess": "1/10",
+        "middle_price": 1
+      }
+    }
+  },
+  "alternative.py": {
+    "sha256": "7d45afb4f9a1b002bbe201f45df0bdc056d71d56df6a1660b931eff7b42453a4",
+    "result": {
+      "cycle_edges": 3,
+      "empty_boxes": 3,
+      "exact_circuits": 9,
+      "independent_status_checks": {
+        "infeasible": 15,
+        "optimal": 10,
+        "unbounded": 5
+      },
+      "infeasible": 1,
+      "init_lp_original_pair_checks": 1,
+      "large_imbalance_with_easy_target": 1,
+      "optimal": 1,
+      "projected_with_negative": 3,
+      "proximity_box_checks": 2,
+      "repair_rejections": 1,
+      "unbounded": 1,
+      "verified_rescaling_circuits": 10
+    }
+  }
+}
