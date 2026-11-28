@@ -115,11 +115,11 @@ def certify(tree, alpha, gamma):
     assert 0 < tree.first_floor <= tree.tail_floor < 1
     for distance in (1, 2, 3):
         assert upper_log(tree.floor(distance)) < r * lower_log(tree.base(distance))
-    c0, c1, ctail = (tree.investment(d) for d in (0, 1, 2))
-    assert 0 < c0 < Q(1, 3) and 0 < c1 < 1 and 0 < ctail < 1
+    c0, c1, c2, ctail = (tree.investment(d) for d in (0, 1, 2, 3))
+    assert 0 < c0 < Q(1, 3) and all(0 < c < 1 for c in (c1, c2, ctail))
     activation_entry = c1 / (1 - c1)
     active_entry = c0 / ((1 - c0) * (1 + eta))
-    first_dormant_entry = ctail * tree.first_floor / tree.base(2)
+    first_dormant_entry = c2 * tree.first_floor / tree.base(2)
     tail_entry = ctail * tree.tail_floor / tree.base(3)
     assert 0 < first_dormant_entry < 1 and 0 < tail_entry < 1
     dormant_offset = reserve * (lower_log(first_dormant_entry)
@@ -211,7 +211,7 @@ def market_audit():
     return 8
 
 
-def real_tree(side):
+def real_tree(side, tree=None):
     """Exercise the changed timing on a tiny market with an actual slot cut."""
     chart = ModularMotherChart(((Q(1), Q(side)),), (0,))
     assert not chart.learned
@@ -228,7 +228,8 @@ def real_tree(side):
     pivots = (None, *product(range(len(fans)), range(2), guesses))
     root = dict.fromkeys(product((-1, 1), product(estimates, repeat=2), pivots), Q(1))
     counts = Counter()
-    tree = PARAMETERS[6][0]
+    if tree is None:
+        tree = PARAMETERS[6][0]
 
     def legal_leaf(path):
         masses, thresholds = (Q(1, 2), Q(1, 2)), {0}

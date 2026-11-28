@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-28T01:31:50+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage30Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "30f6b58544161a50037eb77a04d9a28520bcd48440db88b1589ed4e1f0b2dd04",
+  "theorem_count": 15,
+  "axioms": [
+    "'Stage30Audit.distanceCash' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.splitDormantCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.allPrefixClaims' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.zeroGram' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.prefixControlsSign' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.translatedDifference' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.cycleTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.retainedRootBudget' depends on axioms: [propext, Quot.sound]",
+    "'Stage30Audit.rankGuard' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.fundedFloors' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.sixSlotRate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.strictLocalQuota' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.mixedSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.explicitSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage30Audit.conditionalRootSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The funded charge module and the named local theorems were kernel-replayed. The full market construction and end-to-end solver also use the written proofs."
+}

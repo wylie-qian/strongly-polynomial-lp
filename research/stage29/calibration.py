@@ -15,6 +15,7 @@ from research.stage17.real_trace import Restart, pow2
 from research.stage24.calibration import Certificate
 from research.stage25.calibration import rectangular_product
 from research.stage26.basis import ShadowChart, check_chart, exact_labels, scaled_basis
+from research.stage27.decoder import ModularMotherChart, scaled_log
 
 
 def dot(left, right):
@@ -147,7 +148,8 @@ class CoefficientQuotients:
             stars, mu = orthogonal([tuple(F(a, cap) for a in row) for row in lift])
             prefix = max((i+1 for i, star in enumerate(stars)
                           if dot(star, star) <= cutoff**2), default=0)
-            assert prefix < len(basis)
+            if prefix == len(basis):
+                return
             unit_stars = tuple(tuple(a/dot(star, star) for a in star) for star in stars)
             powers = tuple(exponent_form(self.sources, row) for row in rows[prefix:])
             self.layers.append(Layer(scale, gain, cap, prefix, rows, unit_stars, tuple(mu), powers))
@@ -186,14 +188,21 @@ class CoefficientQuotients:
 class QuotientMotherChart(ShadowChart):
     """Use the coefficient decoder at the real mother-minor interface in the dyadic test."""
 
-    def __init__(self, rows, basis):
+    def __init__(self, rows, basis, max_layers=2):
         super().__init__(rows, basis)
+        self.max_layers = max_layers
         self.rebuild()
 
     def rebuild(self):
         sources = tuple(abs(self.raw[key]) for key in self.learned)
-        self.quotients = CoefficientQuotients(sources, self.q)
-        assert self.quotients.complete
+        self.quotients = CoefficientQuotients(sources, self.q, self.max_layers)
+        if not self.quotients.complete:
+            for key in self.learned:
+                if key not in self.proxies:
+                    self.proxies[key] = scaled_log(abs(self.raw[key]), self.q)
+            self.counters['rank_or_depth_fallbacks'] += 1
+            ModularMotherChart.rebuild(self)
+            return
         weights = [dyadic_exponent(x) for x in sources]
         budget = self.q*self.type_budget*(1+len(weights)*self.quotients.bound+self.quotients.residual_cap)
         rounded = sign_round((*weights, 1), budget)
@@ -203,6 +212,8 @@ class QuotientMotherChart(ShadowChart):
         self.decoded = dict(zip(self.learned, self.weights, strict=True))
 
     def batch(self, rows):
+        if not self.quotients.complete:
+            return ModularMotherChart.batch(self, rows)
         keys = dict.fromkeys([self.reference_key, *(key for row in rows for key, _ in row.values())])
         for key in keys:
             if key in self.decoded:
@@ -325,6 +336,19 @@ def check_market():
                 counters['original_lp_certificates'] += 1
         counters['distinct_mother_decodes'] += chart.counters['mother_decodes']
     assert counters['cold_restarts'] == 4
+    # Enter the same short-modulus fallback used at a stalled last direction.
+    # A zero test cap forces it with a small, explicitly stored rational input.
+    probe = QuotientMotherChart(((pow2(-1000), F(1)),), (1,), max_layers=0)
+    price = (0, 0)
+    while True:
+        try:
+            reply = probe.reply(price)
+        except Restart:
+            continue
+        break
+    check_chart(probe, reply, (F(1), F(1)))
+    assert not probe.quotients.complete and probe.counters['rank_or_depth_fallbacks'] > 0
+    counters['actual_fallback_quotes'] = 1
     return dict(counters)
 
 

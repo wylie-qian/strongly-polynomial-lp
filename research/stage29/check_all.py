@@ -18,10 +18,10 @@ from research.stage28.check_all import digest, run
 CASES = ('pay', 'geometry', 'interfaces', 'calibration', 'epoch', 'path', 'reserve', 'rates')
 
 
-def experiments():
+def experiments(here=HERE, cases=CASES):
     result = {}
-    for name in CASES:
-        source = HERE / (name+'.py')
+    for name in cases:
+        source = here / (name+'.py')
         before = digest(source)
         result[source.name] = {'sha256': before, 'result': json.loads(
             run([sys.executable, '-B', str(source)], ROOT))}
@@ -30,15 +30,14 @@ def experiments():
     return result
 
 
-def lean(lake):
+def lean(lake, here=HERE, local_module='Stage29Audit'):
     directory = ROOT / 'lean'
     build = run([lake, 'build'], directory)
     version = run([lake, 'env', 'lean', '--version'], directory)
-    source = HERE / 'audit.lean'
+    source = here / 'audit.lean'
     expected = set(re.findall(r'^theorem (\w+)', source.read_text(), flags=re.MULTILINE))
     allowed = {'propext', 'Classical.choice', 'Quot.sound'}
     base_module = 'LPBounds.FundedCharge24'
-    local_module = 'Stage29Audit'
     base = run([lake, 'env', 'leanchecker', '-v', base_module], directory)
     with TemporaryDirectory() as temp:
         audit = Path(temp) / (local_module+'.lean')

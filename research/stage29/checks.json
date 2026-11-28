@@ -1,6 +1,6 @@
 {
   "pay.py": {
-    "sha256": "803be1debd5102d79c1e4b4d6ac7893c232f176c41e5b0835d208ffe31c9ff35",
+    "sha256": "1fd4f3e5776625378104bf760d9793deaa68803f0104a2c47d775bd69a63d0a4",
     "result": {
       "local": {
         "5": {
@@ -253,13 +253,14 @@
     }
   },
   "calibration.py": {
-    "sha256": "cf90720b4d8a1d132cf2c721ae2b05442360353f6bcd1b8105889f54dbc4cd97",
+    "sha256": "90aae51ca749b5b6364b5ed18d5a83a61adedb139acbc038306c3b483dd50b79",
     "result": {
       "batch": {
         "batch_targets": 27,
         "tail_coordinates": 81
       },
       "market": {
+        "actual_fallback_quotes": 1,
         "cold_restarts": 4,
         "distinct_mother_decodes": 12,
         "original_lp_certificates": 2,
