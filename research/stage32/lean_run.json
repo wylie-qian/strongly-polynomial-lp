@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-28T02:39:26+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage32Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "41557df9d059ea0ac58dc951ad39baa58892342d7b11c516aa81de866741fb72",
+  "theorem_count": 21,
+  "axioms": [
+    "'Stage32Audit.anchorGap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.excludeMaximizer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.prefixFailureCount' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.shorterCashClock' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.permutedLeafMass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.transportedLeafWidth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.transportedMassBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.orthogonalEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.zeroRecessionCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.carriedDepthIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.jointVote' depends on axioms: [propext, Quot.sound]",
+    "'Stage32Audit.levelWidthBound' depends on axioms: [propext, Quot.sound]",
+    "'Stage32Audit.fundingEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.phaseSixRate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.phaseFiveRate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.cappedSixRate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.cappedFiveRate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.phaseCashConservation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.phaseClocks' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.cappedClocks' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage32Audit.carriedBudgets' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The funded charge module and the named local theorems were kernel-replayed. The full market construction and end-to-end solver also use the written proofs."
+}

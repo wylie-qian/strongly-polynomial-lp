@@ -1,0 +1,1007 @@
+{
+  "rates.py": {
+    "sha256": "ecb9b611777352360dc5409bcf19ba468ee2473c290e47bf2e61aa93849cfa43",
+    "result": {
+      "conditional_all_searches_power_five": {
+        "market_bits": "41.224235988",
+        "mixed": "41.173011001"
+      },
+      "conditional_single_system_power_four": {
+        "market_bits": "40.224235988",
+        "mixed": "40.173011001"
+      },
+      "conditional_two_thirds_cap": {
+        "market_bits": {
+          "credit": "82652835500471/82652835500000",
+          "ordinary_quotes_per_root": "28.102724110",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1734574344,
+              "exponent_per_block": "903424137/57819144800000000",
+              "quota": "27.102724110",
+              "slots": 6,
+              "total_at_prefix": "41.102725110"
+            },
+            {
+              "blocks": 64000000,
+              "exponent_per_block": "1/64000000",
+              "quota": "1.000000000",
+              "slots": 5,
+              "total_at_prefix": "41.102725110"
+            }
+          ],
+          "total": "41.102725110"
+        },
+        "mixed": {
+          "credit": "28055000001/28055000000",
+          "ordinary_quotes_per_root": "28.055000001",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1795520001,
+              "exponent_per_block": "9351666667/598506667000000000",
+              "quota": "28.055000001",
+              "slots": 6,
+              "total_at_prefix": "41.055001001"
+            }
+          ],
+          "total": "41.055001001"
+        }
+      },
+      "general": {
+        "market_bits": {
+          "actual_quotes_per_epoch": "33.224234988",
+          "complete_roots_per_epoch_exponent": 4,
+          "credit": "2803168891718197/2803168891627500",
+          "improvement": "0.003683639",
+          "ordinary_quotes_per_root": "29.224234988",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1806351040,
+              "exponent_per_block": "7056058747/451587760000000000",
+              "quota": "28.224234988",
+              "slots": 6,
+              "total_at_prefix": "42.224235988"
+            },
+            {
+              "blocks": 64000000,
+              "exponent_per_block": "1/64000000",
+              "quota": "1.000000000",
+              "slots": 5,
+              "total_at_prefix": "42.224235988"
+            }
+          ],
+          "since_stage24": "5.589762012",
+          "total": "42.224235988"
+        },
+        "mixed": {
+          "actual_quotes_per_epoch": "33.173010001",
+          "complete_roots_per_epoch_exponent": 4,
+          "credit": "29173010001/29173010000",
+          "improvement": "0.001877892",
+          "ordinary_quotes_per_root": "29.173010001",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1867072641,
+              "exponent_per_block": "9724336667/622357547000000000",
+              "quota": "29.173010001",
+              "slots": 6,
+              "total_at_prefix": "42.173011001"
+            }
+          ],
+          "since_stage24": "5.372262999",
+          "total": "42.173011001"
+        }
+      },
+      "merge_threshold_reached": false,
+      "node_caps": {
+        "5": {
+          "cap": 10712,
+          "full": 16069,
+          "level_with_one_full_node": [
+            8035,
+            8035,
+            8035,
+            16069
+          ],
+          "tree_rate_upper": "29461/1000"
+        },
+        "6": {
+          "cap": 26239,
+          "full": 39359,
+          "level_with_one_full_node": [
+            19680,
+            19680,
+            19680,
+            39359
+          ],
+          "tree_rate_upper": "5611/200"
+        }
+      },
+      "one_auxiliary_direct_grid_both_models": [
+        "37.173011001",
+        "38.173011001",
+        "39.173011001"
+      ],
+      "peak_per_quote": "20.25",
+      "significant_this_activation": false,
+      "sync_all_epochs": "22.25"
+    }
+  },
+  "early.py": {
+    "sha256": "e105639e71c325f49857a02e773655a110e16b4efca572bf0a16dcf720afb48b",
+    "result": {
+      "actual_cold_trees": {
+        "-1": {
+          "False": {
+            "account_updates": 5712,
+            "certificate": "infeasible",
+            "funded_cuts": 3,
+            "quotes": 24,
+            "root": [
+              -7,
+              -7
+            ],
+            "side": -1,
+            "stopped_nodes": []
+          },
+          "True": {
+            "account_updates": 3264,
+            "certificate": "infeasible",
+            "funded_cuts": 2,
+            "quotes": 12,
+            "root": [
+              -7,
+              -7
+            ],
+            "side": -1,
+            "stopped_nodes": [
+              {
+                "budget": 3,
+                "certificate": "calibrated",
+                "eligible": 2,
+                "level": 2,
+                "used": 2
+              },
+              {
+                "budget": 3,
+                "certificate": "calibrated",
+                "eligible": 2,
+                "level": 2,
+                "used": 2
+              },
+              {
+                "budget": 3,
+                "certificate": "calibrated",
+                "eligible": 2,
+                "level": 0,
+                "used": 2
+              }
+            ]
+          }
+        },
+        "1": {
+          "False": {
+            "account_updates": 5712,
+            "certificate": "feasible",
+            "funded_cuts": 3,
+            "quotes": 24,
+            "root": [
+              6,
+              6
+            ],
+            "side": 1,
+            "stopped_nodes": []
+          },
+          "True": {
+            "account_updates": 3264,
+            "certificate": "feasible",
+            "funded_cuts": 2,
+            "quotes": 12,
+            "root": [
+              6,
+              6
+            ],
+            "side": 1,
+            "stopped_nodes": [
+              {
+                "budget": 3,
+                "certificate": "ordinary",
+                "eligible": 2,
+                "level": 2,
+                "used": 2
+              },
+              {
+                "budget": 3,
+                "certificate": "calibrated",
+                "eligible": 2,
+                "level": 2,
+                "used": 2
+              },
+              {
+                "budget": 3,
+                "certificate": "calibrated",
+                "eligible": 2,
+                "level": 0,
+                "used": 2
+              }
+            ]
+          }
+        }
+      },
+      "guard": {
+        "calibrated_prefixes": 1196,
+        "compatible_circuit_checks": 5526,
+        "deferred_prefixes": 36,
+        "ordinary_prefixes": 64
+      },
+      "two_prescribed_prices_on_real_charts": [
+        {
+          "deferred": true,
+          "prescribed_anchors": [
+            [
+              [
+                -9,
+                9
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                -8,
+                8
+              ]
+            ],
+            [
+              [
+                9,
+                -9
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                8,
+                -8
+              ]
+            ]
+          ],
+          "side": -1
+        },
+        {
+          "deferred": true,
+          "prescribed_anchors": [
+            [
+              [
+                -9,
+                9
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                -8,
+                8
+              ]
+            ],
+            [
+              [
+                9,
+                -9
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                8,
+                -8
+              ]
+            ]
+          ],
+          "side": 1
+        }
+      ]
+    }
+  },
+  "transfer.py": {
+    "sha256": "e270a8c66f2f5ca92939eb78738df97dd1f94820bfcae99330325c0f5d755911",
+    "result": {
+      "fixed_stage31_geometry": {
+        "5": {
+          "activation_debit_lower": 4.349151268146997,
+          "excluded_fanout": 10445,
+          "heavy_margin_upper": 3.9631312728653803,
+          "strict_rate_lower": "235/8"
+        },
+        "6": {
+          "activation_debit_lower": 4.56081251138934,
+          "excluded_fanout": 34134,
+          "heavy_margin_upper": 4.410479168775267,
+          "strict_rate_lower": "229/8"
+        }
+      },
+      "phase_cash": {
+        "5": {
+          "fanout": 16069,
+          "floor_margin": 3.586272567210258e-05,
+          "growth_minorant": "5548/4049",
+          "heavy_margin": 0.006434298608128993,
+          "intermediate_rate": "20017/651",
+          "light_margin": 0.004991691759758101,
+          "root_slope": 0.002778660180947533,
+          "strict_rate_upper": "384351/12500"
+        },
+        "6": {
+          "fanout": 39359,
+          "floor_margin": 2.186995340050193e-05,
+          "growth_minorant": "3889/2706",
+          "heavy_margin": 0.011905977965356838,
+          "intermediate_rate": "15345/526",
+          "light_margin": 0.008527768354438749,
+          "root_slope": 0.0013290308234898758,
+          "strict_rate_upper": "2917301/100000"
+        }
+      },
+      "phase_crossings": {
+        "5->5": 13877,
+        "6->5": 50980,
+        "6->6": 144517
+      },
+      "phase_market": {
+        "account_updates": 32,
+        "cleared_price": [
+          2,
+          3,
+          4
+        ],
+        "feedback_directions": 8
+      },
+      "phase_schedules": {
+        "market_bits": "42.224235988",
+        "market_bits_head_quota": "28.224234988",
+        "mixed": "42.173011001",
+        "mixed_quota": "29.173010001",
+        "peak_per_quote": "20.250000000"
+      },
+      "rectangles_by_slots": {
+        "2": 3,
+        "3": 27,
+        "4": 95,
+        "5": 597,
+        "6": 8675,
+        "7": 1277,
+        "8": 553,
+        "9": 395,
+        "10": 311,
+        "11": 253,
+        "12": 213,
+        "13": 191
+      },
+      "uniform_strict_rate_lower": "457/16"
+    }
+  },
+  "visibility.py": {
+    "sha256": "cee709469563ef34f49aac68b6892140a373fa14678f15d2e0b4726102670920",
+    "result": {
+      "charts": {
+        "fractional_quotes": 232,
+        "near_max_labels": 738,
+        "ratios_and_gap_bounds": 990,
+        "real_chart_quotes": 360
+      },
+      "coarsening": {
+        "coarse_tied_demands": [
+          0,
+          0
+        ],
+        "physical_unit": 36,
+        "true_positive_slot_with_negative_label": 0
+      },
+      "indistinguishable": {
+        "actual_all_feedback_clearing_checks": 36,
+        "identical_actual_short_chart_queries": 225,
+        "opposite_true_menu_gains": 9
+      },
+      "paths": {
+        "physically_narrow_paths": 64,
+        "rejected_descending_path": 1
+      },
+      "payments": {
+        "strong_menu_payments": 14570,
+        "successful_menu_payments": 4248
+      },
+      "physical_band_limit": {
+        "negative_gap": 18,
+        "positive_gap": 17,
+        "precision": 28,
+        "same_label": 1
+      },
+      "rates": {
+        "5": {
+          "cash_margin": 0.0760187625546151,
+          "fanout": 6549,
+          "log_rate_margin": 0.0014596059767747048,
+          "rate_bound": "2989/100"
+        },
+        "6": {
+          "cash_margin": 0.05535662961600336,
+          "fanout": 16473,
+          "log_rate_margin": 0.0014012274988713257,
+          "rate_bound": "563/20"
+        }
+      },
+      "schedule": {
+        "head_quota": "27.208213450",
+        "market_bits": "41.208214450",
+        "mixed": "41.150001001",
+        "quota_grid": "1/1000000000",
+        "rebuild_peak": "20.25",
+        "tail_quota": "1"
+      },
+      "small_markets": {
+        "actual_account_updates": 2772,
+        "actual_cleared_probes": 66,
+        "certified_returns": {
+          "feasible": [
+            8,
+            8
+          ],
+          "infeasible": [
+            -8,
+            -8
+          ]
+        },
+        "guarded_actual_leaves": 18,
+        "nonzero_market_payments": 748
+      }
+    }
+  },
+  "drift.py": {
+    "sha256": "57bab125cf63c4954df910de8553d6611b6d23453e7abb851b3c3dbd38bced2b",
+    "result": {
+      "base_exponents": {
+        "market_bits": "42.227919627",
+        "mixed": "42.174888893"
+      },
+      "conditional_exponents": {
+        "market_bits": "41.227919627",
+        "mixed": "41.174888893"
+      },
+      "dense_cold_prefix": {
+        "certificate": "primal_point",
+        "fixed_compatible_demand": {
+          "0": 65536,
+          "2": 65533,
+          "3": 65533,
+          "4": 65533,
+          "5": 65533,
+          "6": 65533,
+          "7": 65533
+        },
+        "full_attempt_prefix": [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            null,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              0,
+              -528,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -593,
+              -593
+            ],
+            null,
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -593,
+              -593
+            ],
+            [
+              1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              1,
+              1
+            ],
+            null
+          ],
+          [
+            [
+              0,
+              0,
+              -528,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            null
+          ]
+        ],
+        "market_checks": 352,
+        "moved_anchor_relative_demands": 6,
+        "old_pair_length": 1,
+        "proxy_multiplier": 16,
+        "rebased_pair_length": 16,
+        "same_market_frame_pair_length": 261616,
+        "side": 1,
+        "support": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "switched_circuit_supports": [
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "switched_circuit_target": 6,
+        "switched_support_direction_law_is_unchanged": true
+      },
+      "direction_laws": {
+        "laws": 160,
+        "ordered_couplings": 729,
+        "positive_matched_slot_rises": 582
+      },
+      "lazy_affine_cuts": {
+        "leaf_bounds": 83615,
+        "rebases": 240
+      },
+      "opposite_labels_cold_prefixes": [
+        {
+          "certificate": "primal_point",
+          "full_attempt_prefix": [
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              null,
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                -1,
+                1,
+                1,
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              [
+                0,
+                -1056,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                -1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                -37,
+                -37
+              ],
+              null,
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                -37,
+                -37
+              ],
+              [
+                1,
+                -1,
+                -1,
+                -1,
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              [
+                0,
+                -1056,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                -1,
+                1,
+                1,
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "market_checks": 216,
+          "old_and_new_proxy": [
+            -528,
+            -8448
+          ],
+          "repeat_price": [
+            0,
+            -1056,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": 1,
+          "single_fixed_witness_is_impossible": true
+        },
+        {
+          "certificate": "farkas_multiplier",
+          "full_attempt_prefix": [
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              null,
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                -1,
+                1,
+                1,
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              [
+                0,
+                -1056,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                -1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                -37,
+                -37
+              ],
+              null,
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                -37,
+                -37
+              ],
+              [
+                1,
+                -1,
+                -1,
+                -1,
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              [
+                0,
+                -1056,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                -1,
+                1,
+                1,
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "market_checks": 216,
+          "old_and_new_proxy": [
+            -528,
+            -8448
+          ],
+          "repeat_price": [
+            0,
+            -1056,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": -1,
+          "single_fixed_witness_is_impossible": true
+        }
+      ],
+      "peak": {
+        "market_bits": "20.250000000",
+        "mixed": "20.250000000"
+      }
+    }
+  },
+  "prior.py": {
+    "sha256": "0aaddfecbef962b8755dc02212493aafa6ceffcd5c1f826774dcc173b5067b93",
+    "result": {
+      "coefficient_and_residual_checks": 2400,
+      "extension": {
+        "budget_bits": 26,
+        "extension": [
+          "0",
+          "1766847064778384329583297500742918515827483896875618958121606201292619774",
+          "3533694129556768659166595001485837031654967793751237916243212402585239549/2"
+        ],
+        "integer_features": 30,
+        "type_tests": 27775,
+        "unknown_indices": 2
+      },
+      "market": [
+        {
+          "ambient_bits": 251,
+          "budget_bits": 22,
+          "frozen_mass_checks": 27,
+          "hinge_checks": 1,
+          "quotes": 9,
+          "settled_cells": 43892,
+          "side": -1,
+          "wide_prices": 5
+        },
+        {
+          "ambient_bits": 251,
+          "budget_bits": 22,
+          "frozen_mass_checks": 27,
+          "hinge_checks": 1,
+          "quotes": 9,
+          "settled_cells": 43892,
+          "side": 1,
+          "wide_prices": 5
+        }
+      ],
+      "rank_select": {
+        "dense_bits": 4105,
+        "interval_masses": 810,
+        "occupied_wide_bits": 29,
+        "rank_calls": 50651,
+        "selected_atoms": 872,
+        "wide_cover_bits": 4109
+      }
+    }
+  },
+  "recovery.py": {
+    "sha256": "f9da02d10384f0d270fd224d8787a2eeee8f09a7de000ec1f85b2591821f7631",
+    "result": {
+      "bounded_leading_log_exponents": [
+        "37.174888893",
+        "38.174888893",
+        "39.174888893"
+      ],
+      "original": {
+        "finite": 3,
+        "infeasible": 2,
+        "random_farkas": 16,
+        "random_positive": 24,
+        "reference_vertices": 78,
+        "unbounded": 2
+      },
+      "projection_example": [
+        "-1/11",
+        "37/55",
+        "61/55"
+      ],
+      "symbolic": {
+        "complete_auxiliary_labels": 8,
+        "constant_chart_swaps": 2,
+        "queried_minors": 664,
+        "reference_scalings": 16,
+        "symbolic_quotes": 8,
+        "vanishing_internal_terms": 1
+      },
+      "verified_early_support": true
+    }
+  }
+}
