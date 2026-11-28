@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-28T00:14:52+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage28Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "3339f7f30a9701e448fa64181a8bb7fe5b619643ea637ee5a6e21e760c1ef623",
+  "axioms": [
+    "'Stage28Audit.reserveAtBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.dormantFloor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.centeredDormant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.observedCashCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.clippedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.clippedHit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.rectangleCuts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.finiteDifferenceAtWinner' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.transferredLabelBand' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.mildLossBelowZero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.strongHitPaysOne' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.strictVotes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.mixedSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage28Audit.marketBitSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "Funded charge module and the named local lemmas and rational schedules. The complete solver and complexity derivation also use the written proofs."
+}
