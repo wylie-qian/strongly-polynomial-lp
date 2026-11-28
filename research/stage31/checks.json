@@ -1,0 +1,765 @@
+{
+  "rates.py": {
+    "sha256": "0e77b91ee942eebb6211cebf408c6e13c55f6e95055f61debab2245df840ff7c",
+    "result": {
+      "at_least_one_power": {
+        "market_bits": true,
+        "mixed": true
+      },
+      "cash": {
+        "5": {
+          "fanout": 16409,
+          "growth": "4980571917500000000000000000/3634664333812251358843859011",
+          "heavy_margin": 0.013929911920588092,
+          "hit_lower": [
+            0.5637337228254151,
+            0.5535081890339772,
+            0.5607750423770618,
+            0.5637337228254151
+          ],
+          "hit_upper": [
+            0.60306894407926,
+            0.5769469335036667,
+            0.5675568648628949,
+            0.5637337228254151
+          ],
+          "light_margin": 0.010908627663417944,
+          "raw_light_loss_upper": [
+            0.02290195148106742,
+            0.00673613918563627
+          ],
+          "root_slope": 0.002867172714609875,
+          "tree_rate_upper": "3543/115"
+        },
+        "6": {
+          "fanout": 41713,
+          "growth": "620851821250000000000000000/431144848353312489422827877",
+          "heavy_margin": 0.007022080879550754,
+          "hit_lower": [
+            0.5628541714486625,
+            0.5532199278356458,
+            0.5600089475464356,
+            0.5620951883751786,
+            0.562774295945978,
+            0.5628541714486625
+          ],
+          "hit_upper": [
+            0.6110652454844749,
+            0.575258897405466,
+            0.5665175854342904,
+            0.5638314123624899,
+            0.5629570164421319,
+            0.5628541714486625
+          ],
+          "light_margin": 0.00575345628872896,
+          "raw_light_loss_upper": [
+            0.021563727241336483,
+            0.006466549459041986,
+            0.0017332147383075302,
+            0.00018268711547347375
+          ],
+          "root_slope": 0.0018613286590193076,
+          "tree_rate_upper": "6506/223"
+        }
+      },
+      "conditional_fifth_power_revocations": {
+        "market_bits": "41.227919627",
+        "mixed": "41.174888893"
+      },
+      "cut_transfers": {
+        "5->5": 11868,
+        "6->5": 51803,
+        "6->6": 148202
+      },
+      "general": {
+        "market_bits": {
+          "all_searches_exponent_used": 6,
+          "complete_searches_per_epoch": 4,
+          "credit": "23050758000087803/23050758000000000",
+          "drop": "1.046806648",
+          "general_epochs": 2,
+          "ordinary_calibration": "7000001/1000000",
+          "peak_per_quote": "20.250000000",
+          "quotes_per_epoch": "33.227918627",
+          "rebuilds_total": "22.25",
+          "segments": [
+            {
+              "blocks": 1806586793,
+              "components": {
+                "cash_and_history": "6323053860183755881/903293396500000000",
+                "clearing_before_flow_slack": "8",
+                "rank_table": "6323053860183755881/903293396500000000",
+                "read_price": "5",
+                "selection": "34/5"
+              },
+              "ell": "28227918627/1806586793000000000",
+              "market_ceiling": "8.000001000",
+              "prefix_total": "42.227919627",
+              "quota": "28.227918627",
+              "slots": 6,
+              "tree_rate": "6506/223"
+            },
+            {
+              "blocks": 64000000,
+              "components": {
+                "cash_and_history": "76800001/12800000",
+                "clearing_before_flow_slack": "7",
+                "rank_table": "224000003/32000000",
+                "read_price": "5",
+                "selection": "29/5"
+              },
+              "ell": "1/64000000",
+              "market_ceiling": "7.000001000",
+              "prefix_total": "42.227919627",
+              "quota": "1.000000000",
+              "slots": 5,
+              "tree_rate": "3543/115"
+            }
+          ],
+          "since_first_fourth_power": "7.310422373",
+          "since_stage24": "5.586078373",
+          "total": "42.227919627"
+        },
+        "mixed": {
+          "all_searches_exponent_used": 6,
+          "complete_searches_per_epoch": 4,
+          "credit": "6506000000139/6506000000000",
+          "drop": "1.099836382",
+          "general_epochs": 2,
+          "ordinary_calibration": "7000001/1000000",
+          "peak_per_quote": "20.250000000",
+          "quotes_per_epoch": "33.174887893",
+          "rebuilds_total": "22.25",
+          "segments": [
+            {
+              "blocks": 1867192826,
+              "components": {
+                "cash_and_history": "6535174978524663679/933596413000000000",
+                "clearing_before_flow_slack": "6",
+                "rank_table": "2800789268174887893/466798206500000000",
+                "read_price": "5",
+                "selection": "34/5"
+              },
+              "ell": "29174887893/1867192826000000000",
+              "market_ceiling": "7.000001000",
+              "prefix_total": "42.174888893",
+              "quota": "29.174887893",
+              "slots": 6,
+              "tree_rate": "6506/223"
+            }
+          ],
+          "since_first_fourth_power": "7.353342107",
+          "since_stage24": "5.370385107",
+          "total": "42.174888893"
+        }
+      },
+      "old_and_new_rates": {
+        "five": "3543/115",
+        "six": "6506/223",
+        "stage30_six": "2664/91"
+      },
+      "ten_power_sync": false
+    }
+  },
+  "trajectory.py": {
+    "sha256": "15aa8847481b1a13e96823b4a0a8cb25782ffe5b338b3203f13e419cf32016d1",
+    "result": [
+      {
+        "actual_payments_using_ranks": 2160,
+        "actual_quotes": 24,
+        "cash_updates": 5712,
+        "certificate": "infeasible",
+        "cleared_prices": 24,
+        "largest_absolute_corrected_price": 7,
+        "largest_absolute_proposal": 4,
+        "largest_absolute_query": 6,
+        "legal_leaf_thresholds": 9,
+        "menus_with_multiple_winning_slots": 198,
+        "rank_sort_comparisons": 1566,
+        "root": [
+          -7,
+          -7
+        ],
+        "side": -1,
+        "slot_cuts": 3
+      },
+      {
+        "actual_payments_using_ranks": 2160,
+        "actual_quotes": 24,
+        "cash_updates": 5712,
+        "certificate": "feasible",
+        "cleared_prices": 24,
+        "largest_absolute_corrected_price": 6,
+        "largest_absolute_proposal": 4,
+        "largest_absolute_query": 5,
+        "legal_leaf_thresholds": 9,
+        "menus_with_multiple_winning_slots": 194,
+        "rank_sort_comparisons": 1642,
+        "root": [
+          6,
+          6
+        ],
+        "side": 1,
+        "slot_cuts": 3
+      }
+    ]
+  },
+  "market.py": {
+    "sha256": "897663ea65182f8eaeb9bacabdd91ccf59c230f72ba8a1f153d1fc5d2af6a0eb",
+    "result": {
+      "actual_history": {
+        "digit_blocks": 11,
+        "distinct_ranks": 2,
+        "sorting_comparisons": 80,
+        "tested_equalities": 95
+      },
+      "actual_quotes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "modular_aliases": {
+        "digit_blocks": 1,
+        "exact_decisions": 11,
+        "max_scans_in_block": 11,
+        "prime_scans": 11,
+        "recovered_aliases": 11,
+        "scanned_equations": 77,
+        "tested_equalities": 12
+      },
+      "same_rank_scans": {
+        "digit_blocks": 1,
+        "exact_decisions": 3,
+        "max_scans_in_block": 3,
+        "prime_scans": 3,
+        "recovered_aliases": 3,
+        "scanned_equations": 6,
+        "tested_equalities": 3
+      },
+      "seven_edges": {
+        "clipped_cycles": 245,
+        "different_exit_events": 282,
+        "digit_blocks": 2211,
+        "exact_decisions": 16268,
+        "max_scans_in_block": 2,
+        "negative_cycle_sums": 113,
+        "positive_cycle_sums": 148,
+        "prime_scans": 176,
+        "recovered_aliases": 13984,
+        "scanned_equations": 157329,
+        "sorting_comparisons": 67584,
+        "tested_equalities": 1833524,
+        "zero_cycle_sums": 251
+      },
+      "short_gauge": {
+        "accepted_wide_quote_bits": 4131,
+        "rejected_commodity_span_bits": 4131,
+        "short_absolute_max": 3
+      },
+      "width_stress": {
+        "21": {
+          "digit_blocks": 22,
+          "distinct_ranks": 63,
+          "exact_decisions": 724,
+          "max_scans_in_block": 4,
+          "prime_scans": 56,
+          "recovered_aliases": 113,
+          "scanned_equations": 215,
+          "sorting_comparisons": 672,
+          "tested_equalities": 124
+        },
+        "149": {
+          "digit_blocks": 36,
+          "distinct_ranks": 63,
+          "exact_decisions": 723,
+          "max_scans_in_block": 4,
+          "prime_scans": 51,
+          "recovered_aliases": 112,
+          "scanned_equations": 194,
+          "sorting_comparisons": 672,
+          "tested_equalities": 148
+        },
+        "1049": {
+          "digit_blocks": 134,
+          "distinct_ranks": 63,
+          "exact_decisions": 722,
+          "max_scans_in_block": 4,
+          "prime_scans": 45,
+          "recovered_aliases": 118,
+          "scanned_equations": 195,
+          "sorting_comparisons": 672,
+          "tested_equalities": 339
+        },
+        "4099": {
+          "digit_blocks": 364,
+          "distinct_ranks": 63,
+          "exact_decisions": 727,
+          "max_scans_in_block": 4,
+          "prime_scans": 43,
+          "recovered_aliases": 84,
+          "scanned_equations": 145,
+          "sorting_comparisons": 672,
+          "tested_equalities": 1031
+        }
+      }
+    }
+  },
+  "decoder.py": {
+    "sha256": "078922590260deecdace6bd22b82c392e0b23c585cb08695ae05b74cf9714e96",
+    "result": {
+      "empty_lp": {
+        "actual_quotes": 48,
+        "attempted_mothers": 18,
+        "cash_updates": 11424,
+        "checked_charts": 8,
+        "coefficient_layers": 4,
+        "cold_triangles": 6,
+        "committed_mothers": 8,
+        "exact_swaps": 4,
+        "original_certificates": 2,
+        "restarts": 4,
+        "slot_cuts": 6,
+        "terminal_short_moduli": 2,
+        "warm_triangles": 6
+      },
+      "layers": {
+        "former_stall_rank": 8,
+        "gain_trials": 110,
+        "layer_count": 18,
+        "negative_effective_slopes": 201,
+        "nonleading_nonzero_fields": 2976,
+        "nonzero_cross_coefficients": 3821,
+        "nonzero_terminal_lattices": 3,
+        "rounded_coordinates": 5460,
+        "signed_subset_targets": 1059,
+        "terminal_mod_candidates": 45
+      },
+      "scalar_models": {
+        "closed_endpoint_checks": 8,
+        "negative_scale_inputs": 16,
+        "rational_targets": 32
+      }
+    }
+  },
+  "epoch.py": {
+    "sha256": "0c9930b78573d4d044568695989f2146692b5342ec97f2fb3f06323bab581a1d",
+    "result": {
+      "changed_labels": {
+        "actual_learning_indices": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "changed_scalar_labels": 2,
+        "replayed_probe_records": 3,
+        "unchanged_parent_return": [
+          1,
+          1,
+          1,
+          1,
+          -263
+        ]
+      },
+      "conditional_exponents": {
+        "market_bits": "41.227919627",
+        "mixed": "41.174888893"
+      },
+      "cycle_replay": {
+        "completed_quotes_preserved": 2,
+        "failed_uniform_bin_transport": true,
+        "learned": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "original_feasible_point": 0,
+        "real_attempts": 5
+      },
+      "dense_drift": {
+        "absolute_price_frame": true,
+        "learned": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "moved_coordinates": 6,
+        "new_relative_demands": [
+          0,
+          -8448,
+          -16896,
+          -25344,
+          -33792,
+          -8448,
+          -8448
+        ],
+        "old_relative_demands": [
+          0,
+          -528,
+          -1056,
+          -1584,
+          -2112,
+          -528,
+          -528
+        ],
+        "original_feasible_point": 0,
+        "support": 7
+      },
+      "drift": {
+        "abstract_repeated_bits": 288,
+        "epoch_transitions": 540,
+        "free_shorter_leaf_transitions": 967,
+        "increasing_leaf_transitions": 912
+      },
+      "funded_votes": [
+        {
+          "active_calibration_attempts": 2,
+          "actual_market_quotes": 42,
+          "cash_updates": 1344,
+          "completed_root_votes": [
+            3,
+            3
+          ],
+          "distinct_old_replays": 3,
+          "learned": [
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "original_certificate": "primal_point",
+          "restored_old_probe_records": 21,
+          "side": 1
+        },
+        {
+          "active_calibration_attempts": 2,
+          "actual_market_quotes": 42,
+          "cash_updates": 1344,
+          "completed_root_votes": [
+            -3,
+            -3
+          ],
+          "distinct_old_replays": 3,
+          "learned": [
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "original_certificate": "farkas_multiplier",
+          "restored_old_probe_records": 21,
+          "side": -1
+        }
+      ],
+      "offline_obstruction": [
+        {
+          "certificate": "primal_point",
+          "learned": [
+            2,
+            3
+          ],
+          "nonzero_proper_exchanges": 5,
+          "quote_attempts": 3,
+          "rank": 2
+        },
+        {
+          "certificate": "farkas_multiplier",
+          "learned": [
+            2,
+            3
+          ],
+          "nonzero_proper_exchanges": 5,
+          "quote_attempts": 3,
+          "rank": 2
+        },
+        {
+          "certificate": "primal_point",
+          "learned": [
+            3,
+            4,
+            5
+          ],
+          "nonzero_proper_exchanges": 16,
+          "quote_attempts": 3,
+          "rank": 3
+        },
+        {
+          "certificate": "farkas_multiplier",
+          "learned": [
+            3,
+            4,
+            5
+          ],
+          "nonzero_proper_exchanges": 16,
+          "quote_attempts": 3,
+          "rank": 3
+        },
+        {
+          "certificate": "primal_point",
+          "learned": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "nonzero_proper_exchanges": 121,
+          "quote_attempts": 3,
+          "rank": 5
+        },
+        {
+          "certificate": "farkas_multiplier",
+          "learned": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "nonzero_proper_exchanges": 121,
+          "quote_attempts": 3,
+          "rank": 5
+        }
+      ],
+      "return_rules": {
+        "allowed_corrections": 12152,
+        "median_brackets": 384,
+        "payment_implications": 2632
+      },
+      "stage30_conditional_exponents": {
+        "market_bits": "42.274726275",
+        "mixed": "42.274725275"
+      }
+    }
+  },
+  "catalog.py": {
+    "sha256": "a1e425570aec0f2b14761388d0091747c98a05c81182f810b0504937eec7d27e",
+    "result": {
+      "subset_marginals": {
+        "instances": 6,
+        "full_bases": 1734,
+        "matching_atoms": 7,
+        "positive_cofactor_rays": 66,
+        "checked_rank_one_charts": 6
+      },
+      "determinantal_priors": [
+        {
+          "coefficient_exponent": 8,
+          "cross_ratio": "2/257",
+          "raw_mass_of_all_target_witnesses": "1/32769"
+        },
+        {
+          "coefficient_exponent": 40,
+          "cross_ratio": "2/1099511627777",
+          "raw_mass_of_all_target_witnesses": "1/604462909807314587353089"
+        },
+        {
+          "coefficient_exponent": 180,
+          "cross_ratio": "2/1532495540865888858358347027150309183618739122183602177",
+          "raw_mass_of_all_target_witnesses": "1/1174271291386916613944740298394668513687841274454159935353645485766104512557304221731849499192384351515967489"
+        }
+      ],
+      "certificates": {
+        "feasible": 62,
+        "farkas": 26,
+        "visits": 90,
+        "cap_miss_then_hit": 2,
+        "connected": [
+          {
+            "rank": 2,
+            "corank": 2,
+            "bases": 5,
+            "side": 1,
+            "witness_basis": 1
+          },
+          {
+            "rank": 2,
+            "corank": 2,
+            "bases": 5,
+            "side": -1,
+            "witness_basis": 1
+          },
+          {
+            "rank": 4,
+            "corank": 4,
+            "bases": 17,
+            "side": 1,
+            "witness_basis": 1
+          },
+          {
+            "rank": 4,
+            "corank": 4,
+            "bases": 17,
+            "side": -1,
+            "witness_basis": 1
+          },
+          {
+            "rank": 7,
+            "corank": 7,
+            "bases": 50,
+            "side": 1,
+            "witness_basis": 1
+          },
+          {
+            "rank": 7,
+            "corank": 7,
+            "bases": 50,
+            "side": -1,
+            "witness_basis": 1
+          }
+        ]
+      },
+      "optimization_reductions": {
+        "optimal_value": "3",
+        "unbounded_direction": "1",
+        "optimal_pair_basis": 9
+      },
+      "paid_catalogues": {
+        "prior_mass_updates": 146,
+        "payments": 230,
+        "genuine_menu_updates": 62,
+        "zero_surplus_ties": 92,
+        "instances": 3,
+        "quotes": 31,
+        "expert_atoms": 22
+      }
+    }
+  },
+  "alternative.py": {
+    "sha256": "e9c6751488a18f81208e7bd279cc9fd7506bbf6a2022a1c48a24053b10187429",
+    "result": {
+      "compressed_basis_checks": 4,
+      "compressed_signs": 1844,
+      "compressed_slices": 60,
+      "goldfarb_rays": {
+        "3": 8,
+        "4": 16,
+        "5": 32,
+        "6": 64,
+        "7": 128,
+        "8": 256
+      },
+      "independent_status_checks": {
+        "infeasible": 38,
+        "optimal": 17,
+        "unbounded": 17
+      },
+      "infeasible": 1,
+      "optimal": 3,
+      "slices": 50,
+      "strict_complementarity_checks": 1,
+      "unbounded": 2,
+      "wide_columns": 7
+    }
+  },
+  "funding.py": {
+    "sha256": "43c38c8a662b769a7c61ed0ac5b1b4278d1d9acc3ff833fb08e7b23d3d9a10af",
+    "result": {
+      "certificate": {
+        "fanout": 51607,
+        "growth": "509426205000000000000000/351411696622941966538201",
+        "heavy_margin": 0.02871676804066692,
+        "hit_lower": [
+          0.5624270006823746,
+          0.5544622974665121,
+          0.559589082459404,
+          0.5616449024307357,
+          0.5624270006823746
+        ],
+        "hit_upper": [
+          0.6031303279216138,
+          0.5726642962833565,
+          0.5660746705267578,
+          0.5634322573471919,
+          0.5624270006823746
+        ],
+        "light_margin": 7.42014009897893,
+        "raw_light_loss_upper": [
+          0.01787660880453498,
+          0.006443796259226558,
+          0.001784165978622578
+        ],
+        "root_slope": 0.0017821173359470444,
+        "tree_rate_upper": "3653/125"
+      },
+      "cold_markets": [
+        {
+          "actual_quotes": 24,
+          "cash_updates": 5712,
+          "certificate": "feasible",
+          "largest_absolute_corrected_price": 5,
+          "largest_absolute_proposal": 2,
+          "largest_absolute_query": 4,
+          "legal_leaf_thresholds": 9,
+          "root": [
+            5,
+            5
+          ],
+          "side": 1,
+          "slot_cuts": 3
+        },
+        {
+          "actual_quotes": 24,
+          "cash_updates": 5712,
+          "certificate": "infeasible",
+          "largest_absolute_corrected_price": 5,
+          "largest_absolute_proposal": 2,
+          "largest_absolute_query": 4,
+          "legal_leaf_thresholds": 9,
+          "root": [
+            -5,
+            -5
+          ],
+          "side": -1,
+          "slot_cuts": 3
+        }
+      ],
+      "cuts": {
+        "5->5": 10479,
+        "6->5": 51066,
+        "6->6": 150847
+      }
+    }
+  }
+}

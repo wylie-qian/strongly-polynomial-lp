@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-28T02:03:38+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage31Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "b06902ef76c4dc764337bc89e4dfb8f54c856860ce15be05ff1e3f8853e13568",
+  "theorem_count": 14,
+  "axioms": [
+    "'Stage31Audit.negativeLengthCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.covolumeFlag' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.retainedCoset' depends on axioms: [propext]",
+    "'Stage31Audit.uniqueRoundedQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.strictRowSpan' depends on axioms: [propext, Quot.sound]",
+    "'Stage31Audit.sievePassBudget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.resolvedAlias' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.leafSwitchCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.activationSecant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.sixSlotSlope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.fiveSlotSlope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.mixedSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.explicitSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage31Audit.revocationTarget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The funded charge module and the named local theorems were kernel-replayed. The full market construction and end-to-end solver also use the written proofs."
+}
