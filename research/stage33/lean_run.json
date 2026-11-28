@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-28T03:06:08+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage33Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "8a8c43fcca9995db2af12173a1cef7b2cf967773783839819d9ce7c473efb179",
+  "theorem_count": 18,
+  "axioms": [
+    "'Stage33Audit.coordinateElimination' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.lowerShiftFormula' depends on axioms: [propext, Quot.sound]",
+    "'Stage33Audit.replaceLowerShift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.gapOrVote' depends on axioms: [propext, Quot.sound]",
+    "'Stage33Audit.conflictProduct' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.leafProductBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.splitChildMass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.leafAverageLog' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.leafDiscount' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.restrictedVisibility' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.restrictWitnessNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.fractionalCoverStep' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.productCycleExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.parkedResidual' depends on axioms: [propext, Quot.sound]",
+    "'Stage33Audit.fourSeventhsClock' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.deadlineNumbers' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.unchangedGeneralClocks' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage33Audit.shortWitnessClocks' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The funded charge module and the named local theorems were kernel-replayed. The full market construction and end-to-end solver also use the written proofs."
+}
