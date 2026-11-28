@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-28T00:50:20+00:00",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage29Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "85a799a06a0d1707c2655faeab3fdc31490f1704d6998881bb889bfca0705483",
+  "theorem_count": 12,
+  "axioms": [
+    "'Stage29Audit.interfaceSum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.pinnedColumn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.circuitElimination' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.correctedMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.shiftedLightMiss' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.rankSevenCycle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.rankCycleTie' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.actualLogCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.sixSlotNormalRate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.blockBudget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.mixedSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage29Audit.explicitSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The funded charge module and the named local theorems were kernel-replayed. The full market construction and end-to-end solver also use the written proofs."
+}
