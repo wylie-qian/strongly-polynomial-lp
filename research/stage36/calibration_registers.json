@@ -1,0 +1,309 @@
+{
+  "cold_triangles": {
+    "coordinates": 4,
+    "counters": {
+      "attempted_mothers": 6,
+      "coefficient_layers": 1,
+      "cold_triangles": 6,
+      "committed_mothers": 4,
+      "exact_swaps": 0,
+      "restarts": 2,
+      "terminal_short_moduli": 1
+    },
+    "rank": 2,
+    "traces": [
+      {
+        "exchanges": 0,
+        "price": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "terminal_basis": [
+          0,
+          1
+        ],
+        "triangle_pivots": [
+          0,
+          1
+        ]
+      },
+      {
+        "exchanges": 0,
+        "price": [
+          0,
+          0,
+          -1200,
+          -1800
+        ],
+        "terminal_basis": [
+          0,
+          1
+        ],
+        "triangle_pivots": [
+          0,
+          1
+        ]
+      },
+      {
+        "exchanges": 0,
+        "price": [
+          2,
+          0,
+          -1203,
+          -1800
+        ],
+        "terminal_basis": [
+          2,
+          1
+        ],
+        "triangle_pivots": [
+          2,
+          1
+        ]
+      },
+      {
+        "exchanges": 0,
+        "price": [
+          0,
+          3,
+          -1200,
+          -1804
+        ],
+        "terminal_basis": [
+          0,
+          3
+        ],
+        "triangle_pivots": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "decoder": {
+    "cases": [
+      {
+        "dimension": 0,
+        "fields": 0,
+        "layers": 0,
+        "operation_counts": {
+          "accepted": 15,
+          "explicit_power_bits": 24,
+          "exported_bits": 105,
+          "log_read_bits": 52,
+          "offline_setup_bits": 7,
+          "online_ingested_bits": 62,
+          "queries": 17,
+          "rejections": 2,
+          "scalar_comparisons": 300,
+          "scalar_operations": 220
+        },
+        "terminal_rank": 0
+      },
+      {
+        "dimension": 1,
+        "fields": 0,
+        "layers": 0,
+        "operation_counts": {
+          "accepted": 23,
+          "explicit_power_bits": 2069,
+          "exported_bits": 54901,
+          "log_read_bits": 2208,
+          "modulus_control_steps": 0,
+          "offline_setup_bits": 1317,
+          "online_ingested_bits": 9772,
+          "queries": 23,
+          "scalar_comparisons": 59896,
+          "scalar_operations": 24672,
+          "terminal_candidates": 23
+        },
+        "terminal_rank": 1
+      },
+      {
+        "dimension": 1,
+        "fields": 0,
+        "layers": 0,
+        "operation_counts": {
+          "accepted": 23,
+          "explicit_power_bits": 2066,
+          "exported_bits": 54970,
+          "log_read_bits": 2276,
+          "modulus_control_steps": 0,
+          "offline_setup_bits": 1312,
+          "online_ingested_bits": 9931,
+          "queries": 23,
+          "scalar_comparisons": 60100,
+          "scalar_operations": 24965,
+          "terminal_candidates": 23
+        },
+        "terminal_rank": 1
+      },
+      {
+        "dimension": 3,
+        "fields": 7,
+        "layers": 3,
+        "operation_counts": {
+          "accepted": 93,
+          "decoded_layers": 285,
+          "explicit_power_bits": 48564,
+          "exported_bits": 235888,
+          "log_read_bits": 38258,
+          "offline_setup_bits": 1146,
+          "online_ingested_bits": 39763,
+          "queries": 95,
+          "rejections": 2,
+          "scalar_comparisons": 314937,
+          "scalar_operations": 218626
+        },
+        "terminal_rank": 0
+      },
+      {
+        "dimension": 2,
+        "fields": 1,
+        "layers": 1,
+        "operation_counts": {
+          "accepted": 41,
+          "decoded_layers": 41,
+          "explicit_power_bits": 10408,
+          "exported_bits": 156866,
+          "log_read_bits": 10283,
+          "modulus_control_steps": 0,
+          "offline_setup_bits": 1884,
+          "online_ingested_bits": 26654,
+          "queries": 41,
+          "scalar_comparisons": 178758,
+          "scalar_operations": 78927,
+          "terminal_candidates": 41
+        },
+        "terminal_rank": 1
+      }
+    ],
+    "counts": {
+      "adaptive_requests": 60,
+      "unpromised_requests": 10,
+      "witness_requests": 129
+    }
+  },
+  "opaque_interface": {
+    "comparison_modulus_checks": 131,
+    "forbidden_operations_blocked": 7,
+    "integer_exports_checked": 131,
+    "operation_counts": {
+      "exported_bits": 1703,
+      "modulus_control_steps": 318,
+      "offline_setup_bits": 524,
+      "online_ingested_bits": 802,
+      "scalar_comparisons": 3190,
+      "scalar_operations": 2390
+    }
+  },
+  "payer_integration": [
+    {
+      "actual_quotes": 24,
+      "cash_updates": 5712,
+      "certificate": "infeasible",
+      "largest_absolute_corrected_price": 5,
+      "largest_absolute_proposal": 2,
+      "largest_absolute_query": 4,
+      "legal_leaf_thresholds": 9,
+      "root": [
+        -5,
+        -5
+      ],
+      "side": -1,
+      "slot_cuts": 3
+    },
+    {
+      "actual_quotes": 24,
+      "cash_updates": 5712,
+      "certificate": "feasible",
+      "largest_absolute_corrected_price": 5,
+      "largest_absolute_proposal": 2,
+      "largest_absolute_query": 4,
+      "legal_leaf_thresholds": 9,
+      "root": [
+        5,
+        5
+      ],
+      "side": 1,
+      "slot_cuts": 3
+    }
+  ],
+  "scalar_input_conventions": [
+    {
+      "convention": "reduced_rational",
+      "log_sign": -1,
+      "operation_counts": {
+        "accepted": 6,
+        "decoded_layers": 8,
+        "explicit_power_bits": 88,
+        "exported_bits": 2948,
+        "log_read_bits": 72,
+        "offline_setup_bits": 12,
+        "online_ingested_bits": 90,
+        "queries": 8,
+        "rejections": 2,
+        "scalar_comparisons": 3191,
+        "scalar_operations": 664
+      },
+      "targets": 8
+    },
+    {
+      "convention": "unreduced_pair",
+      "log_sign": -1,
+      "operation_counts": {
+        "accepted": 6,
+        "decoded_layers": 8,
+        "explicit_power_bits": 88,
+        "exported_bits": 2948,
+        "log_read_bits": 72,
+        "offline_setup_bits": 12,
+        "online_ingested_bits": 90,
+        "queries": 8,
+        "rejections": 2,
+        "scalar_comparisons": 3191,
+        "scalar_operations": 664
+      },
+      "targets": 8
+    },
+    {
+      "convention": "reduced_rational",
+      "log_sign": 1,
+      "operation_counts": {
+        "accepted": 6,
+        "decoded_layers": 8,
+        "explicit_power_bits": 88,
+        "exported_bits": 2948,
+        "log_read_bits": 72,
+        "offline_setup_bits": 12,
+        "online_ingested_bits": 90,
+        "queries": 8,
+        "rejections": 2,
+        "scalar_comparisons": 3191,
+        "scalar_operations": 656
+      },
+      "targets": 8
+    },
+    {
+      "convention": "unreduced_pair",
+      "log_sign": 1,
+      "operation_counts": {
+        "accepted": 6,
+        "decoded_layers": 8,
+        "explicit_power_bits": 88,
+        "exported_bits": 2948,
+        "log_read_bits": 72,
+        "offline_setup_bits": 12,
+        "online_ingested_bits": 90,
+        "queries": 8,
+        "rejections": 2,
+        "scalar_comparisons": 3191,
+        "scalar_operations": 656
+      },
+      "targets": 8
+    }
+  ],
+  "scope": "Exact reference and allowed-operation checks for the online scalar decoder and fresh-maximal triangle. Preprocessing and the asymptotic bit/height bounds use the written proof; this is not a Python complexity benchmark or the whole LP solver. The stronger all-short-integer-bit implementation retains the Stage31 decoder bound."
+}

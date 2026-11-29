@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-29T15:50:30+00:00",
+  "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "source": "roots_audit.lean",
+  "source_sha256": "8bbd58e82ec9ee750187cdceff75f900405afcb2c57eb412c8910c2ccdf0863d",
+  "theorem_count": 4,
+  "axioms": [
+    "'Stage36RootsAudit.finitePositiveStep' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage36RootsAudit.strictRowsRemainStrict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage36RootsAudit.positiveOnRemainingCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage36RootsAudit.noFurtherForcedZero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "independent_kernel_replay": "replaying Stage36RootsAudit",
+  "scope": "Finite strict homogeneous rows admit a positive perturbation outside any already fixed zero set; no additional coordinate is forced zero by these rows alone. The calibration visibility-to-strictness bridge is written and independently rationally tested, not asserted as formalized here."
+}

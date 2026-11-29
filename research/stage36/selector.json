@@ -1,0 +1,213 @@
+{
+  "arithmetic": "Fraction only; no floating-point decisions",
+  "fresh_factorized_kernel": {
+    "cases": [
+      {
+        "exact_outputs": 16,
+        "matrix_dimensions": [
+          4,
+          2,
+          4
+        ],
+        "n": 2,
+        "slots": 4
+      },
+      {
+        "exact_outputs": 32,
+        "matrix_dimensions": [
+          4,
+          2,
+          8
+        ],
+        "n": 2,
+        "slots": 5
+      },
+      {
+        "exact_outputs": 64,
+        "matrix_dimensions": [
+          8,
+          2,
+          8
+        ],
+        "n": 2,
+        "slots": 6
+      },
+      {
+        "exact_outputs": 81,
+        "matrix_dimensions": [
+          9,
+          3,
+          9
+        ],
+        "n": 3,
+        "slots": 4
+      },
+      {
+        "exact_outputs": 243,
+        "matrix_dimensions": [
+          9,
+          3,
+          27
+        ],
+        "n": 3,
+        "slots": 5
+      },
+      {
+        "exact_outputs": 729,
+        "matrix_dimensions": [
+          27,
+          3,
+          27
+        ],
+        "n": 3,
+        "slots": 6
+      }
+    ],
+    "exact_outputs": 1165,
+    "fast_bound_scope": "supplied factorized kernel only",
+    "reference_backend": "ordinary rational matrix multiplication"
+  },
+  "new_general_tree_rate_improvement": false,
+  "pooled_refunds": {
+    "exact_weighted_amgm_checks": 1200,
+    "necessary_entropy_loss": [
+      {
+        "factor_ratio": "3/2",
+        "original_bonus_factor": "3",
+        "pooled_bonus_factor": "2",
+        "prior_bits": 1,
+        "strict_lost_log_lower_bound": "(1-1)*log(2)"
+      },
+      {
+        "factor_ratio": "17/2",
+        "original_bonus_factor": "17",
+        "pooled_bonus_factor": "2",
+        "prior_bits": 4,
+        "strict_lost_log_lower_bound": "(4-1)*log(2)"
+      },
+      {
+        "factor_ratio": "65537/2",
+        "original_bonus_factor": "65537",
+        "pooled_bonus_factor": "2",
+        "prior_bits": 16,
+        "strict_lost_log_lower_bound": "(16-1)*log(2)"
+      },
+      {
+        "factor_ratio": "18446744073709551617/2",
+        "original_bonus_factor": "18446744073709551617",
+        "pooled_bonus_factor": "2",
+        "prior_bits": 64,
+        "strict_lost_log_lower_bound": "(64-1)*log(2)"
+      },
+      {
+        "factor_ratio": "115792089237316195423570985008687907853269984665640564039457584007913129639937/2",
+        "original_bonus_factor": "115792089237316195423570985008687907853269984665640564039457584007913129639937",
+        "pooled_bonus_factor": "2",
+        "prior_bits": 256,
+        "strict_lost_log_lower_bound": "(256-1)*log(2)"
+      }
+    ],
+    "runtime_for_explicit_refund_list": "O(number of accounts) scalar operations"
+  },
+  "prefix_isotonic_refunds": {
+    "nonuniform_analysis_counterexample": {
+      "analysis_weights": [
+        "1/100",
+        "99/100"
+      ],
+      "cash_weights": [
+        "1/2",
+        "1/2"
+      ],
+      "exact_comparison": "(13/8)^100 < (5/4)*2^99",
+      "refunds_after": [
+        "5/8",
+        "5/8"
+      ],
+      "refunds_before": [
+        "1/4",
+        "1"
+      ]
+    },
+    "scope": "observable cash-weight prefix improvement does not imply true-analysis improvement",
+    "uniform_cash_prefix_product_checks": 1024
+  },
+  "refund_coupling": {
+    "fixed_pivot_slices": [
+      {
+        "balancing_cash": "89/30",
+        "cash_in": "4",
+        "cash_out": "31/30",
+        "half_menu_values": 2,
+        "initial_fixed_pivot_rank": 1,
+        "new_wallet_rank": 2,
+        "refund_rank": 2,
+        "shift": 1
+      },
+      {
+        "balancing_cash": "191/60",
+        "cash_in": "4",
+        "cash_out": "49/60",
+        "half_menu_values": 2,
+        "initial_fixed_pivot_rank": 1,
+        "new_wallet_rank": 2,
+        "refund_rank": 2,
+        "shift": 2
+      },
+      {
+        "balancing_cash": "16519/1260",
+        "cash_in": "16",
+        "cash_out": "3641/1260",
+        "half_menu_values": 4,
+        "initial_fixed_pivot_rank": 1,
+        "new_wallet_rank": 4,
+        "refund_rank": 4,
+        "shift": 1
+      },
+      {
+        "balancing_cash": "6845/504",
+        "cash_in": "16",
+        "cash_out": "1219/504",
+        "half_menu_values": 4,
+        "initial_fixed_pivot_rank": 1,
+        "new_wallet_rank": 4,
+        "refund_rank": 4,
+        "shift": 2
+      },
+      {
+        "balancing_cash": "49593059/875160",
+        "cash_in": "64",
+        "cash_out": "6417181/875160",
+        "half_menu_values": 8,
+        "initial_fixed_pivot_rank": 1,
+        "new_wallet_rank": 8,
+        "refund_rank": 8,
+        "shift": 1
+      },
+      {
+        "balancing_cash": "704874407/12252240",
+        "cash_in": "64",
+        "cash_out": "79268953/12252240",
+        "half_menu_values": 8,
+        "initial_fixed_pivot_rank": 1,
+        "new_wallet_rank": 8,
+        "refund_rank": 8,
+        "shift": 2
+      }
+    ],
+    "not_a_data_structure_lower_bound": true,
+    "scope": "nonnegative cash-conserving refund interface, not a canonical LP trace",
+    "two_pivot_ratio": [
+      [
+        "16/15",
+        "25/24"
+      ],
+      [
+        "25/24",
+        "36/35"
+      ]
+    ],
+    "two_pivot_ratio_determinant": "1217/100800"
+  },
+  "scope": "algebra and cash-interface checks; neither a full LP price-tree implementation nor a general lower bound"
+}

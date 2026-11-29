@@ -1,0 +1,1795 @@
+{
+  "calibration_registers.py": {
+    "sha256": "818733bdc7fa858b6df3387f55f4b4e14a568e45618dc8e68ce8ec3ce93bfcb7",
+    "result": {
+      "cold_triangles": {
+        "coordinates": 4,
+        "counters": {
+          "attempted_mothers": 6,
+          "coefficient_layers": 1,
+          "cold_triangles": 6,
+          "committed_mothers": 4,
+          "exact_swaps": 0,
+          "restarts": 2,
+          "terminal_short_moduli": 1
+        },
+        "rank": 2,
+        "traces": [
+          {
+            "exchanges": 0,
+            "price": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "terminal_basis": [
+              0,
+              1
+            ],
+            "triangle_pivots": [
+              0,
+              1
+            ]
+          },
+          {
+            "exchanges": 0,
+            "price": [
+              0,
+              0,
+              -1200,
+              -1800
+            ],
+            "terminal_basis": [
+              0,
+              1
+            ],
+            "triangle_pivots": [
+              0,
+              1
+            ]
+          },
+          {
+            "exchanges": 0,
+            "price": [
+              2,
+              0,
+              -1203,
+              -1800
+            ],
+            "terminal_basis": [
+              2,
+              1
+            ],
+            "triangle_pivots": [
+              2,
+              1
+            ]
+          },
+          {
+            "exchanges": 0,
+            "price": [
+              0,
+              3,
+              -1200,
+              -1804
+            ],
+            "terminal_basis": [
+              0,
+              3
+            ],
+            "triangle_pivots": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      "decoder": {
+        "cases": [
+          {
+            "dimension": 0,
+            "fields": 0,
+            "layers": 0,
+            "operation_counts": {
+              "accepted": 15,
+              "explicit_power_bits": 24,
+              "exported_bits": 105,
+              "log_read_bits": 52,
+              "offline_setup_bits": 7,
+              "online_ingested_bits": 62,
+              "queries": 17,
+              "rejections": 2,
+              "scalar_comparisons": 300,
+              "scalar_operations": 220
+            },
+            "terminal_rank": 0
+          },
+          {
+            "dimension": 1,
+            "fields": 0,
+            "layers": 0,
+            "operation_counts": {
+              "accepted": 23,
+              "explicit_power_bits": 2069,
+              "exported_bits": 54901,
+              "log_read_bits": 2208,
+              "modulus_control_steps": 0,
+              "offline_setup_bits": 1317,
+              "online_ingested_bits": 9772,
+              "queries": 23,
+              "scalar_comparisons": 59896,
+              "scalar_operations": 24672,
+              "terminal_candidates": 23
+            },
+            "terminal_rank": 1
+          },
+          {
+            "dimension": 1,
+            "fields": 0,
+            "layers": 0,
+            "operation_counts": {
+              "accepted": 23,
+              "explicit_power_bits": 2066,
+              "exported_bits": 54970,
+              "log_read_bits": 2276,
+              "modulus_control_steps": 0,
+              "offline_setup_bits": 1312,
+              "online_ingested_bits": 9931,
+              "queries": 23,
+              "scalar_comparisons": 60100,
+              "scalar_operations": 24965,
+              "terminal_candidates": 23
+            },
+            "terminal_rank": 1
+          },
+          {
+            "dimension": 3,
+            "fields": 7,
+            "layers": 3,
+            "operation_counts": {
+              "accepted": 93,
+              "decoded_layers": 285,
+              "explicit_power_bits": 48564,
+              "exported_bits": 235888,
+              "log_read_bits": 38258,
+              "offline_setup_bits": 1146,
+              "online_ingested_bits": 39763,
+              "queries": 95,
+              "rejections": 2,
+              "scalar_comparisons": 314937,
+              "scalar_operations": 218626
+            },
+            "terminal_rank": 0
+          },
+          {
+            "dimension": 2,
+            "fields": 1,
+            "layers": 1,
+            "operation_counts": {
+              "accepted": 41,
+              "decoded_layers": 41,
+              "explicit_power_bits": 10408,
+              "exported_bits": 156866,
+              "log_read_bits": 10283,
+              "modulus_control_steps": 0,
+              "offline_setup_bits": 1884,
+              "online_ingested_bits": 26654,
+              "queries": 41,
+              "scalar_comparisons": 178758,
+              "scalar_operations": 78927,
+              "terminal_candidates": 41
+            },
+            "terminal_rank": 1
+          }
+        ],
+        "counts": {
+          "adaptive_requests": 60,
+          "unpromised_requests": 10,
+          "witness_requests": 129
+        }
+      },
+      "opaque_interface": {
+        "comparison_modulus_checks": 131,
+        "forbidden_operations_blocked": 7,
+        "integer_exports_checked": 131,
+        "operation_counts": {
+          "exported_bits": 1703,
+          "modulus_control_steps": 318,
+          "offline_setup_bits": 524,
+          "online_ingested_bits": 802,
+          "scalar_comparisons": 3190,
+          "scalar_operations": 2390
+        }
+      },
+      "payer_integration": [
+        {
+          "actual_quotes": 24,
+          "cash_updates": 5712,
+          "certificate": "infeasible",
+          "largest_absolute_corrected_price": 5,
+          "largest_absolute_proposal": 2,
+          "largest_absolute_query": 4,
+          "legal_leaf_thresholds": 9,
+          "root": [
+            -5,
+            -5
+          ],
+          "side": -1,
+          "slot_cuts": 3
+        },
+        {
+          "actual_quotes": 24,
+          "cash_updates": 5712,
+          "certificate": "feasible",
+          "largest_absolute_corrected_price": 5,
+          "largest_absolute_proposal": 2,
+          "largest_absolute_query": 4,
+          "legal_leaf_thresholds": 9,
+          "root": [
+            5,
+            5
+          ],
+          "side": 1,
+          "slot_cuts": 3
+        }
+      ],
+      "scalar_input_conventions": [
+        {
+          "convention": "reduced_rational",
+          "log_sign": -1,
+          "operation_counts": {
+            "accepted": 6,
+            "decoded_layers": 8,
+            "explicit_power_bits": 88,
+            "exported_bits": 2948,
+            "log_read_bits": 72,
+            "offline_setup_bits": 12,
+            "online_ingested_bits": 90,
+            "queries": 8,
+            "rejections": 2,
+            "scalar_comparisons": 3191,
+            "scalar_operations": 664
+          },
+          "targets": 8
+        },
+        {
+          "convention": "unreduced_pair",
+          "log_sign": -1,
+          "operation_counts": {
+            "accepted": 6,
+            "decoded_layers": 8,
+            "explicit_power_bits": 88,
+            "exported_bits": 2948,
+            "log_read_bits": 72,
+            "offline_setup_bits": 12,
+            "online_ingested_bits": 90,
+            "queries": 8,
+            "rejections": 2,
+            "scalar_comparisons": 3191,
+            "scalar_operations": 664
+          },
+          "targets": 8
+        },
+        {
+          "convention": "reduced_rational",
+          "log_sign": 1,
+          "operation_counts": {
+            "accepted": 6,
+            "decoded_layers": 8,
+            "explicit_power_bits": 88,
+            "exported_bits": 2948,
+            "log_read_bits": 72,
+            "offline_setup_bits": 12,
+            "online_ingested_bits": 90,
+            "queries": 8,
+            "rejections": 2,
+            "scalar_comparisons": 3191,
+            "scalar_operations": 656
+          },
+          "targets": 8
+        },
+        {
+          "convention": "unreduced_pair",
+          "log_sign": 1,
+          "operation_counts": {
+            "accepted": 6,
+            "decoded_layers": 8,
+            "explicit_power_bits": 88,
+            "exported_bits": 2948,
+            "log_read_bits": 72,
+            "offline_setup_bits": 12,
+            "online_ingested_bits": 90,
+            "queries": 8,
+            "rejections": 2,
+            "scalar_comparisons": 3191,
+            "scalar_operations": 656
+          },
+          "targets": 8
+        }
+      ],
+      "scope": "Exact reference and allowed-operation checks for the online scalar decoder and fresh-maximal triangle. Preprocessing and the asymptotic bit/height bounds use the written proof; this is not a Python complexity benchmark or the whole LP solver. The stronger all-short-integer-bit implementation retains the Stage31 decoder bound."
+    }
+  },
+  "labels.py": {
+    "sha256": "440c452205d3d3cf9db8e5a957b0c6d387c7ff204789b89e421bd60ce5077504",
+    "result": {
+      "finite_paired_charts": {
+        "exact_optimality_certificates": 20,
+        "independent_single_slot_checks": 140,
+        "joint_lps": 20,
+        "paired_labels": 70,
+        "short_circuit_visible_slots": 96,
+        "simplex_pivots": 244,
+        "strong_slots_saturated": 70
+      },
+      "funded_markets": {
+        "counts": {
+          "combined_quotes": 50,
+          "exact_optimality_certificates": 50,
+          "initial_zero_quotes": 2,
+          "joint_lps": 50,
+          "paired_labels": 100,
+          "short_circuit_visible_slots": 100,
+          "simplex_pivots": 300
+        },
+        "markets": [
+          {
+            "actual_quotes": 24,
+            "cash_updates": 5712,
+            "certificate": "infeasible",
+            "largest_absolute_corrected_price": 5,
+            "largest_absolute_proposal": 2,
+            "largest_absolute_query": 4,
+            "legal_leaf_thresholds": 9,
+            "root": [
+              -5,
+              -5
+            ],
+            "side": -1,
+            "slot_cuts": 3
+          },
+          {
+            "actual_quotes": 24,
+            "cash_updates": 5712,
+            "certificate": "feasible",
+            "largest_absolute_corrected_price": 5,
+            "largest_absolute_proposal": 2,
+            "largest_absolute_query": 4,
+            "legal_leaf_thresholds": 9,
+            "root": [
+              5,
+              5
+            ],
+            "side": 1,
+            "slot_cuts": 3
+          }
+        ],
+        "scope": "Actual cold small funded markets with the new decoder, fresh triangles, one coverage LP per quote, and original-matrix certificates; fanouts are finite test parameters."
+      },
+      "perturbed_true_charts": {
+        "exact_optimality_certificates": 4,
+        "joint_lps": 4,
+        "paired_labels": 17,
+        "short_circuit_visible_slots": 25,
+        "simplex_pivots": 58,
+        "true_circuit_visible_slots": 29
+      },
+      "production_short_lp_calls_per_quote": 1,
+      "real_lp_quotes": [
+        {
+          "counts": {
+            "exact_optimality_certificates": 5,
+            "joint_lps": 5,
+            "learning_restarts": 1,
+            "original_scaled_visible_slots": 14,
+            "paired_labels": 20,
+            "quote_attempts": 6,
+            "short_circuit_visible_slots": 20,
+            "simplex_pivots": 64
+          },
+          "from_empty_history_and_zero_price": true,
+          "replies": [
+            {
+              "labels": [
+                1,
+                -1,
+                -1,
+                1
+              ],
+              "price": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "labels": [
+                1,
+                -1,
+                -1,
+                1
+              ],
+              "price": [
+                -720,
+                0,
+                0,
+                -720
+              ]
+            },
+            {
+              "labels": [
+                -1,
+                1,
+                1,
+                -1
+              ],
+              "price": [
+                720,
+                0,
+                0,
+                720
+              ]
+            },
+            {
+              "labels": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "price": [
+                179,
+                0,
+                0,
+                179
+              ]
+            },
+            {
+              "labels": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "price": [
+                181,
+                0,
+                0,
+                181
+              ]
+            }
+          ],
+          "scope": "permitted actual calibration quotes; not a full funded tree",
+          "side": 1
+        },
+        {
+          "counts": {
+            "exact_optimality_certificates": 5,
+            "joint_lps": 5,
+            "learning_restarts": 1,
+            "original_scaled_visible_slots": 28,
+            "paired_labels": 20,
+            "quote_attempts": 6,
+            "short_circuit_visible_slots": 28,
+            "simplex_pivots": 62
+          },
+          "from_empty_history_and_zero_price": true,
+          "replies": [
+            {
+              "labels": [
+                1,
+                -1,
+                -1,
+                1
+              ],
+              "price": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "labels": [
+                1,
+                -1,
+                -1,
+                1
+              ],
+              "price": [
+                -720,
+                0,
+                0,
+                -720
+              ]
+            },
+            {
+              "labels": [
+                -1,
+                1,
+                1,
+                -1
+              ],
+              "price": [
+                720,
+                0,
+                0,
+                720
+              ]
+            },
+            {
+              "labels": [
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "price": [
+                179,
+                0,
+                0,
+                179
+              ]
+            },
+            {
+              "labels": [
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "price": [
+                181,
+                0,
+                0,
+                181
+              ]
+            }
+          ],
+          "scope": "permitted actual calibration quotes; not a full funded tree",
+          "side": -1
+        }
+      ],
+      "scope": "Exact finite LP optima and actual calibration quotes; generic complexity uses the written polynomial LP implementation.",
+      "short_lp_bit_cost_exponent": 5
+    }
+  },
+  "roots.py": {
+    "sha256": "ef595d32b416960b4fbdc0037f540f7a221559403d0f1f9cd88b0e6c70a3939c",
+    "result": {
+      "connected_real_lp": {
+        "cold_one_or_two_row_exit": false,
+        "cold_original_row_sum_exits": true,
+        "decoder": "True all-small logarithm grid with checked learned-log bound 1024",
+        "diagnostic_events": [
+          {
+            "initial_basis": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "labels": [
+              1,
+              1,
+              1,
+              1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "price": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "status": "success"
+          },
+          {
+            "mother_key": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "price": [
+              0,
+              -164,
+              -164,
+              -164,
+              0,
+              -164,
+              0,
+              0
+            ],
+            "raw_log2_if_dyadic": -642,
+            "status": "learn"
+          },
+          {
+            "initial_basis": [
+              5,
+              1,
+              2,
+              3
+            ],
+            "labels": [
+              -1,
+              1,
+              1,
+              1,
+              -1,
+              1,
+              -1,
+              -1
+            ],
+            "price": [
+              0,
+              -164,
+              -164,
+              -164,
+              0,
+              -164,
+              0,
+              0
+            ],
+            "status": "success"
+          },
+          {
+            "initial_basis": [
+              5,
+              1,
+              2,
+              3
+            ],
+            "labels": [
+              1,
+              1,
+              1,
+              1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "price": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "status": "success"
+          }
+        ],
+        "negative_original_witness": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "original_certificate": "primal_point",
+        "paid_roots_needed_after_original_certificate_guard": 0,
+        "positive_original_witness": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "production_funding_tree_trace": false,
+        "rank": 4,
+        "single_matroid_component": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "slots": 8,
+        "square_observation_audit": {
+          "-1": {
+            "prefixes": [
+              {
+                "epsilon": "1/574",
+                "epsilon_denominator_bits": 10,
+                "epsilon_numerator_bits": 1,
+                "positive_point": [
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "575/574"
+                ],
+                "rows": 4,
+                "strictly_positive_relaxation_point": true,
+                "successful_quotes": 1
+              },
+              {
+                "epsilon": "1/574",
+                "epsilon_denominator_bits": 10,
+                "epsilon_numerator_bits": 1,
+                "positive_point": [
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "575/574"
+                ],
+                "rows": 8,
+                "strictly_positive_relaxation_point": true,
+                "successful_quotes": 2
+              },
+              {
+                "epsilon": "1/574",
+                "epsilon_denominator_bits": 10,
+                "epsilon_numerator_bits": 1,
+                "positive_point": [
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "575/574"
+                ],
+                "rows": 12,
+                "strictly_positive_relaxation_point": true,
+                "successful_quotes": 3
+              }
+            ],
+            "proper_known_zero_subsets_checked": 15,
+            "true_support": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "1": {
+            "prefixes": [
+              {
+                "epsilon": "1/574",
+                "epsilon_denominator_bits": 10,
+                "epsilon_numerator_bits": 1,
+                "positive_point": [
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "1/574"
+                ],
+                "rows": 4,
+                "strictly_positive_relaxation_point": true,
+                "successful_quotes": 1
+              },
+              {
+                "epsilon": "1/574",
+                "epsilon_denominator_bits": 10,
+                "epsilon_numerator_bits": 1,
+                "positive_point": [
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "1/574"
+                ],
+                "rows": 8,
+                "strictly_positive_relaxation_point": true,
+                "successful_quotes": 2
+              },
+              {
+                "epsilon": "1/574",
+                "epsilon_denominator_bits": 10,
+                "epsilon_numerator_bits": 1,
+                "positive_point": [
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "575/574",
+                  "1/574",
+                  "1/574",
+                  "1/574",
+                  "1/574"
+                ],
+                "rows": 12,
+                "strictly_positive_relaxation_point": true,
+                "successful_quotes": 3
+              }
+            ],
+            "proper_known_zero_subsets_checked": 15,
+            "true_support": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      },
+      "exact_logarithm_grid": {
+        "logarithm_grid_checked_by_original_rational_powers": 245
+      },
+      "finite_row_perturbations": {
+        "strict_homogeneous_systems": 180
+      },
+      "general_root_exponent_reduced": false
+    }
+  },
+  "selector.py": {
+    "sha256": "9e777b2d5145caf7245a643d625cd768b31a3f00e2e3fd389ecff76dcba0ad91",
+    "result": {
+      "arithmetic": "Fraction only; no floating-point decisions",
+      "fresh_factorized_kernel": {
+        "cases": [
+          {
+            "exact_outputs": 16,
+            "matrix_dimensions": [
+              4,
+              2,
+              4
+            ],
+            "n": 2,
+            "slots": 4
+          },
+          {
+            "exact_outputs": 32,
+            "matrix_dimensions": [
+              4,
+              2,
+              8
+            ],
+            "n": 2,
+            "slots": 5
+          },
+          {
+            "exact_outputs": 64,
+            "matrix_dimensions": [
+              8,
+              2,
+              8
+            ],
+            "n": 2,
+            "slots": 6
+          },
+          {
+            "exact_outputs": 81,
+            "matrix_dimensions": [
+              9,
+              3,
+              9
+            ],
+            "n": 3,
+            "slots": 4
+          },
+          {
+            "exact_outputs": 243,
+            "matrix_dimensions": [
+              9,
+              3,
+              27
+            ],
+            "n": 3,
+            "slots": 5
+          },
+          {
+            "exact_outputs": 729,
+            "matrix_dimensions": [
+              27,
+              3,
+              27
+            ],
+            "n": 3,
+            "slots": 6
+          }
+        ],
+        "exact_outputs": 1165,
+        "fast_bound_scope": "supplied factorized kernel only",
+        "reference_backend": "ordinary rational matrix multiplication"
+      },
+      "new_general_tree_rate_improvement": false,
+      "pooled_refunds": {
+        "exact_weighted_amgm_checks": 1200,
+        "necessary_entropy_loss": [
+          {
+            "factor_ratio": "3/2",
+            "original_bonus_factor": "3",
+            "pooled_bonus_factor": "2",
+            "prior_bits": 1,
+            "strict_lost_log_lower_bound": "(1-1)*log(2)"
+          },
+          {
+            "factor_ratio": "17/2",
+            "original_bonus_factor": "17",
+            "pooled_bonus_factor": "2",
+            "prior_bits": 4,
+            "strict_lost_log_lower_bound": "(4-1)*log(2)"
+          },
+          {
+            "factor_ratio": "65537/2",
+            "original_bonus_factor": "65537",
+            "pooled_bonus_factor": "2",
+            "prior_bits": 16,
+            "strict_lost_log_lower_bound": "(16-1)*log(2)"
+          },
+          {
+            "factor_ratio": "18446744073709551617/2",
+            "original_bonus_factor": "18446744073709551617",
+            "pooled_bonus_factor": "2",
+            "prior_bits": 64,
+            "strict_lost_log_lower_bound": "(64-1)*log(2)"
+          },
+          {
+            "factor_ratio": "115792089237316195423570985008687907853269984665640564039457584007913129639937/2",
+            "original_bonus_factor": "115792089237316195423570985008687907853269984665640564039457584007913129639937",
+            "pooled_bonus_factor": "2",
+            "prior_bits": 256,
+            "strict_lost_log_lower_bound": "(256-1)*log(2)"
+          }
+        ],
+        "runtime_for_explicit_refund_list": "O(number of accounts) scalar operations"
+      },
+      "prefix_isotonic_refunds": {
+        "nonuniform_analysis_counterexample": {
+          "analysis_weights": [
+            "1/100",
+            "99/100"
+          ],
+          "cash_weights": [
+            "1/2",
+            "1/2"
+          ],
+          "exact_comparison": "(13/8)^100 < (5/4)*2^99",
+          "refunds_after": [
+            "5/8",
+            "5/8"
+          ],
+          "refunds_before": [
+            "1/4",
+            "1"
+          ]
+        },
+        "scope": "observable cash-weight prefix improvement does not imply true-analysis improvement",
+        "uniform_cash_prefix_product_checks": 1024
+      },
+      "refund_coupling": {
+        "fixed_pivot_slices": [
+          {
+            "balancing_cash": "89/30",
+            "cash_in": "4",
+            "cash_out": "31/30",
+            "half_menu_values": 2,
+            "initial_fixed_pivot_rank": 1,
+            "new_wallet_rank": 2,
+            "refund_rank": 2,
+            "shift": 1
+          },
+          {
+            "balancing_cash": "191/60",
+            "cash_in": "4",
+            "cash_out": "49/60",
+            "half_menu_values": 2,
+            "initial_fixed_pivot_rank": 1,
+            "new_wallet_rank": 2,
+            "refund_rank": 2,
+            "shift": 2
+          },
+          {
+            "balancing_cash": "16519/1260",
+            "cash_in": "16",
+            "cash_out": "3641/1260",
+            "half_menu_values": 4,
+            "initial_fixed_pivot_rank": 1,
+            "new_wallet_rank": 4,
+            "refund_rank": 4,
+            "shift": 1
+          },
+          {
+            "balancing_cash": "6845/504",
+            "cash_in": "16",
+            "cash_out": "1219/504",
+            "half_menu_values": 4,
+            "initial_fixed_pivot_rank": 1,
+            "new_wallet_rank": 4,
+            "refund_rank": 4,
+            "shift": 2
+          },
+          {
+            "balancing_cash": "49593059/875160",
+            "cash_in": "64",
+            "cash_out": "6417181/875160",
+            "half_menu_values": 8,
+            "initial_fixed_pivot_rank": 1,
+            "new_wallet_rank": 8,
+            "refund_rank": 8,
+            "shift": 1
+          },
+          {
+            "balancing_cash": "704874407/12252240",
+            "cash_in": "64",
+            "cash_out": "79268953/12252240",
+            "half_menu_values": 8,
+            "initial_fixed_pivot_rank": 1,
+            "new_wallet_rank": 8,
+            "refund_rank": 8,
+            "shift": 2
+          }
+        ],
+        "not_a_data_structure_lower_bound": true,
+        "scope": "nonnegative cash-conserving refund interface, not a canonical LP trace",
+        "two_pivot_ratio": [
+          [
+            "16/15",
+            "25/24"
+          ],
+          [
+            "25/24",
+            "36/35"
+          ]
+        ],
+        "two_pivot_ratio_determinant": "1217/100800"
+      },
+      "scope": "algebra and cash-interface checks; neither a full LP price-tree implementation nor a general lower bound"
+    }
+  },
+  "repair.py": {
+    "sha256": "77a3c757512133f8f98708c69e15209c2ab60b2386714c8a8f023bca04b8d6c5",
+    "result": {
+      "counterexample": {
+        "all_original_nonzero_maximal_minor_keys": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "all_original_nonzero_maximal_minor_log2": [
+          0,
+          -180,
+          0
+        ],
+        "cached_log_direct_jump_succeeds": true,
+        "cold_original_certificate": [
+          "1/1532495540865888858358347027150309183618739122183602176",
+          "1",
+          "0"
+        ],
+        "cold_original_certificate_side": -1,
+        "dimension": 3,
+        "entire_original_mother_universe_already_decoded": true,
+        "events": [
+          {
+            "new_mother": [
+              1
+            ],
+            "price": [
+              0,
+              0,
+              0
+            ],
+            "raw_log2": -180,
+            "status": "learn"
+          },
+          {
+            "coverage_beta": [
+              "458751/205520896",
+              "458751/205520896",
+              "-1/205520896"
+            ],
+            "coverage_objective": "1376259/458752",
+            "coverage_weights": [
+              "1",
+              "1/458752",
+              "1",
+              "1/229376",
+              "1",
+              "0"
+            ],
+            "labels": [
+              1,
+              -1,
+              1
+            ],
+            "learned_mothers": [
+              [
+                1
+              ]
+            ],
+            "positive_beta_original_transfer": [
+              "458751/205520896",
+              "-458751/314959856674762094006224570098867870094351786781427395719069696",
+              "458751/205520896"
+            ],
+            "price": [
+              0,
+              0,
+              0
+            ],
+            "short_positive_rows": [
+              [
+                "1",
+                "0",
+                "1"
+              ]
+            ],
+            "status": "success"
+          },
+          {
+            "coverage_beta": [
+              "458751/205520896",
+              "458751/205520896",
+              "-1/205520896"
+            ],
+            "coverage_objective": "1376259/458752",
+            "coverage_weights": [
+              "1",
+              "1/458752",
+              "1",
+              "1/229376",
+              "1",
+              "0"
+            ],
+            "labels": [
+              1,
+              -1,
+              1
+            ],
+            "learned_mothers": [
+              [
+                1
+              ]
+            ],
+            "positive_beta_original_transfer": [
+              "458751/205520896",
+              "-458751/314959856674762094006224570098867870094351786781427395719069696",
+              "458751/205520896"
+            ],
+            "price": [
+              0,
+              0,
+              0
+            ],
+            "short_positive_rows": [
+              [
+                "1",
+                "0",
+                "1"
+              ]
+            ],
+            "status": "success"
+          },
+          {
+            "coverage_beta": [
+              "1/205520896",
+              "458751/102760448",
+              "458751/205520896"
+            ],
+            "coverage_objective": "344065/114688",
+            "coverage_weights": [
+              "1/229376",
+              "0",
+              "1/229376",
+              "1",
+              "1",
+              "1"
+            ],
+            "labels": [
+              -1,
+              -1,
+              -1
+            ],
+            "learned_mothers": [
+              [
+                1
+              ]
+            ],
+            "positive_beta_original_transfer": [
+              "1/205520896",
+              "-1/205520896",
+              "1/205520896"
+            ],
+            "price": [
+              0,
+              -180,
+              0
+            ],
+            "short_positive_rows": [
+              [
+                "1",
+                "-1",
+                "1"
+              ]
+            ],
+            "status": "success"
+          }
+        ],
+        "height": 180,
+        "new_independent_mother_available_after_transfer_failure": false,
+        "original_row": [
+          "1",
+          "-1/1532495540865888858358347027150309183618739122183602176",
+          "1"
+        ],
+        "parameters": {
+          "epsilon": "1/205520896",
+          "error": "1/4294967296",
+          "gap_budget": 0,
+          "tau": "1/448",
+          "truncation_cutoff": 96
+        },
+        "production_paid_roots_before_exit": 0,
+        "rank": 1,
+        "same_price_failures": 2,
+        "scope": "Actual cold diagnostic calibration after an available original row exit; refutes only transfer failure implies independent new minor. It is not a funded solver history or a root-budget lower bound."
+      },
+      "parameter_family": [
+        {
+          "all_original_nonzero_maximal_minor_keys": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "all_original_nonzero_maximal_minor_log2": [
+            0,
+            -120,
+            0
+          ],
+          "cached_log_direct_jump_succeeds": true,
+          "cold_original_certificate": [
+            "1/1329227995784915872903807060280344576",
+            "1",
+            "0"
+          ],
+          "cold_original_certificate_side": -1,
+          "dimension": 3,
+          "entire_original_mother_universe_already_decoded": true,
+          "events": [
+            {
+              "new_mother": [
+                1
+              ],
+              "price": [
+                0,
+                0,
+                0
+              ],
+              "raw_log2": -120,
+              "status": "learn"
+            },
+            {
+              "coverage_beta": [
+                "458751/205520896",
+                "458751/205520896",
+                "-1/205520896"
+              ],
+              "coverage_objective": "1376259/458752",
+              "coverage_weights": [
+                "1",
+                "1/458752",
+                "1",
+                "1/229376",
+                "1",
+                "0"
+              ],
+              "labels": [
+                1,
+                -1,
+                1
+              ],
+              "learned_mothers": [
+                [
+                  1
+                ]
+              ],
+              "positive_beta_original_transfer": [
+                "458751/205520896",
+                "-458751/273184128682000133483812548839942428448260096",
+                "458751/205520896"
+              ],
+              "price": [
+                0,
+                0,
+                0
+              ],
+              "short_positive_rows": [
+                [
+                  "1",
+                  "0",
+                  "1"
+                ]
+              ],
+              "status": "success"
+            },
+            {
+              "coverage_beta": [
+                "458751/205520896",
+                "458751/205520896",
+                "-1/205520896"
+              ],
+              "coverage_objective": "1376259/458752",
+              "coverage_weights": [
+                "1",
+                "1/458752",
+                "1",
+                "1/229376",
+                "1",
+                "0"
+              ],
+              "labels": [
+                1,
+                -1,
+                1
+              ],
+              "learned_mothers": [
+                [
+                  1
+                ]
+              ],
+              "positive_beta_original_transfer": [
+                "458751/205520896",
+                "-458751/273184128682000133483812548839942428448260096",
+                "458751/205520896"
+              ],
+              "price": [
+                0,
+                0,
+                0
+              ],
+              "short_positive_rows": [
+                [
+                  "1",
+                  "0",
+                  "1"
+                ]
+              ],
+              "status": "success"
+            },
+            {
+              "coverage_beta": [
+                "1/205520896",
+                "458751/102760448",
+                "458751/205520896"
+              ],
+              "coverage_objective": "344065/114688",
+              "coverage_weights": [
+                "1/229376",
+                "0",
+                "1/229376",
+                "1",
+                "1",
+                "1"
+              ],
+              "labels": [
+                -1,
+                -1,
+                -1
+              ],
+              "learned_mothers": [
+                [
+                  1
+                ]
+              ],
+              "positive_beta_original_transfer": [
+                "1/205520896",
+                "-1/205520896",
+                "1/205520896"
+              ],
+              "price": [
+                0,
+                -120,
+                0
+              ],
+              "short_positive_rows": [
+                [
+                  "1",
+                  "-1",
+                  "1"
+                ]
+              ],
+              "status": "success"
+            }
+          ],
+          "height": 120,
+          "new_independent_mother_available_after_transfer_failure": false,
+          "original_row": [
+            "1",
+            "-1/1329227995784915872903807060280344576",
+            "1"
+          ],
+          "parameters": {
+            "epsilon": "1/205520896",
+            "error": "1/4294967296",
+            "gap_budget": 0,
+            "tau": "1/448",
+            "truncation_cutoff": 96
+          },
+          "production_paid_roots_before_exit": 0,
+          "rank": 1,
+          "same_price_failures": 2,
+          "scope": "Actual cold diagnostic calibration after an available original row exit; refutes only transfer failure implies independent new minor. It is not a funded solver history or a root-budget lower bound."
+        },
+        {
+          "all_original_nonzero_maximal_minor_keys": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "all_original_nonzero_maximal_minor_log2": [
+            0,
+            -240,
+            0
+          ],
+          "cached_log_direct_jump_succeeds": true,
+          "cold_original_certificate": [
+            "1/1766847064778384329583297500742918515827483896875618958121606201292619776",
+            "1",
+            "0"
+          ],
+          "cold_original_certificate_side": -1,
+          "dimension": 3,
+          "entire_original_mother_universe_already_decoded": true,
+          "events": [
+            {
+              "new_mother": [
+                1
+              ],
+              "price": [
+                0,
+                0,
+                0
+              ],
+              "raw_log2": -240,
+              "status": "learn"
+            },
+            {
+              "coverage_beta": [
+                "458751/205520896",
+                "458751/205520896",
+                "-1/205520896"
+              ],
+              "coverage_objective": "1376259/458752",
+              "coverage_weights": [
+                "1",
+                "1/458752",
+                "1",
+                "1/229376",
+                "1",
+                "0"
+              ],
+              "labels": [
+                1,
+                -1,
+                1
+              ],
+              "learned_mothers": [
+                [
+                  1
+                ]
+              ],
+              "positive_beta_original_transfer": [
+                "458751/205520896",
+                "-458751/363123991848223588848318608987245279027854671911448808827738983448815574550839296",
+                "458751/205520896"
+              ],
+              "price": [
+                0,
+                0,
+                0
+              ],
+              "short_positive_rows": [
+                [
+                  "1",
+                  "0",
+                  "1"
+                ]
+              ],
+              "status": "success"
+            },
+            {
+              "coverage_beta": [
+                "458751/205520896",
+                "458751/205520896",
+                "-1/205520896"
+              ],
+              "coverage_objective": "1376259/458752",
+              "coverage_weights": [
+                "1",
+                "1/458752",
+                "1",
+                "1/229376",
+                "1",
+                "0"
+              ],
+              "labels": [
+                1,
+                -1,
+                1
+              ],
+              "learned_mothers": [
+                [
+                  1
+                ]
+              ],
+              "positive_beta_original_transfer": [
+                "458751/205520896",
+                "-458751/363123991848223588848318608987245279027854671911448808827738983448815574550839296",
+                "458751/205520896"
+              ],
+              "price": [
+                0,
+                0,
+                0
+              ],
+              "short_positive_rows": [
+                [
+                  "1",
+                  "0",
+                  "1"
+                ]
+              ],
+              "status": "success"
+            },
+            {
+              "coverage_beta": [
+                "1/205520896",
+                "458751/102760448",
+                "458751/205520896"
+              ],
+              "coverage_objective": "344065/114688",
+              "coverage_weights": [
+                "1/229376",
+                "0",
+                "1/229376",
+                "1",
+                "1",
+                "1"
+              ],
+              "labels": [
+                -1,
+                -1,
+                -1
+              ],
+              "learned_mothers": [
+                [
+                  1
+                ]
+              ],
+              "positive_beta_original_transfer": [
+                "1/205520896",
+                "-1/205520896",
+                "1/205520896"
+              ],
+              "price": [
+                0,
+                -240,
+                0
+              ],
+              "short_positive_rows": [
+                [
+                  "1",
+                  "-1",
+                  "1"
+                ]
+              ],
+              "status": "success"
+            }
+          ],
+          "height": 240,
+          "new_independent_mother_available_after_transfer_failure": false,
+          "original_row": [
+            "1",
+            "-1/1766847064778384329583297500742918515827483896875618958121606201292619776",
+            "1"
+          ],
+          "parameters": {
+            "epsilon": "1/205520896",
+            "error": "1/4294967296",
+            "gap_budget": 0,
+            "tau": "1/448",
+            "truncation_cutoff": 96
+          },
+          "production_paid_roots_before_exit": 0,
+          "rank": 1,
+          "same_price_failures": 2,
+          "scope": "Actual cold diagnostic calibration after an available original row exit; refutes only transfer failure implies independent new minor. It is not a funded solver history or a root-budget lower bound."
+        }
+      ]
+    }
+  },
+  "rates.py": {
+    "sha256": "6cbf098fcbc4ec3c1c27236fbbd4ff77581c4fa2e6f524b81fe4b3b72404e8bb",
+    "result": {
+      "all_synchronous_rebuilds_unchanged": "22.25",
+      "arithmetic": "Exact Fraction inequalities; no floating point decisions",
+      "baseline_commit": "2b6ba10dfa79a7be6f080a79508f6dd9d7b6c259",
+      "complete_roots_per_epoch_exponent_unchanged": 4,
+      "conditional_global_roots_power_five_mixed": "40.223940983",
+      "conditional_no_epoch_loss_mixed": "39.223940983",
+      "conservative_label_lp_bit_exponent_sufficient_for_main_result": 6,
+      "cross_block_transfer_bounds_unchanged": {
+        "5->5": 13877,
+        "6->5": 50980,
+        "6->6": 144517
+      },
+      "demand_bit_width_exponent_unchanged": 4,
+      "fixed_charging_template_only": {
+        "new_coarse_full_floor_if_roots_6_and_backend_at_least_6": "649/16",
+        "not_a_lower_bound_for_lp": true,
+        "strict_tree_rate_floor": "457/16",
+        "target_30_necessary_tree_quota_if_roots_6_backend_6": "18"
+      },
+      "general": {
+        "market_bits": {
+          "credit": "224248332772127189299/224248332768512825418",
+          "credit_above_one": "3614363881/224248332768512825418",
+          "ordinary_quotes_per_root": "29.223939983",
+          "physical_quotes_over_all_epochs": "35.223939983",
+          "physical_quotes_per_epoch": "33.223939983",
+          "previous_total": "42.223940983",
+          "proved_total_improvement": "0.000000000",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1806332159,
+              "exponent_per_block": "28223939983/1806332159000000000",
+              "full_prefix_clock": "42.223940983",
+              "ordinary_quote_ceiling": "8.000001000",
+              "ordinary_quote_components": {
+                "cash_and_history": "6322162641171819949/903166079500000000",
+                "clearing": "8",
+                "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+                "price_output": "5",
+                "rank_batch": "6322162641171819949/903166079500000000",
+                "selection": "34/5"
+              },
+              "prefix_quote_exponent": "28.223939983",
+              "quota": "28.223939983",
+              "slots": 6
+            },
+            {
+              "blocks": 64000000,
+              "exponent_per_block": "1/64000000",
+              "full_prefix_clock": "42.223940983",
+              "ordinary_quote_ceiling": "7.000001000",
+              "ordinary_quote_components": {
+                "cash_and_history": "76800001/12800000",
+                "clearing": "7",
+                "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+                "price_output": "5",
+                "rank_batch": "224000003/32000000",
+                "selection": "29/5"
+              },
+              "prefix_quote_exponent": "29.223939983",
+              "quota": "1.000000000",
+              "slots": 5
+            }
+          ],
+          "total": "42.223940983"
+        },
+        "mixed": {
+          "credit": "224248332772127189299/224248332768512825418",
+          "credit_above_one": "3614363881/224248332768512825418",
+          "ordinary_quotes_per_root": "29.223939983",
+          "physical_quotes_over_all_epochs": "35.223939983",
+          "physical_quotes_per_epoch": "33.223939983",
+          "previous_total": "42.172718907",
+          "proved_total_improvement": "0.948777924",
+          "root_budget_exponent": 6,
+          "segments": [
+            {
+              "blocks": 1806332159,
+              "exponent_per_block": "28223939983/1806332159000000000",
+              "full_prefix_clock": "41.223940983",
+              "ordinary_quote_ceiling": "7.000001000",
+              "ordinary_quote_components": {
+                "cash_and_history": "6322162641171819949/903166079500000000",
+                "clearing": "6",
+                "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+                "price_output": "5",
+                "rank_batch": "2709498266723939983/451583039750000000",
+                "selection": "34/5"
+              },
+              "prefix_quote_exponent": "28.223939983",
+              "quota": "28.223939983",
+              "slots": 6
+            },
+            {
+              "blocks": 64000000,
+              "exponent_per_block": "1/64000000",
+              "full_prefix_clock": "41.223940983",
+              "ordinary_quote_ceiling": "6.000001000",
+              "ordinary_quote_components": {
+                "cash_and_history": "76800001/12800000",
+                "clearing": "6",
+                "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+                "price_output": "5",
+                "rank_batch": "96000001/16000000",
+                "selection": "29/5"
+              },
+              "prefix_quote_exponent": "29.223939983",
+              "quota": "1.000000000",
+              "slots": 5
+            }
+          ],
+          "total": "41.223940983"
+        }
+      },
+      "global_roots_and_interruptions_exponent_unchanged": 6,
+      "ordinary_mixed_calibration_exponent": 6,
+      "peak_including_synchronous_rebuild_unchanged": "20.25",
+      "scope": "The mixed improvement uses the existing exact-scalar/actual-bit model, online allowed-operation decoding, a fresh row-top triangle, and one coverage LP. All-short-data bit arithmetic retains the previous bound. Fresh-prior pivot aggregation and signed root compression are not assumed. Full algorithm complexity still includes written proofs.",
+      "single_label_lp_bit_exponent": 5,
+      "source_sha256": {
+        "research/stage31/decoder.md": "9695d893ca6c01cd07b6e18ee0d16276c95704333f69e6e29dfadae919b2eba8",
+        "research/stage32/rates.py": "ecb9b611777352360dc5409bcf19ba468ee2473c290e47bf2e61aa93849cfa43",
+        "research/stage35/fanout_tightening.json": "cc7fcd47c0e12007cc856fc994aa686f20094dd63251f38095e50ce855dd79cc",
+        "research/stage35/fanout_tightening.py": "07f1534d59a50b93b335aaf28ba7a0a919022faa3076851f78722c4703aab5dd",
+        "research/stage36/calibration.md": "1b008fb0362daf11fdaadf2dd209a0045244fbbfb9f98dd0d5e063f5b8a1f837",
+        "research/stage36/calibration_registers.py": "818733bdc7fa858b6df3387f55f4b4e14a568e45618dc8e68ce8ec3ce93bfcb7",
+        "research/stage36/labels.md": "37c242db25c2a068dc8a6716277481e5310d02434828f5f7b38cdda7e5192bb4",
+        "research/stage36/labels.py": "440c452205d3d3cf9db8e5a957b0c6d387c7ff204789b89e421bd60ce5077504"
+      },
+      "unchanged_funding_policies": {
+        "5": {
+          "fanout": 16067,
+          "fixed_funding_parameters_sha256": "ebfe4743b1c1dbb684bb2e6f2b3dbe771632c151dca7458c1309bb030cdca5bb",
+          "strict_tree_rate": "30.747677812"
+        },
+        "6": {
+          "fanout": 39355,
+          "fixed_funding_parameters_sha256": "3ab40979170d804b618a5039f87d76222cba3557b1480857688c3892e4d37397",
+          "strict_tree_rate": "29.172717906"
+        }
+      }
+    }
+  }
+}

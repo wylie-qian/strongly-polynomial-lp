@@ -1,0 +1,242 @@
+{
+  "finite_paired_charts": {
+    "exact_optimality_certificates": 20,
+    "independent_single_slot_checks": 140,
+    "joint_lps": 20,
+    "paired_labels": 70,
+    "short_circuit_visible_slots": 96,
+    "simplex_pivots": 244,
+    "strong_slots_saturated": 70
+  },
+  "funded_markets": {
+    "counts": {
+      "combined_quotes": 50,
+      "exact_optimality_certificates": 50,
+      "initial_zero_quotes": 2,
+      "joint_lps": 50,
+      "paired_labels": 100,
+      "short_circuit_visible_slots": 100,
+      "simplex_pivots": 300
+    },
+    "markets": [
+      {
+        "actual_quotes": 24,
+        "cash_updates": 5712,
+        "certificate": "infeasible",
+        "largest_absolute_corrected_price": 5,
+        "largest_absolute_proposal": 2,
+        "largest_absolute_query": 4,
+        "legal_leaf_thresholds": 9,
+        "root": [
+          -5,
+          -5
+        ],
+        "side": -1,
+        "slot_cuts": 3
+      },
+      {
+        "actual_quotes": 24,
+        "cash_updates": 5712,
+        "certificate": "feasible",
+        "largest_absolute_corrected_price": 5,
+        "largest_absolute_proposal": 2,
+        "largest_absolute_query": 4,
+        "legal_leaf_thresholds": 9,
+        "root": [
+          5,
+          5
+        ],
+        "side": 1,
+        "slot_cuts": 3
+      }
+    ],
+    "scope": "Actual cold small funded markets with the new decoder, fresh triangles, one coverage LP per quote, and original-matrix certificates; fanouts are finite test parameters."
+  },
+  "perturbed_true_charts": {
+    "exact_optimality_certificates": 4,
+    "joint_lps": 4,
+    "paired_labels": 17,
+    "short_circuit_visible_slots": 25,
+    "simplex_pivots": 58,
+    "true_circuit_visible_slots": 29
+  },
+  "production_short_lp_calls_per_quote": 1,
+  "real_lp_quotes": [
+    {
+      "counts": {
+        "exact_optimality_certificates": 5,
+        "joint_lps": 5,
+        "learning_restarts": 1,
+        "original_scaled_visible_slots": 14,
+        "paired_labels": 20,
+        "quote_attempts": 6,
+        "short_circuit_visible_slots": 20,
+        "simplex_pivots": 64
+      },
+      "from_empty_history_and_zero_price": true,
+      "replies": [
+        {
+          "labels": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "price": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "labels": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "price": [
+            -720,
+            0,
+            0,
+            -720
+          ]
+        },
+        {
+          "labels": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "price": [
+            720,
+            0,
+            0,
+            720
+          ]
+        },
+        {
+          "labels": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "price": [
+            179,
+            0,
+            0,
+            179
+          ]
+        },
+        {
+          "labels": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "price": [
+            181,
+            0,
+            0,
+            181
+          ]
+        }
+      ],
+      "scope": "permitted actual calibration quotes; not a full funded tree",
+      "side": 1
+    },
+    {
+      "counts": {
+        "exact_optimality_certificates": 5,
+        "joint_lps": 5,
+        "learning_restarts": 1,
+        "original_scaled_visible_slots": 28,
+        "paired_labels": 20,
+        "quote_attempts": 6,
+        "short_circuit_visible_slots": 28,
+        "simplex_pivots": 62
+      },
+      "from_empty_history_and_zero_price": true,
+      "replies": [
+        {
+          "labels": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "price": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "labels": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "price": [
+            -720,
+            0,
+            0,
+            -720
+          ]
+        },
+        {
+          "labels": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "price": [
+            720,
+            0,
+            0,
+            720
+          ]
+        },
+        {
+          "labels": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "price": [
+            179,
+            0,
+            0,
+            179
+          ]
+        },
+        {
+          "labels": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "price": [
+            181,
+            0,
+            0,
+            181
+          ]
+        }
+      ],
+      "scope": "permitted actual calibration quotes; not a full funded tree",
+      "side": -1
+    }
+  ],
+  "scope": "Exact finite LP optima and actual calibration quotes; generic complexity uses the written polynomial LP implementation.",
+  "short_lp_bit_cost_exponent": 5
+}

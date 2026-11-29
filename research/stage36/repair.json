@@ -1,0 +1,577 @@
+{
+  "counterexample": {
+    "all_original_nonzero_maximal_minor_keys": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "all_original_nonzero_maximal_minor_log2": [
+      0,
+      -180,
+      0
+    ],
+    "cached_log_direct_jump_succeeds": true,
+    "cold_original_certificate": [
+      "1/1532495540865888858358347027150309183618739122183602176",
+      "1",
+      "0"
+    ],
+    "cold_original_certificate_side": -1,
+    "dimension": 3,
+    "entire_original_mother_universe_already_decoded": true,
+    "events": [
+      {
+        "new_mother": [
+          1
+        ],
+        "price": [
+          0,
+          0,
+          0
+        ],
+        "raw_log2": -180,
+        "status": "learn"
+      },
+      {
+        "coverage_beta": [
+          "458751/205520896",
+          "458751/205520896",
+          "-1/205520896"
+        ],
+        "coverage_objective": "1376259/458752",
+        "coverage_weights": [
+          "1",
+          "1/458752",
+          "1",
+          "1/229376",
+          "1",
+          "0"
+        ],
+        "labels": [
+          1,
+          -1,
+          1
+        ],
+        "learned_mothers": [
+          [
+            1
+          ]
+        ],
+        "positive_beta_original_transfer": [
+          "458751/205520896",
+          "-458751/314959856674762094006224570098867870094351786781427395719069696",
+          "458751/205520896"
+        ],
+        "price": [
+          0,
+          0,
+          0
+        ],
+        "short_positive_rows": [
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "status": "success"
+      },
+      {
+        "coverage_beta": [
+          "458751/205520896",
+          "458751/205520896",
+          "-1/205520896"
+        ],
+        "coverage_objective": "1376259/458752",
+        "coverage_weights": [
+          "1",
+          "1/458752",
+          "1",
+          "1/229376",
+          "1",
+          "0"
+        ],
+        "labels": [
+          1,
+          -1,
+          1
+        ],
+        "learned_mothers": [
+          [
+            1
+          ]
+        ],
+        "positive_beta_original_transfer": [
+          "458751/205520896",
+          "-458751/314959856674762094006224570098867870094351786781427395719069696",
+          "458751/205520896"
+        ],
+        "price": [
+          0,
+          0,
+          0
+        ],
+        "short_positive_rows": [
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "status": "success"
+      },
+      {
+        "coverage_beta": [
+          "1/205520896",
+          "458751/102760448",
+          "458751/205520896"
+        ],
+        "coverage_objective": "344065/114688",
+        "coverage_weights": [
+          "1/229376",
+          "0",
+          "1/229376",
+          "1",
+          "1",
+          "1"
+        ],
+        "labels": [
+          -1,
+          -1,
+          -1
+        ],
+        "learned_mothers": [
+          [
+            1
+          ]
+        ],
+        "positive_beta_original_transfer": [
+          "1/205520896",
+          "-1/205520896",
+          "1/205520896"
+        ],
+        "price": [
+          0,
+          -180,
+          0
+        ],
+        "short_positive_rows": [
+          [
+            "1",
+            "-1",
+            "1"
+          ]
+        ],
+        "status": "success"
+      }
+    ],
+    "height": 180,
+    "new_independent_mother_available_after_transfer_failure": false,
+    "original_row": [
+      "1",
+      "-1/1532495540865888858358347027150309183618739122183602176",
+      "1"
+    ],
+    "parameters": {
+      "epsilon": "1/205520896",
+      "error": "1/4294967296",
+      "gap_budget": 0,
+      "tau": "1/448",
+      "truncation_cutoff": 96
+    },
+    "production_paid_roots_before_exit": 0,
+    "rank": 1,
+    "same_price_failures": 2,
+    "scope": "Actual cold diagnostic calibration after an available original row exit; refutes only transfer failure implies independent new minor. It is not a funded solver history or a root-budget lower bound."
+  },
+  "parameter_family": [
+    {
+      "all_original_nonzero_maximal_minor_keys": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "all_original_nonzero_maximal_minor_log2": [
+        0,
+        -120,
+        0
+      ],
+      "cached_log_direct_jump_succeeds": true,
+      "cold_original_certificate": [
+        "1/1329227995784915872903807060280344576",
+        "1",
+        "0"
+      ],
+      "cold_original_certificate_side": -1,
+      "dimension": 3,
+      "entire_original_mother_universe_already_decoded": true,
+      "events": [
+        {
+          "new_mother": [
+            1
+          ],
+          "price": [
+            0,
+            0,
+            0
+          ],
+          "raw_log2": -120,
+          "status": "learn"
+        },
+        {
+          "coverage_beta": [
+            "458751/205520896",
+            "458751/205520896",
+            "-1/205520896"
+          ],
+          "coverage_objective": "1376259/458752",
+          "coverage_weights": [
+            "1",
+            "1/458752",
+            "1",
+            "1/229376",
+            "1",
+            "0"
+          ],
+          "labels": [
+            1,
+            -1,
+            1
+          ],
+          "learned_mothers": [
+            [
+              1
+            ]
+          ],
+          "positive_beta_original_transfer": [
+            "458751/205520896",
+            "-458751/273184128682000133483812548839942428448260096",
+            "458751/205520896"
+          ],
+          "price": [
+            0,
+            0,
+            0
+          ],
+          "short_positive_rows": [
+            [
+              "1",
+              "0",
+              "1"
+            ]
+          ],
+          "status": "success"
+        },
+        {
+          "coverage_beta": [
+            "458751/205520896",
+            "458751/205520896",
+            "-1/205520896"
+          ],
+          "coverage_objective": "1376259/458752",
+          "coverage_weights": [
+            "1",
+            "1/458752",
+            "1",
+            "1/229376",
+            "1",
+            "0"
+          ],
+          "labels": [
+            1,
+            -1,
+            1
+          ],
+          "learned_mothers": [
+            [
+              1
+            ]
+          ],
+          "positive_beta_original_transfer": [
+            "458751/205520896",
+            "-458751/273184128682000133483812548839942428448260096",
+            "458751/205520896"
+          ],
+          "price": [
+            0,
+            0,
+            0
+          ],
+          "short_positive_rows": [
+            [
+              "1",
+              "0",
+              "1"
+            ]
+          ],
+          "status": "success"
+        },
+        {
+          "coverage_beta": [
+            "1/205520896",
+            "458751/102760448",
+            "458751/205520896"
+          ],
+          "coverage_objective": "344065/114688",
+          "coverage_weights": [
+            "1/229376",
+            "0",
+            "1/229376",
+            "1",
+            "1",
+            "1"
+          ],
+          "labels": [
+            -1,
+            -1,
+            -1
+          ],
+          "learned_mothers": [
+            [
+              1
+            ]
+          ],
+          "positive_beta_original_transfer": [
+            "1/205520896",
+            "-1/205520896",
+            "1/205520896"
+          ],
+          "price": [
+            0,
+            -120,
+            0
+          ],
+          "short_positive_rows": [
+            [
+              "1",
+              "-1",
+              "1"
+            ]
+          ],
+          "status": "success"
+        }
+      ],
+      "height": 120,
+      "new_independent_mother_available_after_transfer_failure": false,
+      "original_row": [
+        "1",
+        "-1/1329227995784915872903807060280344576",
+        "1"
+      ],
+      "parameters": {
+        "epsilon": "1/205520896",
+        "error": "1/4294967296",
+        "gap_budget": 0,
+        "tau": "1/448",
+        "truncation_cutoff": 96
+      },
+      "production_paid_roots_before_exit": 0,
+      "rank": 1,
+      "same_price_failures": 2,
+      "scope": "Actual cold diagnostic calibration after an available original row exit; refutes only transfer failure implies independent new minor. It is not a funded solver history or a root-budget lower bound."
+    },
+    {
+      "all_original_nonzero_maximal_minor_keys": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "all_original_nonzero_maximal_minor_log2": [
+        0,
+        -240,
+        0
+      ],
+      "cached_log_direct_jump_succeeds": true,
+      "cold_original_certificate": [
+        "1/1766847064778384329583297500742918515827483896875618958121606201292619776",
+        "1",
+        "0"
+      ],
+      "cold_original_certificate_side": -1,
+      "dimension": 3,
+      "entire_original_mother_universe_already_decoded": true,
+      "events": [
+        {
+          "new_mother": [
+            1
+          ],
+          "price": [
+            0,
+            0,
+            0
+          ],
+          "raw_log2": -240,
+          "status": "learn"
+        },
+        {
+          "coverage_beta": [
+            "458751/205520896",
+            "458751/205520896",
+            "-1/205520896"
+          ],
+          "coverage_objective": "1376259/458752",
+          "coverage_weights": [
+            "1",
+            "1/458752",
+            "1",
+            "1/229376",
+            "1",
+            "0"
+          ],
+          "labels": [
+            1,
+            -1,
+            1
+          ],
+          "learned_mothers": [
+            [
+              1
+            ]
+          ],
+          "positive_beta_original_transfer": [
+            "458751/205520896",
+            "-458751/363123991848223588848318608987245279027854671911448808827738983448815574550839296",
+            "458751/205520896"
+          ],
+          "price": [
+            0,
+            0,
+            0
+          ],
+          "short_positive_rows": [
+            [
+              "1",
+              "0",
+              "1"
+            ]
+          ],
+          "status": "success"
+        },
+        {
+          "coverage_beta": [
+            "458751/205520896",
+            "458751/205520896",
+            "-1/205520896"
+          ],
+          "coverage_objective": "1376259/458752",
+          "coverage_weights": [
+            "1",
+            "1/458752",
+            "1",
+            "1/229376",
+            "1",
+            "0"
+          ],
+          "labels": [
+            1,
+            -1,
+            1
+          ],
+          "learned_mothers": [
+            [
+              1
+            ]
+          ],
+          "positive_beta_original_transfer": [
+            "458751/205520896",
+            "-458751/363123991848223588848318608987245279027854671911448808827738983448815574550839296",
+            "458751/205520896"
+          ],
+          "price": [
+            0,
+            0,
+            0
+          ],
+          "short_positive_rows": [
+            [
+              "1",
+              "0",
+              "1"
+            ]
+          ],
+          "status": "success"
+        },
+        {
+          "coverage_beta": [
+            "1/205520896",
+            "458751/102760448",
+            "458751/205520896"
+          ],
+          "coverage_objective": "344065/114688",
+          "coverage_weights": [
+            "1/229376",
+            "0",
+            "1/229376",
+            "1",
+            "1",
+            "1"
+          ],
+          "labels": [
+            -1,
+            -1,
+            -1
+          ],
+          "learned_mothers": [
+            [
+              1
+            ]
+          ],
+          "positive_beta_original_transfer": [
+            "1/205520896",
+            "-1/205520896",
+            "1/205520896"
+          ],
+          "price": [
+            0,
+            -240,
+            0
+          ],
+          "short_positive_rows": [
+            [
+              "1",
+              "-1",
+              "1"
+            ]
+          ],
+          "status": "success"
+        }
+      ],
+      "height": 240,
+      "new_independent_mother_available_after_transfer_failure": false,
+      "original_row": [
+        "1",
+        "-1/1766847064778384329583297500742918515827483896875618958121606201292619776",
+        "1"
+      ],
+      "parameters": {
+        "epsilon": "1/205520896",
+        "error": "1/4294967296",
+        "gap_budget": 0,
+        "tau": "1/448",
+        "truncation_cutoff": 96
+      },
+      "production_paid_roots_before_exit": 0,
+      "rank": 1,
+      "same_price_failures": 2,
+      "scope": "Actual cold diagnostic calibration after an available original row exit; refutes only transfer failure implies independent new minor. It is not a funded solver history or a root-budget lower bound."
+    }
+  ]
+}

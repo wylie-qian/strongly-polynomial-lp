@@ -1,0 +1,144 @@
+{
+  "all_synchronous_rebuilds_unchanged": "22.25",
+  "arithmetic": "Exact Fraction inequalities; no floating point decisions",
+  "baseline_commit": "2b6ba10dfa79a7be6f080a79508f6dd9d7b6c259",
+  "complete_roots_per_epoch_exponent_unchanged": 4,
+  "conditional_global_roots_power_five_mixed": "40.223940983",
+  "conditional_no_epoch_loss_mixed": "39.223940983",
+  "conservative_label_lp_bit_exponent_sufficient_for_main_result": 6,
+  "cross_block_transfer_bounds_unchanged": {
+    "5->5": 13877,
+    "6->5": 50980,
+    "6->6": 144517
+  },
+  "demand_bit_width_exponent_unchanged": 4,
+  "fixed_charging_template_only": {
+    "new_coarse_full_floor_if_roots_6_and_backend_at_least_6": "649/16",
+    "not_a_lower_bound_for_lp": true,
+    "strict_tree_rate_floor": "457/16",
+    "target_30_necessary_tree_quota_if_roots_6_backend_6": "18"
+  },
+  "general": {
+    "market_bits": {
+      "credit": "224248332772127189299/224248332768512825418",
+      "credit_above_one": "3614363881/224248332768512825418",
+      "ordinary_quotes_per_root": "29.223939983",
+      "physical_quotes_over_all_epochs": "35.223939983",
+      "physical_quotes_per_epoch": "33.223939983",
+      "previous_total": "42.223940983",
+      "proved_total_improvement": "0.000000000",
+      "root_budget_exponent": 6,
+      "segments": [
+        {
+          "blocks": 1806332159,
+          "exponent_per_block": "28223939983/1806332159000000000",
+          "full_prefix_clock": "42.223940983",
+          "ordinary_quote_ceiling": "8.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "6322162641171819949/903166079500000000",
+            "clearing": "8",
+            "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+            "price_output": "5",
+            "rank_batch": "6322162641171819949/903166079500000000",
+            "selection": "34/5"
+          },
+          "prefix_quote_exponent": "28.223939983",
+          "quota": "28.223939983",
+          "slots": 6
+        },
+        {
+          "blocks": 64000000,
+          "exponent_per_block": "1/64000000",
+          "full_prefix_clock": "42.223940983",
+          "ordinary_quote_ceiling": "7.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "76800001/12800000",
+            "clearing": "7",
+            "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+            "price_output": "5",
+            "rank_batch": "224000003/32000000",
+            "selection": "29/5"
+          },
+          "prefix_quote_exponent": "29.223939983",
+          "quota": "1.000000000",
+          "slots": 5
+        }
+      ],
+      "total": "42.223940983"
+    },
+    "mixed": {
+      "credit": "224248332772127189299/224248332768512825418",
+      "credit_above_one": "3614363881/224248332768512825418",
+      "ordinary_quotes_per_root": "29.223939983",
+      "physical_quotes_over_all_epochs": "35.223939983",
+      "physical_quotes_per_epoch": "33.223939983",
+      "previous_total": "42.172718907",
+      "proved_total_improvement": "0.948777924",
+      "root_budget_exponent": 6,
+      "segments": [
+        {
+          "blocks": 1806332159,
+          "exponent_per_block": "28223939983/1806332159000000000",
+          "full_prefix_clock": "41.223940983",
+          "ordinary_quote_ceiling": "7.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "6322162641171819949/903166079500000000",
+            "clearing": "6",
+            "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+            "price_output": "5",
+            "rank_batch": "2709498266723939983/451583039750000000",
+            "selection": "34/5"
+          },
+          "prefix_quote_exponent": "28.223939983",
+          "quota": "28.223939983",
+          "slots": 6
+        },
+        {
+          "blocks": 64000000,
+          "exponent_per_block": "1/64000000",
+          "full_prefix_clock": "41.223940983",
+          "ordinary_quote_ceiling": "6.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "76800001/12800000",
+            "clearing": "6",
+            "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+            "price_output": "5",
+            "rank_batch": "96000001/16000000",
+            "selection": "29/5"
+          },
+          "prefix_quote_exponent": "29.223939983",
+          "quota": "1.000000000",
+          "slots": 5
+        }
+      ],
+      "total": "41.223940983"
+    }
+  },
+  "global_roots_and_interruptions_exponent_unchanged": 6,
+  "ordinary_mixed_calibration_exponent": 6,
+  "peak_including_synchronous_rebuild_unchanged": "20.25",
+  "scope": "The mixed improvement uses the existing exact-scalar/actual-bit model, online allowed-operation decoding, a fresh row-top triangle, and one coverage LP. All-short-data bit arithmetic retains the previous bound. Fresh-prior pivot aggregation and signed root compression are not assumed. Full algorithm complexity still includes written proofs.",
+  "single_label_lp_bit_exponent": 5,
+  "source_sha256": {
+    "research/stage31/decoder.md": "9695d893ca6c01cd07b6e18ee0d16276c95704333f69e6e29dfadae919b2eba8",
+    "research/stage32/rates.py": "ecb9b611777352360dc5409bcf19ba468ee2473c290e47bf2e61aa93849cfa43",
+    "research/stage35/fanout_tightening.json": "cc7fcd47c0e12007cc856fc994aa686f20094dd63251f38095e50ce855dd79cc",
+    "research/stage35/fanout_tightening.py": "07f1534d59a50b93b335aaf28ba7a0a919022faa3076851f78722c4703aab5dd",
+    "research/stage36/calibration.md": "1b008fb0362daf11fdaadf2dd209a0045244fbbfb9f98dd0d5e063f5b8a1f837",
+    "research/stage36/calibration_registers.py": "818733bdc7fa858b6df3387f55f4b4e14a568e45618dc8e68ce8ec3ce93bfcb7",
+    "research/stage36/labels.md": "37c242db25c2a068dc8a6716277481e5310d02434828f5f7b38cdda7e5192bb4",
+    "research/stage36/labels.py": "440c452205d3d3cf9db8e5a957b0c6d387c7ff204789b89e421bd60ce5077504"
+  },
+  "unchanged_funding_policies": {
+    "5": {
+      "fanout": 16067,
+      "fixed_funding_parameters_sha256": "ebfe4743b1c1dbb684bb2e6f2b3dbe771632c151dca7458c1309bb030cdca5bb",
+      "strict_tree_rate": "30.747677812"
+    },
+    "6": {
+      "fanout": 39355,
+      "fixed_funding_parameters_sha256": "3ab40979170d804b618a5039f87d76222cba3557b1480857688c3892e4d37397",
+      "strict_tree_rate": "29.172717906"
+    }
+  }
+}

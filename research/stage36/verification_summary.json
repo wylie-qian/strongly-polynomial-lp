@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-29T16:14:29+00:00",
+  "baseline_github_commit": "2b6ba10dfa79a7be6f080a79508f6dd9d7b6c259",
+  "baseline_github_tree": "e64513276099bcff665049eef4f336dab0cf94c1",
+  "local_baseline_commit": "0633261274d0cfa54a98444994ea12e9b8f1da53",
+  "unchanged_formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "exact_suites_passed": [
+    "calibration_registers.py",
+    "labels.py",
+    "rates.py",
+    "repair.py",
+    "roots.py",
+    "selector.py"
+  ],
+  "exact_record_matches_stdout_and_source": true,
+  "mixed_total": "41.223940983",
+  "explicit_short_data_total": "42.223940983",
+  "mixed_improvement": "0.948777924",
+  "new_theorems": 6,
+  "full_library_build": "Build completed successfully (3461 jobs).",
+  "independent_replays": [
+    "LPBounds.FundedCharge24",
+    "Stage36Audit",
+    "Stage36RootsAudit"
+  ],
+  "lean_source_hashes": {
+    "audit.lean": "7ff852b232f6cbdff69856ed3d4ccc15a0bfbda0bc98509faf6c1b31ad35cc21",
+    "roots_audit.lean": "8bbd58e82ec9ee750187cdceff75f900405afcb2c57eb412c8910c2ccdf0863d"
+  },
+  "old_round_sources_modified": false,
+  "source_and_artifact_sha256": {
+    "README.md": "d8f6314bcf7a40c710313f6f5168e8e69884e6a5f9ea433b553f173970cfe015",
+    "research/stage36/README.md": "d8161cd758cf22b623d1ec1e44c641817ac5c4aaeabb841a8a17553bddf26109",
+    "research/stage36/audit.lean": "7ff852b232f6cbdff69856ed3d4ccc15a0bfbda0bc98509faf6c1b31ad35cc21",
+    "research/stage36/calibration.md": "1b008fb0362daf11fdaadf2dd209a0045244fbbfb9f98dd0d5e063f5b8a1f837",
+    "research/stage36/calibration_lean_notes.md": "f0986b84d8a0a07ea93818eca3deb814efa7be8f055c55d0cf64b170e7e2244d",
+    "research/stage36/calibration_lean_run.json": "05c0cb3a6b72c9053643c3a39cbb8eb5dc5df15f1b803a4355857035f781cd97",
+    "research/stage36/calibration_lean_verify.py": "41503f5cb31092bbb76061793545fdbfe8e02022d941b6fd6d3750ed22b8df15",
+    "research/stage36/calibration_registers.json": "437869b87d04ac0fc1d985e2320fcff35e674b7f98d77cb738f30fef466fe431",
+    "research/stage36/calibration_registers.py": "818733bdc7fa858b6df3387f55f4b4e14a568e45618dc8e68ce8ec3ce93bfcb7",
+    "research/stage36/check_all.py": "5da5933ed9922d728c08f8a0a0d7376fb82cd1749f3d30ad4ff311783aa8c8bc",
+    "research/stage36/checks.json": "a54be1fe181d71c0cf960f5264d08230f8351673f12e62c124963def64286433",
+    "research/stage36/labels.json": "d38b51ed9819328d648b94f9fd479b683abe5025d63be6de3fbe9c0fc82630a6",
+    "research/stage36/labels.md": "37c242db25c2a068dc8a6716277481e5310d02434828f5f7b38cdda7e5192bb4",
+    "research/stage36/labels.py": "440c452205d3d3cf9db8e5a957b0c6d387c7ff204789b89e421bd60ce5077504",
+    "research/stage36/rates.json": "72bf5790b8d5f74c3705f22c5cb9cbbedf14832b9b972930f9b8b111815ec378",
+    "research/stage36/rates.py": "6cbf098fcbc4ec3c1c27236fbbd4ff77581c4fa2e6f524b81fe4b3b72404e8bb",
+    "research/stage36/repair.json": "457588cb8894a24db73b1734b24e3b3ed92e5be4ac42418f570df0a0b3ee9d88",
+    "research/stage36/repair.md": "a11d50ee56d0ad708ff3cc0e53ca9f9d051817c20bdee2f74cc8f10804137109",
+    "research/stage36/repair.py": "77a3c757512133f8f98708c69e15209c2ab60b2386714c8a8f023bca04b8d6c5",
+    "research/stage36/roots.json": "d36eb29256b667d25e1510434a957b79d3b0cfda554cad55b5d50bdd8017ede3",
+    "research/stage36/roots.md": "50dad979761c8814f81cdac482b79b2556b46da585941f1cafd638194dee5aab",
+    "research/stage36/roots.py": "ef595d32b416960b4fbdc0037f540f7a221559403d0f1f9cd88b0e6c70a3939c",
+    "research/stage36/roots_audit.lean": "8bbd58e82ec9ee750187cdceff75f900405afcb2c57eb412c8910c2ccdf0863d",
+    "research/stage36/roots_lean.json": "5b4a50902f0ae7db52a19452fcc723a720b7238a933424cd44e0d0a4f8bbe235",
+    "research/stage36/roots_verify.py": "af811fb0b7aa44f9d915755f2ab3032f30e94b4170e7883ea398212843f170c6",
+    "research/stage36/selector.json": "42c0d268de41f8b54a857082867773751495149cb9927caab12204437c6d32b3",
+    "research/stage36/selector.md": "18f328b89d4bdf6264a8bc524c91cfd860f8fd6f0e6f504d444b4de3d2176c66",
+    "research/stage36/selector.py": "9e777b2d5145caf7245a643d625cd768b31a3f00e2e3fd389ecff76dcba0ad91"
+  },
+  "scope": "Exact finite suites and core Lean lemmas are verified. General complexity, symbolic batch interpolation, scalar height, LP implementation and the end-to-end scheduling connections also use written proofs. No new general tree-rate/root-count improvement is claimed."
+}

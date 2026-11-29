@@ -1,0 +1,290 @@
+{
+  "connected_real_lp": {
+    "cold_one_or_two_row_exit": false,
+    "cold_original_row_sum_exits": true,
+    "decoder": "True all-small logarithm grid with checked learned-log bound 1024",
+    "diagnostic_events": [
+      {
+        "initial_basis": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "price": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "success"
+      },
+      {
+        "mother_key": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "price": [
+          0,
+          -164,
+          -164,
+          -164,
+          0,
+          -164,
+          0,
+          0
+        ],
+        "raw_log2_if_dyadic": -642,
+        "status": "learn"
+      },
+      {
+        "initial_basis": [
+          5,
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "price": [
+          0,
+          -164,
+          -164,
+          -164,
+          0,
+          -164,
+          0,
+          0
+        ],
+        "status": "success"
+      },
+      {
+        "initial_basis": [
+          5,
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "price": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "success"
+      }
+    ],
+    "negative_original_witness": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "original_certificate": "primal_point",
+    "paid_roots_needed_after_original_certificate_guard": 0,
+    "positive_original_witness": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "production_funding_tree_trace": false,
+    "rank": 4,
+    "single_matroid_component": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "slots": 8,
+    "square_observation_audit": {
+      "-1": {
+        "prefixes": [
+          {
+            "epsilon": "1/574",
+            "epsilon_denominator_bits": 10,
+            "epsilon_numerator_bits": 1,
+            "positive_point": [
+              "1/574",
+              "1/574",
+              "1/574",
+              "1/574",
+              "575/574",
+              "575/574",
+              "575/574",
+              "575/574"
+            ],
+            "rows": 4,
+            "strictly_positive_relaxation_point": true,
+            "successful_quotes": 1
+          },
+          {
+            "epsilon": "1/574",
+            "epsilon_denominator_bits": 10,
+            "epsilon_numerator_bits": 1,
+            "positive_point": [
+              "1/574",
+              "1/574",
+              "1/574",
+              "1/574",
+              "575/574",
+              "575/574",
+              "575/574",
+              "575/574"
+            ],
+            "rows": 8,
+            "strictly_positive_relaxation_point": true,
+            "successful_quotes": 2
+          },
+          {
+            "epsilon": "1/574",
+            "epsilon_denominator_bits": 10,
+            "epsilon_numerator_bits": 1,
+            "positive_point": [
+              "1/574",
+              "1/574",
+              "1/574",
+              "1/574",
+              "575/574",
+              "575/574",
+              "575/574",
+              "575/574"
+            ],
+            "rows": 12,
+            "strictly_positive_relaxation_point": true,
+            "successful_quotes": 3
+          }
+        ],
+        "proper_known_zero_subsets_checked": 15,
+        "true_support": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "1": {
+        "prefixes": [
+          {
+            "epsilon": "1/574",
+            "epsilon_denominator_bits": 10,
+            "epsilon_numerator_bits": 1,
+            "positive_point": [
+              "575/574",
+              "575/574",
+              "575/574",
+              "575/574",
+              "1/574",
+              "1/574",
+              "1/574",
+              "1/574"
+            ],
+            "rows": 4,
+            "strictly_positive_relaxation_point": true,
+            "successful_quotes": 1
+          },
+          {
+            "epsilon": "1/574",
+            "epsilon_denominator_bits": 10,
+            "epsilon_numerator_bits": 1,
+            "positive_point": [
+              "575/574",
+              "575/574",
+              "575/574",
+              "575/574",
+              "1/574",
+              "1/574",
+              "1/574",
+              "1/574"
+            ],
+            "rows": 8,
+            "strictly_positive_relaxation_point": true,
+            "successful_quotes": 2
+          },
+          {
+            "epsilon": "1/574",
+            "epsilon_denominator_bits": 10,
+            "epsilon_numerator_bits": 1,
+            "positive_point": [
+              "575/574",
+              "575/574",
+              "575/574",
+              "575/574",
+              "1/574",
+              "1/574",
+              "1/574",
+              "1/574"
+            ],
+            "rows": 12,
+            "strictly_positive_relaxation_point": true,
+            "successful_quotes": 3
+          }
+        ],
+        "proper_known_zero_subsets_checked": 15,
+        "true_support": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "exact_logarithm_grid": {
+    "logarithm_grid_checked_by_original_rational_powers": 245
+  },
+  "finite_row_perturbations": {
+    "strict_homogeneous_systems": 180
+  },
+  "general_root_exponent_reduced": false
+}

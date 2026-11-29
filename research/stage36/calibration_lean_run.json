@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-29T15:56:49+00:00",
+  "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage36Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "7ff852b232f6cbdff69856ed3d4ccc15a0bfbda0bc98509faf6c1b31ad35cc21",
+  "theorem_count": 2,
+  "axioms": [
+    "'Stage36Audit.coverageStrictImprovement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage36Audit.coverageOptimumSaturates' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The unchanged formal library was built; FundedCharge24 and Stage36Audit were independently kernel-replayed. Stage36 proves a concrete feasible strict objective improvement for an unsaturated strong coordinate in a finite capped-coverage LP, and therefore proves saturation at every exact optimum. It does not assume the improvement or improved feasibility. This does not formalize the numerical LP algorithm, the orthogonality-to-label interface, the new register decoder, its height or complexity bounds, or the end-to-end general LP exponent.",
+  "full_library_build": "passed"
+}
