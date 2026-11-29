@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-29T13:49:00+00:00",
+  "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage35Audit"
+  ],
+  "source": "audit.lean",
+  "source_sha256": "8ee3022292b6e4f382884b8e7c8b611c338a520151ad39958aaa949ba7fae593",
+  "theorem_count": 10,
+  "axioms": [
+    "'Stage35Audit.weightedRowsForceZero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.nonnegativeMatrixForcesZero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.removeCertifiedZeroTerms' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.closedRowsForceZero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.afterCertifiedZeros' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.squaredRowsForceZero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.missEventSubset' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.menuMissNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.menuMissAntitone' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Stage35Audit.wholeBandJointMissBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "The unchanged formal library was built; FundedCharge24 and Stage35Audit were independently kernel-replayed. Stage35 proves soundness of actual finite nonnegative row certificates, including closed sets, previously certified zeros, and squared coordinates. It also proves the finite whole-band joint miss bound for a common independent menu distribution, including event containment, nonnegativity and miss antitonicity. It does not prove balanced-count convex order, a failed-subprefix hit guarantee, a bound on certificate discovery or a new general LP exponent.",
+  "baseline_commit": "aeb415aeeae0a5c3e3c0a038810754f0240fd0d6"
+}

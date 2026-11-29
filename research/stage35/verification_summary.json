@@ -1,0 +1,167 @@
+{
+  "stage": 35,
+  "verified_at": "2026-11-29T21:51:52+08:00",
+  "baseline": {
+    "github_repository": "wylie-qian/strongly-polynomial-lp",
+    "github_commit": "aeb415aeeae0a5c3e3c0a038810754f0240fd0d6",
+    "restored_complete_tree": "2ccade1e3458fd08f32cf142043f04fd8516011a",
+    "restored_blob_count": 606,
+    "stage34_exact_replay": {
+      "cases": 9,
+      "all_results_and_source_hashes_equal_to_published_record": true,
+      "published_record": "research/stage34/checks.json",
+      "published_record_sha256": "3fac10f16252777b55ab1ebe4c5c22eada0f9b8085c01073a1ed82c3bf6ea55b"
+    }
+  },
+  "general_exponents": {
+    "market_bits": {
+      "published_baseline": "42.224235988",
+      "total": "42.223940983",
+      "total_improvement": "0.000295005",
+      "rounding_only_improvement": "0.000011696",
+      "fanout_only_further_improvement": "0.000283309"
+    },
+    "mixed": {
+      "published_baseline": "42.173011001",
+      "total": "42.172718907",
+      "total_improvement": "0.000292094",
+      "rounding_only_improvement": "0.000011865",
+      "fanout_only_further_improvement": "0.000280229"
+    }
+  },
+  "fixed_parameter_fanout": {
+    "5": {
+      "old_fanout": 16069,
+      "minimum_odd_fanout": 16067,
+      "new_rate": {
+        "growth": "20765053346913750000000000000000000000000/15154595674472909020339982615695263411947",
+        "log_ratio_enclosure": {
+          "lower": "30.747677811904542",
+          "upper": "30.747677811904543"
+        },
+        "strict_log_margin": {
+          "lower": "0.000000000030066",
+          "upper": "0.000000000030067"
+        },
+        "strict_upper": "30.747677812"
+      },
+      "previous_odd_failed_lower_rows": [
+        "heavy",
+        "light_0",
+        "light_1"
+      ],
+      "phase_certificate_identical": true
+    },
+    "6": {
+      "old_fanout": 39359,
+      "minimum_odd_fanout": 39355,
+      "new_rate": {
+        "growth": "31559595696440000000000000000000000000/21959439731792280455280494457674111767",
+        "log_ratio_enclosure": {
+          "lower": "29.172717905504372",
+          "upper": "29.172717905504373"
+        },
+        "strict_log_margin": {
+          "lower": "0.000000000179754",
+          "upper": "0.000000000179755"
+        },
+        "strict_upper": "29.172717906"
+      },
+      "previous_odd_failed_lower_rows": [
+        "light_0"
+      ],
+      "phase_certificate_identical": true
+    }
+  },
+  "exact_experiments": {
+    "case_count": 3,
+    "all_passed": true,
+    "sources": {
+      "fanout_tightening.py": "07f1534d59a50b93b335aaf28ba7a0a919022faa3076851f78722c4703aab5dd",
+      "selector_checks.py": "6b8c68fe9397c7c5a146ac5692667ea58281d4b1a6ed0a95e54921333cff9f8f",
+      "original_sign_panel.py": "27c5ffd4d26ecc11ece4f71b392cacf7ad3752667f7317058608df7b5ed68032"
+    },
+    "separate_json_records_equal_to_combined_replay": true
+  },
+  "selector_counts": {
+    "nested_whole_band_cases": 3017,
+    "current_parameter_failed_prefix_cases": 2,
+    "arbitrary_correlated_menu_hypergeometric_cases": 2,
+    "scalar_order_statistics": 646,
+    "fixed_bias_schedules": 6561,
+    "fixed_block_mixtures": 1089
+  },
+  "real_lp_panel": {
+    "cold_targets_without_one_or_two_row_exit": 36,
+    "full_minor_identities": 216,
+    "positive_two_minors": 111,
+    "learning_events": 4,
+    "successful_calibrations": 5,
+    "all_tail_original_basis_exits_immediately": true,
+    "production_funding_tree_trace": false
+  },
+  "lean": {
+    "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "formal_library_tree_unchanged": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+    "locked_dependencies": {
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+      "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+      "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+      "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+      "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+      "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+      "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+      "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+    },
+    "library_build": "Build completed successfully (3461 jobs).",
+    "baseline_stage34_theorems_replayed": 17,
+    "stage35_theorems": 10,
+    "kernel_replays": [
+      "replaying LPBounds.FundedCharge24",
+      "replaying Stage35Audit"
+    ],
+    "source_sha256": "8ee3022292b6e4f382884b8e7c8b611c338a520151ad39958aaa949ba7fae593",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_sorry_or_new_axioms": true,
+    "scope": "The unchanged formal library was built; FundedCharge24 and Stage35Audit were independently kernel-replayed. Stage35 proves soundness of actual finite nonnegative row certificates, including closed sets, previously certified zeros, and squared coordinates. It also proves the finite whole-band joint miss bound for a common independent menu distribution, including event containment, nonnegativity and miss antitonicity. It does not prove balanced-count convex order, a failed-subprefix hit guarantee, a bound on certificate discovery or a new general LP exponent."
+  },
+  "scope": {
+    "structural_one_power_improvement": false,
+    "general_root_budget_improvement": false,
+    "whole_band_joint_inequality_formalized": true,
+    "balanced_count_convex_order_formalized": false,
+    "failed_prefix_enhanced_hit_guarantee_proved": false,
+    "full_lp_runtime_formalized_in_lean": false,
+    "same_template_same_backend_floor": "41.5625",
+    "floor_is_a_general_lp_lower_bound": false,
+    "ordinary_calibration_exponent_unchanged": "7 + xi",
+    "peak_quote_exponent_including_synchronous_rebuild_unchanged": "20.25"
+  },
+  "artifact_hash_scope": "Root README and all Stage35 source, report, exact-result, and verification-record files except this self-referential manifest.",
+  "sha256": {
+    "README.md": "b1cba12d2d816a89c347ee48989be8d0c0f05b5b96b1e1bb046e75ab080fc6b5",
+    "research/stage35/.gitignore": "af2576bafa550f9ac52fc87ce3b8589a3b56474443ba6e8debbc4bdfb5a1bdc0",
+    "research/stage35/README.md": "62f7808a6b985d5ca9b5e6a3ce5cf6e555a23a4509e19f5c992feb4be8f6b214",
+    "research/stage35/audit.lean": "8ee3022292b6e4f382884b8e7c8b611c338a520151ad39958aaa949ba7fae593",
+    "research/stage35/check_all.py": "eaf4a1b37720235febeeb08d71ef27cc3ea9a930eeceb5f15268197bd5cd109c",
+    "research/stage35/checks.json": "7b22e73fc6a25b381685d73c0cdf2aecca66ca5fd972b1b722859752523ef7c4",
+    "research/stage35/fanout_tightening.json": "cc7fcd47c0e12007cc856fc994aa686f20094dd63251f38095e50ce855dd79cc",
+    "research/stage35/fanout_tightening.md": "e49cc52f97628ef1cdb47a67fee98c1cfb06cd57d3699bc232ddcaa5b5041b68",
+    "research/stage35/fanout_tightening.py": "07f1534d59a50b93b335aaf28ba7a0a919022faa3076851f78722c4703aab5dd",
+    "research/stage35/lean_notes.md": "05f06f6c1c94bf78742dd8a8ee67925e2cd2a639edf311983377c10be67bb5c4",
+    "research/stage35/lean_restore.json": "50f333292c22b3df0f78677183c79a918bb9fec5f7c79108b9a93430ef8e403d",
+    "research/stage35/lean_run.json": "651996b85e1a6e83f303dfd81c179250a638c72ee2ae6630fd66ca1416dd315e",
+    "research/stage35/lean_verify.py": "e5b0e58e69a81afa1aca56fe5e9f6649212a45d0063cd290ffb83a2e78b5ba75",
+    "research/stage35/original_sign_panel.json": "8c6a34372c44057611831bdb2485785c165215176f0005e767e288711b487339",
+    "research/stage35/original_sign_panel.md": "e08d08f1aa181d94332f88af495e77055c1d1168a4976bb93f2ab1484e56e2d6",
+    "research/stage35/original_sign_panel.py": "27c5ffd4d26ecc11ece4f71b392cacf7ad3752667f7317058608df7b5ed68032",
+    "research/stage35/selector.md": "bed4dfa13c9205350a695cbf601eb69b6318c2b572eccaf13594b660acdf27fb",
+    "research/stage35/selector_checks.json": "40958e002402fd09a272d6176c59d5b7eb99c6b84188e496d68285eb341def7f",
+    "research/stage35/selector_checks.py": "6b8c68fe9397c7c5a146ac5692667ea58281d4b1a6ed0a95e54921333cff9f8f"
+  }
+}
