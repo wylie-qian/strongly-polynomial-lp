@@ -1,0 +1,9 @@
+{
+  "random_checks": {
+    "original_strict_complementarity_checks": 490,
+    "nonzero_positive_sides": 354,
+    "nonzero_negative_sides": 472,
+    "gain_cycles": 104,
+    "balanced_cycles": 2
+  }
+}

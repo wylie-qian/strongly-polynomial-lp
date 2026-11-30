@@ -1,0 +1,779 @@
+{
+  "arithmetic": "exact Fraction comparisons and cleared logarithmic exponents",
+  "common_truth_kernel": {
+    "boost": 4,
+    "circuits_checked": 2,
+    "common_support_flow_obstruction": [
+      {
+        "common_old_mass": "1/2",
+        "required_boosted_common_mass": "2/7",
+        "slots": 1,
+        "strict_forced_common_mass_gap": "3/14",
+        "support_size_each": 2
+      },
+      {
+        "common_old_mass": "1/4",
+        "required_boosted_common_mass": "4/49",
+        "slots": 2,
+        "strict_forced_common_mass_gap": "33/196",
+        "support_size_each": 4
+      },
+      {
+        "common_old_mass": "1/8",
+        "required_boosted_common_mass": "8/343",
+        "slots": 3,
+        "strict_forced_common_mass_gap": "279/2744",
+        "support_size_each": 8
+      },
+      {
+        "common_old_mass": "1/16",
+        "required_boosted_common_mass": "16/2401",
+        "slots": 4,
+        "strict_forced_common_mass_gap": "2145/38416",
+        "support_size_each": 16
+      },
+      {
+        "common_old_mass": "1/32",
+        "required_boosted_common_mass": "32/16807",
+        "slots": 5,
+        "strict_forced_common_mass_gap": "15783/537824",
+        "support_size_each": 32
+      },
+      {
+        "common_old_mass": "1/64",
+        "required_boosted_common_mass": "64/117649",
+        "slots": 6,
+        "strict_forced_common_mass_gap": "113553/7529536",
+        "support_size_each": 64
+      },
+      {
+        "common_old_mass": "1/128",
+        "required_boosted_common_mass": "128/823543",
+        "slots": 7,
+        "strict_forced_common_mass_gap": "807159/105413504",
+        "support_size_each": 128
+      }
+    ],
+    "delta": "1/4",
+    "leaf_growth": "8/7",
+    "normalizer": "7/4",
+    "orthogonal_row": [
+      -1,
+      1,
+      1
+    ],
+    "positive_circuits": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "proposal": [
+      0,
+      -2,
+      -2
+    ],
+    "scope": "same original LP, common truth-preserving stochastic transport interface; not an LP lower bound",
+    "truth_preserving_copying_hit_loss": [
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "7/16",
+        "slots": 2
+      },
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "37/64",
+        "slots": 3
+      },
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "175/256",
+        "slots": 4
+      },
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "781/1024",
+        "slots": 5
+      },
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "3367/4096",
+        "slots": 6
+      },
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "14197/16384",
+        "slots": 7
+      },
+      {
+        "copied_entry_hit": "1/4",
+        "iid_hit": "58975/65536",
+        "slots": 8
+      }
+    ],
+    "valid_true_labels": [
+      1,
+      1,
+      1
+    ]
+  },
+  "cyclic_hidden_boosts": {
+    "adjacent_kl_per_three_steps_in_log2_units": "15/7",
+    "boost": 8,
+    "delta": "1/7",
+    "joint_path_kl_with_equal_endpoint_marginals_in_log2_units": "9/7",
+    "joint_paths_enumerated": 81,
+    "normalizer": 2,
+    "returns_to_same_distribution": true,
+    "scope": "legal true-LP local top bands; not a full inherited-prefix production trace",
+    "squared_leaf_growth": 2,
+    "trace": [
+      {
+        "after": [
+          "4/7",
+          "1/14",
+          "1/14",
+          "1/14",
+          "1/14",
+          "1/14",
+          "1/14"
+        ],
+        "before": [
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7"
+        ],
+        "boosted_slots": [
+          0
+        ],
+        "proposal": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "step_kl_in_log2_units": "5/7"
+      },
+      {
+        "after": [
+          "2/7",
+          "2/7",
+          "2/7",
+          "1/28",
+          "1/28",
+          "1/28",
+          "1/28"
+        ],
+        "before": [
+          "4/7",
+          "1/14",
+          "1/14",
+          "1/14",
+          "1/14",
+          "1/14",
+          "1/14"
+        ],
+        "boosted_slots": [
+          1,
+          2
+        ],
+        "proposal": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "step_kl_in_log2_units": "5/7"
+      },
+      {
+        "after": [
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7"
+        ],
+        "before": [
+          "2/7",
+          "2/7",
+          "2/7",
+          "1/28",
+          "1/28",
+          "1/28",
+          "1/28"
+        ],
+        "boosted_slots": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "proposal": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "step_kl_in_log2_units": "5/7"
+      }
+    ],
+    "true_local_lp_ray": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "funded_local_market": {
+    "all_sign_clearance_checks": 192,
+    "cleared_quotes": 24,
+    "cold_original_certificate": [
+      1,
+      1,
+      1
+    ],
+    "distinct_prices": 3,
+    "funded_account_updates": 432,
+    "nonidentity_posterior_transports": 3,
+    "original_positive_space": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "parent_child_price_differences": 8,
+    "scope": "funded local market with genuine LP feedback; not a canonical hard search",
+    "steps": 12,
+    "trace": [
+      {
+        "cash_after": "73321/512",
+        "cash_before": "147",
+        "child_in": "147/8",
+        "child_out": "9369/512",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          -1,
+          -1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 0,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "36651211/262144",
+        "cash_before": "73321/512",
+        "child_in": "73321/4096",
+        "child_out": "4669975/262144",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          -1,
+          -1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 1,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "18736654507/134217728",
+        "cash_before": "36651211/262144",
+        "child_in": "36651211/2097152",
+        "child_out": "2332750935/134217728",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          1,
+          1
+        ],
+        "posterior_transport": true,
+        "proposal": [
+          -2,
+          -2,
+          -2
+        ],
+        "step": 2,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "2363996466577/17179869184",
+        "cash_before": "18736654507/134217728",
+        "child_in": "18736654507/1073741824",
+        "child_out": "1194363527555/68719476736",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          -1,
+          -1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 3,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "9566733390745937/70368744177664",
+        "cash_before": "2363996466577/17179869184",
+        "child_in": "2363996466577/137438953472",
+        "child_out": "1204505608313329/70368744177664",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          -1,
+          -1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 4,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "4890575080067782339/36028797018963968",
+        "cash_before": "9566733390745937/70368744177664",
+        "child_in": "9566733390745937/562949953421312",
+        "child_out": "608768198393907751/36028797018963968",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          1,
+          1
+        ],
+        "posterior_transport": true,
+        "proposal": [
+          -2,
+          -2,
+          -2
+        ],
+        "step": 5,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "621312191446522816179/4611686018427387904",
+        "cash_before": "4890575080067782339/36028797018963968",
+        "child_in": "4890575080067782339/288230376151711744",
+        "child_out": "311679920968909745687/18446744073709551616",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          -1,
+          -1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 6,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "2524555701650380736860869/18889465931478580854784",
+        "cash_before": "621312191446522816179/4611686018427387904",
+        "child_in": "621312191446522816179/36893488147419103232",
+        "child_out": "316470012672099479152677/18889465931478580854784",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          1,
+          1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          -2,
+          -2
+        ],
+        "step": 7,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "1283392541428874735039849407/9671406556917033397649408",
+        "cash_before": "2524555701650380736860869/18889465931478580854784",
+        "child_in": "2524555701650380736860869/151115727451828646838272",
+        "child_out": "160976087217052225771781259/9671406556917033397649408",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          -1,
+          -1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 8,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "652470120226017839457539276039/4951760157141521099596496896",
+        "cash_before": "1283392541428874735039849407/9671406556917033397649408",
+        "child_in": "1283392541428874735039849407/77371252455336267181195264",
+        "child_out": "81753651030205922137266210275/4951760157141521099596496896",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          1,
+          1
+        ],
+        "posterior_transport": true,
+        "proposal": [
+          1,
+          -2,
+          -2
+        ],
+        "step": 9,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "166185133351408433756401101350189/1267650600228229401496703205376",
+        "cash_before": "652470120226017839457539276039/4951760157141521099596496896",
+        "child_in": "652470120226017839457539276039/39614081257132168796771975168",
+        "child_out": "41624834023831920479826930790015/2535301200456458802993406410752",
+        "child_return": [
+          1,
+          -2,
+          -2
+        ],
+        "parent_feedback": [
+          1,
+          1,
+          1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          -2,
+          -2
+        ],
+        "step": 10,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cash_after": "161949966631984552920228882934349/1267650600228229401496703205376",
+        "cash_before": "166185133351408433756401101350189/1267650600228229401496703205376",
+        "child_in": "166185133351408433756401101350189/10141204801825835211973625643008",
+        "child_out": "163926377767715697310442584861741/10141204801825835211973625643008",
+        "child_return": [
+          1,
+          1,
+          1
+        ],
+        "parent_feedback": [
+          1,
+          1,
+          1
+        ],
+        "posterior_transport": false,
+        "proposal": [
+          1,
+          1,
+          1
+        ],
+        "step": 11,
+        "true_labels": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "whole_execution_common_exponent": 72,
+    "whole_execution_kl_certificate": true
+  },
+  "layered_circuit_kernel": {
+    "finite_support_intersection_checks": [
+      {
+        "circuits": 4,
+        "compatible_menu_states": 5,
+        "layers": 2,
+        "slots": 1
+      },
+      {
+        "circuits": 4,
+        "compatible_menu_states": 21,
+        "layers": 2,
+        "slots": 2
+      },
+      {
+        "circuits": 4,
+        "compatible_menu_states": 77,
+        "layers": 2,
+        "slots": 3
+      },
+      {
+        "circuits": 16,
+        "compatible_menu_states": 9,
+        "layers": 4,
+        "slots": 1
+      },
+      {
+        "circuits": 16,
+        "compatible_menu_states": 73,
+        "layers": 4,
+        "slots": 2
+      },
+      {
+        "circuits": 16,
+        "compatible_menu_states": 537,
+        "layers": 4,
+        "slots": 3
+      },
+      {
+        "circuits": 64,
+        "compatible_menu_states": 13,
+        "layers": 6,
+        "slots": 1
+      },
+      {
+        "circuits": 64,
+        "compatible_menu_states": 157,
+        "layers": 6,
+        "slots": 2
+      },
+      {
+        "circuits": 64,
+        "compatible_menu_states": 1765,
+        "layers": 6,
+        "slots": 3
+      }
+    ],
+    "general_space": "x_0 = x_(j,0)+x_(j,1) for all layers j",
+    "large_instance": {
+      "all_coordinate_prior_layer_hit_cap": "963247251458/4902227890625",
+      "all_coordinate_prior_light_prefix": [
+        {
+          "depth": 0,
+          "inherited_threshold": 0,
+          "selected_mass_after": "16/455",
+          "selected_mass_before": "1/65"
+        },
+        {
+          "depth": 1,
+          "inherited_threshold": 1,
+          "selected_mass_after": "256/3185",
+          "selected_mass_before": "16/455"
+        },
+        {
+          "depth": 2,
+          "inherited_threshold": 2,
+          "selected_mass_after": "4096/22295",
+          "selected_mass_before": "256/3185"
+        },
+        {
+          "depth": 3,
+          "inherited_threshold": 3,
+          "selected_mass_after": "65536/156065",
+          "selected_mass_before": "4096/22295"
+        }
+      ],
+      "boosted_iid_hit": "1961038330700443334254592/2103044001985390213908081",
+      "circuits": 4294967296,
+      "current_menu_slots": 6,
+      "initial_hit_cap": "8258704609/42618442977",
+      "layers": 32,
+      "light_prefix": [
+        {
+          "depth": 0,
+          "edge": "light",
+          "inherited_threshold": 0,
+          "other_coordinate_prices": 1,
+          "selected_coordinate_price": -1,
+          "selected_mass_after": "16/231",
+          "selected_mass_before": "1/33"
+        },
+        {
+          "depth": 1,
+          "edge": "light",
+          "inherited_threshold": 1,
+          "other_coordinate_prices": 1,
+          "selected_coordinate_price": -2,
+          "selected_mass_after": "256/1617",
+          "selected_mass_before": "16/231"
+        },
+        {
+          "depth": 2,
+          "edge": "light",
+          "inherited_threshold": 2,
+          "other_coordinate_prices": 1,
+          "selected_coordinate_price": -3,
+          "selected_mass_after": "4096/11319",
+          "selected_mass_before": "256/1617"
+        }
+      ],
+      "next_selected_price": -4,
+      "next_threshold": 3,
+      "physical_coordinates": 65,
+      "required_constant_hit": "3367/4096",
+      "retained_slots": 7
+    },
+    "scope": "legal true-LP inherited light prefix and a common truth-preserving transport obstruction; not a canonical cash history or an LP lower bound"
+  },
+  "new_general_bound_claimed": false,
+  "new_general_tree_rate": null,
+  "posterior_transport": {
+    "exact_posterior_and_data_processing_checks": 250
+  },
+  "uncontrolled_comparator_drift": {
+    "cases": [
+      {
+        "exp_four_times_comparator_kl": "27/16",
+        "exp_four_times_wallet_drift": "405/16",
+        "wallet_bits": 4
+      },
+      {
+        "exp_four_times_comparator_kl": "27/16",
+        "exp_four_times_wallet_drift": "1769445/16",
+        "wallet_bits": 16
+      },
+      {
+        "exp_four_times_comparator_kl": "27/16",
+        "exp_four_times_wallet_drift": "498062089990157893605/16",
+        "wallet_bits": 64
+      },
+      {
+        "exp_four_times_comparator_kl": "27/16",
+        "exp_four_times_wallet_drift": "3126386409407537276436416595234573512038289585972295229065354768213654500278245/16",
+        "wallet_bits": 256
+      }
+    ],
+    "new_comparator": [
+      "3/4",
+      "1/4"
+    ],
+    "old_comparator": [
+      "1/2",
+      "1/2"
+    ],
+    "scope": "exact comparator drift identity; arbitrary valid positive wallet interface"
+  }
+}

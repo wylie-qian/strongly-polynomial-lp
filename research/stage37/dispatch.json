@@ -1,0 +1,494 @@
+{
+  "concrete_original_certificate": {
+    "negative": [
+      "7/4",
+      "1640249133583021668711668302496815298091931716712136705/95780971304118053647396689196894323976171195136475136",
+      "7/4",
+      "13/8",
+      "13/8",
+      "280446683978457661079577505968506580602229259359599198221/8",
+      "2",
+      "2",
+      "140223341989228830539788752984253290301114629679799599112",
+      "1/4",
+      "13/4",
+      "280446683978457661079577505968506580602229259359599198264",
+      "1",
+      "560893367956915322159155011937013161204458518719198396424",
+      "169/4"
+    ],
+    "original_matrix": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2",
+        "-1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1/8",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "8",
+        "0",
+        "-1/16",
+        "-1532495540865888858358347027150309183618739122183602177/766247770432944429179173513575154591809369561091801088",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "1/2",
+        "0",
+        "-2",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "4",
+        "0",
+        "-1/16",
+        "-1/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "4",
+        "1/8",
+        "0",
+        "-1/16",
+        "-1/2"
+      ]
+    ],
+    "original_row_coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "permutation": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "pivots": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "positive": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "row_transform": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "fallback_cases": [
+    {
+      "calls": 1,
+      "case": "genuine_nonsigned_graph",
+      "fallback_return_identity_preserved": true,
+      "pivots": [
+        0,
+        1
+      ],
+      "prepared_original_preserved": true,
+      "state_identity_preserved": true
+    },
+    {
+      "calls": 1,
+      "case": "tail_first_permutation_changes_greedy_basis",
+      "fallback_return_identity_preserved": true,
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "prepared_original_preserved": true,
+      "state_identity_preserved": true
+    }
+  ],
+  "recognized_and_boundary_cases": [
+    {
+      "case": "near_critical",
+      "columns": 15,
+      "fallback_calls": 0,
+      "height": 40,
+      "rank": 5,
+      "route": "signed_gain",
+      "rows": 5,
+      "state_identity_preserved": true,
+      "subdivision": 1
+    },
+    {
+      "case": "near_critical",
+      "columns": 15,
+      "fallback_calls": 0,
+      "height": 180,
+      "rank": 5,
+      "route": "signed_gain",
+      "rows": 5,
+      "state_identity_preserved": true,
+      "subdivision": 1
+    },
+    {
+      "case": "near_critical",
+      "columns": 15,
+      "fallback_calls": 0,
+      "height": 512,
+      "rank": 5,
+      "route": "signed_gain",
+      "rows": 5,
+      "state_identity_preserved": true,
+      "subdivision": 1
+    },
+    {
+      "case": "near_critical",
+      "columns": 35,
+      "fallback_calls": 0,
+      "height": 180,
+      "rank": 15,
+      "route": "signed_gain",
+      "rows": 15,
+      "state_identity_preserved": true,
+      "subdivision": 2
+    },
+    {
+      "case": "near_critical",
+      "columns": 55,
+      "fallback_calls": 0,
+      "height": 180,
+      "rank": 25,
+      "route": "signed_gain",
+      "rows": 25,
+      "state_identity_preserved": true,
+      "subdivision": 3
+    },
+    {
+      "case": "near_critical",
+      "columns": 75,
+      "fallback_calls": 0,
+      "height": 180,
+      "rank": 35,
+      "route": "signed_gain",
+      "rows": 35,
+      "state_identity_preserved": true,
+      "subdivision": 4
+    },
+    {
+      "back_to_unpermuted_original_kernel": true,
+      "case": "dense_invertible_rows",
+      "columns": 15,
+      "fallback_calls": 0,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank": 5,
+      "rows": 5,
+      "state_identity_preserved": true
+    },
+    {
+      "back_to_unpermuted_original_kernel": true,
+      "case": "dense_dependent_rows",
+      "columns": 15,
+      "fallback_calls": 0,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank": 5,
+      "rows": 7,
+      "state_identity_preserved": true
+    },
+    {
+      "back_to_unpermuted_original_kernel": true,
+      "case": "column_permutation",
+      "columns": 15,
+      "fallback_calls": 0,
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        2,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pivots": [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      "rank": 5,
+      "rows": 5,
+      "state_identity_preserved": true
+    },
+    {
+      "back_to_unpermuted_original_kernel": true,
+      "case": "dense_rows_and_column_permutation",
+      "columns": 15,
+      "fallback_calls": 0,
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        2,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pivots": [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      "rank": 5,
+      "rows": 7,
+      "state_identity_preserved": true
+    },
+    {
+      "case": "both_nonzero_sides_after_dense_and_column_transform",
+      "columns": 8,
+      "fallback_calls": 0,
+      "negative": [
+        "0",
+        "0",
+        "4",
+        "0",
+        "4",
+        "0",
+        "4",
+        "4"
+      ],
+      "original_row_coefficients": [
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "pivots": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "positive": [
+        "4",
+        "4",
+        "0",
+        "4",
+        "0",
+        "4",
+        "0",
+        "0"
+      ],
+      "rank": 4,
+      "rows": 6
+    },
+    {
+      "case": "no_rows",
+      "columns": 5,
+      "fallback_calls": 0,
+      "rank": 0,
+      "route": "rank_zero",
+      "rows": 0
+    },
+    {
+      "case": "zero_rows",
+      "columns": 4,
+      "fallback_calls": 0,
+      "rank": 0,
+      "route": "rank_zero",
+      "rows": 2
+    },
+    {
+      "case": "full_rank",
+      "columns": 3,
+      "fallback_calls": 0,
+      "rank": 3,
+      "route": "full_rank",
+      "rows": 3
+    },
+    {
+      "case": "empty_zero_by_zero",
+      "columns": 0,
+      "fallback_calls": 0,
+      "rank": 0,
+      "route": "rank_zero",
+      "rows": 0
+    }
+  ],
+  "scope": "One deterministic greedy-basis original-scalar prepass. It saves search on recognized inputs, passes state and preprocessing to one explicit fallback on all others, and does not improve the general worst-case exponent."
+}

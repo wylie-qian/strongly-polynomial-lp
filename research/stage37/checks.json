@@ -1,0 +1,58 @@
+{
+  "utc": "2026-11-30T08:55:44+00:00",
+  "baseline_commit": "81335fc51b199fd8709dd3b2aee9820f74ff749d",
+  "exact_suites": {
+    "signed": {
+      "source_sha256": "bc90decc6f42d3aa8c3ecddaf4bb603ddb48342c61aa2d5057575239958e830c",
+      "record_sha256": "1ac985b5a49d0b2cc5300ef2ae7f0384c610091cbaee74a1f5e8ef1d1b02501a",
+      "record_path": "research/stage37/signed.json",
+      "stdout_is_valid_json": true,
+      "record_is_valid_json": true
+    },
+    "signed_fixtures": {
+      "source_sha256": "2a260aa853d29a5c2820ee9305751fda5c137a1979f12dd7165dbe191dd757c9",
+      "record_sha256": "ac756320ecc68c8f6ad51c6acc5722987f9c35162962d6cdc1e5f9a53ee9a185",
+      "record_path": "research/stage37/signed_fixtures.json",
+      "stdout_is_valid_json": true,
+      "record_is_valid_json": true
+    },
+    "dispatch": {
+      "source_sha256": "d3c0015913f6ce7e0508214e15fcbdc3f9d2612ca323ba100ebd9ca6bcf69e21",
+      "record_sha256": "ccade8f307bbaa879f134907ed9f7a00a6c4f8860d9da3fa3fc5849e925842a8",
+      "record_path": "research/stage37/dispatch.json",
+      "stdout_is_valid_json": true,
+      "record_is_valid_json": true
+    },
+    "entropy": {
+      "source_sha256": "c4e2ff290b00696223c4a95782c786f45969b2994bfa28bfdd9765b6b2d54d18",
+      "record_sha256": "91f73814a6f7fb2c68200f47568897d58c9f3be10d02c728e56274504dd89779",
+      "record_path": "research/stage37/entropy.json",
+      "stdout_is_valid_json": true,
+      "record_is_valid_json": true
+    },
+    "support_transport": {
+      "source_sha256": "2c5a86017e495f67acd7ff732b039fa4bce60b7ec424107f2cffe0c466a3fff5",
+      "record_sha256": "c2c80de46b1c21f08f5a0e835cdad000f996d32c4f3641fa8d366220389260c4",
+      "record_path": "research/stage37/support_transport.json",
+      "stdout_is_valid_json": true,
+      "record_is_valid_json": true
+    },
+    "rates": {
+      "source_sha256": "e1282f193ad3f9802f2eb64567341f2f950465963dd95164e57890f7d6513a4b",
+      "record_sha256": "873d4a275e707134d89b6b6473c4e06dde1a5791ad04e5af50b3404843046427",
+      "record_path": "research/stage37/rates.json",
+      "stdout_is_valid_json": true,
+      "record_is_valid_json": true
+    }
+  },
+  "lean_evidence": {
+    "record": "research/stage37/lean_run.json",
+    "record_sha256": "9e850b830bf75fa81fc570748fb982f70f6968525edb3f97be95384f4c5daf7f",
+    "new_theorems": 7,
+    "mode": "Validate source hashes and the earlier actual full build/kernel record; no new compilation in this default run"
+  },
+  "prior_stages_unchanged": true,
+  "general_exponent_lowered_this_round": false,
+  "general_30_proved": false,
+  "scope": "Exact local certificates, market/transport identities, reference calibration, and unchanged general rate ledger. No new four-class hard full-solver history is claimed."
+}

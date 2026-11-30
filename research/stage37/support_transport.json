@@ -1,0 +1,87 @@
+{
+  "arithmetic": "exact Fraction; all logarithmic equalities cleared by integer exponents",
+  "constant_parent_survival_protocol": {
+    "fixed_transition_rule": "append a fair bit until depth three, then retain the stored word",
+    "hidden_word": [
+      1,
+      0,
+      1
+    ],
+    "post_revelation_extra_cost": 0,
+    "scope": "finite cash/guessing protocol; explicit state count grows as 2^number_of_revealed_bits",
+    "survival_product": "1/8",
+    "total_support_cost": "3 log(2)",
+    "trace": [
+      {
+        "new_states": 6,
+        "old_states": 3,
+        "selection_drift": 0,
+        "step": 0,
+        "survival": "1/2"
+      },
+      {
+        "new_states": 12,
+        "old_states": 6,
+        "selection_drift": 0,
+        "step": 1,
+        "survival": "1/2"
+      },
+      {
+        "new_states": 24,
+        "old_states": 12,
+        "selection_drift": 0,
+        "step": 2,
+        "survival": "1/2"
+      },
+      {
+        "new_states": 24,
+        "old_states": 24,
+        "selection_drift": 0,
+        "step": 3,
+        "survival": "1"
+      },
+      {
+        "new_states": 24,
+        "old_states": 24,
+        "selection_drift": 0,
+        "step": 4,
+        "survival": "1"
+      },
+      {
+        "new_states": 24,
+        "old_states": 24,
+        "selection_drift": 0,
+        "step": 5,
+        "survival": "1"
+      }
+    ],
+    "whole_execution_identity": true
+  },
+  "counting_obstruction_reference": "research/stage31/catalog.md: precise cofactor threshold marginals only",
+  "general_survival_identity_checks": 120,
+  "new_general_lp_bound_claimed": false,
+  "two_step_parent_dependent_survival": [
+    {
+      "actual_bonus_factor": "1",
+      "corrected_identity": true,
+      "exp_twice_missing_selection_drift": "15",
+      "exp_twice_naive_bonus_upper_bound": "1/15",
+      "two_survival_rates": [
+        "1/2",
+        "1/2"
+      ],
+      "wallet_bits": 4
+    },
+    {
+      "actual_bonus_factor": "1",
+      "corrected_identity": true,
+      "exp_twice_missing_selection_drift": "65535",
+      "exp_twice_naive_bonus_upper_bound": "1/65535",
+      "two_survival_rates": [
+        "1/2",
+        "1/2"
+      ],
+      "wallet_bits": 16
+    }
+  ]
+}

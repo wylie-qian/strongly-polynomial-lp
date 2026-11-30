@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-30T08:36:22+00:00",
+  "baseline_commit": "81335fc51b199fd8709dd3b2aee9820f74ff749d",
+  "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "formal_library_tree": "1409b220ff3c26cce0882361078a5fdaacad73d5",
+  "formal_tree_verification": "Git objects reconstructed from every local formal source; exact published tree matched",
+  "full_library_build": "Build completed successfully (3461 jobs).",
+  "kernel_replays": [
+    "replaying LPBounds.FundedCharge24",
+    "replaying Stage36Audit",
+    "replaying Stage37Audit"
+  ],
+  "compiled_only": false,
+  "modules": {
+    "Stage36Audit": {
+      "source": "research/stage36/audit.lean",
+      "source_sha256": "7ff852b232f6cbdff69856ed3d4ccc15a0bfbda0bc98509faf6c1b31ad35cc21",
+      "theorem_count": 2,
+      "axioms": [
+        "'Stage36Audit.coverageStrictImprovement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage36Audit.coverageOptimumSaturates' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "Stage37Audit": {
+      "source": "research/stage37/audit.lean",
+      "source_sha256": "dc2f335ab9704b7f4a71881270e19d04f11f175999f546b9384623a1fabfab88",
+      "theorem_count": 7,
+      "axioms": [
+        "'Stage37Audit.orthogonalCoordinateBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage37Audit.pairedCoverageExclusive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage37Audit.coveragePrecisionMargins' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage37Audit.chartCandidatesConvex' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage37Audit.chartPerturbationWitness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage37Audit.pairedBasisOrthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Stage37Audit.roundedChartLabel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  },
+  "scope": "Actual finite chart and coverage label theorems only. Numerical LP optimization, original-circuit price normalization, the whole decoder and end-to-end solver complexity still use the written proofs."
+}
