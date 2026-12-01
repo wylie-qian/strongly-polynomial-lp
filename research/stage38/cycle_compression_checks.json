@@ -1,0 +1,26 @@
+{
+  "matrices": 197,
+  "minor_sign_checks": 11528,
+  "zero_minors": 3913,
+  "affine_minor_checks": 3398,
+  "glued_block_cases": 6,
+  "large_apex_uniform_FT_cases": 2,
+  "uniform_FT_backend_implemented": true,
+  "actual_lp_basis_recovery": {
+    "basis": [
+      0,
+      1
+    ],
+    "original_solution": [
+      "1",
+      "2993155353253689176481146537402947624255349848014847/2993155353253689176481146537402947624255349848014848"
+    ],
+    "short_solution": [
+      "1",
+      "2/3"
+    ],
+    "original_primal_equalities_verified": true,
+    "unique_feasible_point_hence_optimal": true
+  },
+  "scope": "Exact all-minor and affine-cofactor audits; theta catalogue and uniform Frank--Tardos reference backend both executed; LLL is not Lean-formalized."
+}

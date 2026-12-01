@@ -1,0 +1,32 @@
+{
+  "module": "LPBounds.CycleCompression",
+  "lean_version": "4.34.1",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "4b355d0554df11417d2cd3cd0547adf4667050d8e97f0b69a0988a82d47def99",
+  "theorems": [
+    "sameSign_refl",
+    "sameSign_trans",
+    "sameSign_symm",
+    "sameSign_div_positive",
+    "trit_l1_bound",
+    "trit_sign_transfer",
+    "compressed_coordinate_positive",
+    "intDot_div",
+    "normalized_trit_sign_transfer",
+    "first_row_complement_unchanged",
+    "det_replace_first_row",
+    "det_replace_first_row_integer_linear",
+    "det_sign_transfer_of_bounded_cofactors",
+    "theta_three_term_det",
+    "actual_minor_normalized_sign_transfer"
+  ],
+  "standalone_compile": {
+    "command": "lake env lean LPBounds/CycleCompression.lean",
+    "cwd": "lean",
+    "observed_exit_code": 0,
+    "observed_stdout": "",
+    "observed_stderr": "",
+    "tool_chunk_id": "7b5ac2"
+  },
+  "scope": "actual first-row cofactor formulas and bounded linear-sign transfer; external graph/FT/LLL interfaces are explicit"
+}

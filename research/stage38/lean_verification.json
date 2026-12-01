@@ -1,0 +1,145 @@
+{
+  "utc": "2026-12-01T09:35:54+00:00",
+  "baseline_commit": "d496d548f26917b7288fcd6997d230cb3d680cd4",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "locked_dependencies": {
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+  },
+  "full_library_build": "Build completed successfully (3466 jobs).",
+  "named_theorems_total": 41,
+  "modules": {
+    "LPBounds.CycleCompression": {
+      "source": "lean/LPBounds/CycleCompression.lean",
+      "source_sha256": "4b355d0554df11417d2cd3cd0547adf4667050d8e97f0b69a0988a82d47def99",
+      "named_theorems": [
+        "sameSign_refl",
+        "sameSign_trans",
+        "sameSign_symm",
+        "sameSign_div_positive",
+        "trit_l1_bound",
+        "trit_sign_transfer",
+        "compressed_coordinate_positive",
+        "intDot_div",
+        "normalized_trit_sign_transfer",
+        "first_row_complement_unchanged",
+        "det_replace_first_row",
+        "det_replace_first_row_integer_linear",
+        "det_sign_transfer_of_bounded_cofactors",
+        "theta_three_term_det",
+        "actual_minor_normalized_sign_transfer"
+      ],
+      "theorem_count": 15,
+      "axiom_audit": [
+        "'LPBounds.CycleCompression.sameSign_refl' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.sameSign_trans' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.sameSign_symm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.sameSign_div_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.trit_l1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.trit_sign_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.compressed_coordinate_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.intDot_div' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.normalized_trit_sign_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.first_row_complement_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.det_replace_first_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.det_replace_first_row_integer_linear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.det_sign_transfer_of_bounded_cofactors' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.theta_three_term_det' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.CycleCompression.actual_minor_normalized_sign_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_replay": "replaying LPBounds.CycleCompression"
+    },
+    "LPBounds.DirectGeometry": {
+      "source": "lean/LPBounds/DirectGeometry.lean",
+      "source_sha256": "729aba499ff000eb748622f8e83041fe40dd26826f0e5e4b36a7a3c6a51dae3a",
+      "named_theorems": [
+        "gaugeEdgeRowFormula",
+        "positiveAcrossComponents",
+        "zeroInsideComponent",
+        "singletonAnchorFormula",
+        "permutationDifferenceSum",
+        "weightedCycleCancellation",
+        "fourCoordinateFacetNormal",
+        "sparseTightFacetInequalityTrivial"
+      ],
+      "theorem_count": 8,
+      "axiom_audit": [
+        "'LPBounds.DirectGeometry.gaugeEdgeRowFormula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.positiveAcrossComponents' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.zeroInsideComponent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.singletonAnchorFormula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.permutationDifferenceSum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.weightedCycleCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.fourCoordinateFacetNormal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.DirectGeometry.sparseTightFacetInequalityTrivial' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_replay": "replaying LPBounds.DirectGeometry"
+    },
+    "LPBounds.MarketPlateau": {
+      "source": "lean/LPBounds/MarketPlateau.lean",
+      "source_sha256": "bc20d1c838e14a11eda19df01b5e20150beef3f335f7ecddcc2c6da0ea0a26e9",
+      "named_theorems": [
+        "reached_label_one",
+        "reached_transfer",
+        "reached_transfer_of_equal_labels",
+        "forcedLabel_feasible",
+        "forcedLabel_neg",
+        "forcedLabel_extension",
+        "support_rank_strict",
+        "strict_chain_card_growth",
+        "positive_support_chain_length",
+        "saturated_allocation_options_are_minimal",
+        "compress_parallel_constraints",
+        "forced_closure_has_no_conflict",
+        "uniform_lift_column_mass",
+        "uniform_lift_positive_iff"
+      ],
+      "theorem_count": 14,
+      "axiom_audit": [
+        "'LPBounds.MarketPlateau.reached_label_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.reached_transfer' does not depend on any axioms",
+        "'LPBounds.MarketPlateau.reached_transfer_of_equal_labels' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.forcedLabel_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.forcedLabel_neg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.forcedLabel_extension' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.support_rank_strict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.strict_chain_card_growth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.positive_support_chain_length' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.saturated_allocation_options_are_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.compress_parallel_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.forced_closure_has_no_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.uniform_lift_column_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.MarketPlateau.uniform_lift_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_replay": "replaying LPBounds.MarketPlateau"
+    },
+    "LPBounds.FTCompression": {
+      "source": "lean/LPBounds/FTCompression.lean",
+      "source_sha256": "b0908b978b8dc9b20c0120701921adb2a26cf454b3d11a49872187149144ff5d",
+      "named_theorems": [
+        "bounded_form_error",
+        "positive_integer_digit_dominates",
+        "negative_integer_digit_dominates",
+        "nonzero_integer_digit_sign"
+      ],
+      "theorem_count": 4,
+      "axiom_audit": [
+        "'LPBounds.FTCompression.bounded_form_error' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.FTCompression.positive_integer_digit_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.FTCompression.negative_integer_digit_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LPBounds.FTCompression.nonzero_integer_digit_sign' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_replay": "replaying LPBounds.FTCompression"
+    }
+  },
+  "success": true,
+  "scope": "Local algebra, actual determinant linearity, sign transfer, signed graph closure/rank and allocation identities. No formalized whole LP solver, LLL termination, all graph construction, or general runtime theorem.",
+  "verifier_sha256": "8f31ce03f6a477623a0e5b561670a7f5b2939d330a694de90938a15139f2eedf"
+}

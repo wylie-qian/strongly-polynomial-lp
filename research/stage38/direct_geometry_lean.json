@@ -1,0 +1,50 @@
+{
+  "timestamp_utc": "2026-12-01T09:20:11.243632+00:00",
+  "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "source_sha256": "729aba499ff000eb748622f8e83041fe40dd26826f0e5e4b36a7a3c6a51dae3a",
+  "theorems": [
+    "gaugeEdgeRowFormula",
+    "positiveAcrossComponents",
+    "zeroInsideComponent",
+    "singletonAnchorFormula",
+    "permutationDifferenceSum",
+    "weightedCycleCancellation",
+    "fourCoordinateFacetNormal",
+    "sparseTightFacetInequalityTrivial"
+  ],
+  "theorem_count": 8,
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "build",
+        "LPBounds.DirectGeometry"
+      ],
+      "exit_code": 0,
+      "output": "\u2714 [3092/3092] Built LPBounds.DirectGeometry (3.1s)\nBuild completed successfully (3092 jobs).\n"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "LPBounds.DirectGeometry"
+      ],
+      "exit_code": 0,
+      "output": "replaying LPBounds.DirectGeometry\n"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "/workspace/scratch/0e7d6a16db91/tmp/geometry_review/DirectGeometryAudit.lean"
+      ],
+      "exit_code": 0,
+      "output": "'LPBounds.DirectGeometry.gaugeEdgeRowFormula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.positiveAcrossComponents' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.zeroInsideComponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.singletonAnchorFormula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.permutationDifferenceSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.weightedCycleCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.fourCoordinateFacetNormal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LPBounds.DirectGeometry.sparseTightFacetInequalityTrivial' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "success": true,
+  "scope": "8 local algebra and facet-normal lemmas; no formal SCC algorithm, FM elimination closure, or whole LP bound"
+}

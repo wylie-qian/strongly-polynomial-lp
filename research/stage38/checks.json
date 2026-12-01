@@ -1,0 +1,44 @@
+{
+  "utc": "2026-12-01T09:33:59+00:00",
+  "baseline_commit": "d496d548f26917b7288fcd6997d230cb3d680cd4",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "script": "research/stage38/original_incidence.py",
+      "source_sha256": "b72a5d8f7341b66aeb24a3b4d3befb3008023b6c7075c459056bef427c3a7af9",
+      "exit_code": 0,
+      "result": "research/stage38/original_incidence.json",
+      "result_sha256": "e8aef7365394624eff23bb6fe03a5e9c2973f9975a1b89e617c92bd34ff9d375"
+    },
+    {
+      "script": "research/stage38/cycle_compression.py",
+      "source_sha256": "3e9986c568c88bd24421e7d8f123bf9c29f743b0f21e9dfce91d2d8200d2439f",
+      "exit_code": 0,
+      "result": "research/stage38/cycle_compression_checks.json",
+      "result_sha256": "69b1f28ba0f6d48b95ee32a66906440d42fd0f6a8463403d4cb53b0141e093cf"
+    },
+    {
+      "script": "research/stage38/ft_compression.py",
+      "source_sha256": "0d56f6fed1252c39db3aa5fb2d504ce3a24b98db56445ed5cdea2b8d5abd6bfc",
+      "exit_code": 0,
+      "result": "research/stage38/ft_compression_checks.json",
+      "result_sha256": "fbd51ef15b0f9a59eafddf2a51c8d81969caa93aa215961910d693f61d7bac15"
+    },
+    {
+      "script": "research/stage38/check_lp_transfer.py",
+      "source_sha256": "81cd9f8c34770ee2a79f2b037d15d7b5bc52a5a07439e3d708827eee161e788d",
+      "exit_code": 0,
+      "result": "research/stage38/lp_transfer_checks.json",
+      "result_sha256": "5bd8b0c3d7ca3048b65bfb7a43b97fa283f5c8a499341cfd180c4d58873c2455"
+    },
+    {
+      "script": "research/stage38/market_plateau_checks.py",
+      "source_sha256": "4a312c0a541c6a825d2281887e6019b8005bde5cd6644475db36b9b82670b85c",
+      "exit_code": 0,
+      "result": "research/stage38/market_plateau_checks.json",
+      "result_sha256": "4cb77706d12a76896281275d699f9b064f9070a7bb1c5f6f9d2d8cf3a7b28801"
+    }
+  ],
+  "success": true,
+  "scope": "Exact finite audits, not an empirical proof of asymptotic runtime. Short LP/canonical enumeration is used only by reference checks."
+}

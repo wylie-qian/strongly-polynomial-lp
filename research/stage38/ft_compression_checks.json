@@ -1,0 +1,875 @@
+{
+  "dependencies": "Python standard library only",
+  "algorithm": "bounded dyadic peeling + exact short LLL",
+  "vectors": 42,
+  "all_bounded_integer_form_checks": 4970,
+  "zero_form_checks": 176,
+  "vector_traces": [
+    {
+      "dimension": 0,
+      "rounds": 0
+    },
+    {
+      "dimension": 1,
+      "radius": 1,
+      "rounds": 0,
+      "round_details": [],
+      "grid_bits": 10,
+      "C_bits": 7,
+      "dyadic_comparisons": 0,
+      "comparison_bound": 12,
+      "maximum_output_bits": 0,
+      "output_bit_bound": 17
+    },
+    {
+      "dimension": 1,
+      "radius": 1,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 2
+        }
+      ],
+      "grid_bits": 10,
+      "C_bits": 7,
+      "dyadic_comparisons": 12,
+      "comparison_bound": 12,
+      "maximum_output_bits": 1,
+      "output_bit_bound": 17
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 0,
+      "round_details": [],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 0,
+      "comparison_bound": 297,
+      "maximum_output_bits": 0,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 2,
+          "digit_bits": 2,
+          "lll_iterations": 11
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 97,
+      "comparison_bound": 297,
+      "maximum_output_bits": 2,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 3,
+          "digit_bits": 3,
+          "lll_iterations": 21
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 189,
+      "comparison_bound": 768,
+      "maximum_output_bits": 3,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 2,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 2,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 8
+        },
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 2,
+          "digit_bits": 2,
+          "lll_iterations": 13
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 194,
+      "comparison_bound": 297,
+      "maximum_output_bits": 29,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 2,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 2,
+          "q_bits": 2,
+          "digit_bits": 2,
+          "lll_iterations": 13
+        },
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 2,
+          "digit_bits": 2,
+          "lll_iterations": 13
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 194,
+      "comparison_bound": 297,
+      "maximum_output_bits": 31,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 2,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 1,
+          "q_bits": 3,
+          "digit_bits": 3,
+          "lll_iterations": 16
+        },
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 8
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 194,
+      "comparison_bound": 297,
+      "maximum_output_bits": 32,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 2,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 1,
+          "q_bits": 3,
+          "digit_bits": 3,
+          "lll_iterations": 16
+        },
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 8
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 193,
+      "comparison_bound": 297,
+      "maximum_output_bits": 32,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 6,
+          "digit_bits": 6,
+          "lll_iterations": 8
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 43,
+      "comparison_bound": 88,
+      "maximum_output_bits": 6,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 7,
+          "digit_bits": 7,
+          "lll_iterations": 20
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 7,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 10,
+          "digit_bits": 10,
+          "lll_iterations": 33
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 189,
+      "comparison_bound": 768,
+      "maximum_output_bits": 10,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 4,
+          "digit_bits": 4,
+          "lll_iterations": 13
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 97,
+      "comparison_bound": 297,
+      "maximum_output_bits": 4,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 11,
+          "digit_bits": 11,
+          "lll_iterations": 48
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 188,
+      "comparison_bound": 768,
+      "maximum_output_bits": 11,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 4,
+          "digit_bits": 4,
+          "lll_iterations": 6
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 42,
+      "comparison_bound": 88,
+      "maximum_output_bits": 4,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 1,
+      "radius": 1,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 2
+        }
+      ],
+      "grid_bits": 10,
+      "C_bits": 7,
+      "dyadic_comparisons": 12,
+      "comparison_bound": 12,
+      "maximum_output_bits": 1,
+      "output_bit_bound": 17
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 12,
+          "digit_bits": 12,
+          "lll_iterations": 44
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 188,
+      "comparison_bound": 768,
+      "maximum_output_bits": 12,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 5,
+          "digit_bits": 5,
+          "lll_iterations": 28
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 188,
+      "comparison_bound": 768,
+      "maximum_output_bits": 5,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 6,
+          "digit_bits": 6,
+          "lll_iterations": 14
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 6,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 10,
+          "digit_bits": 10,
+          "lll_iterations": 38
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 188,
+      "comparison_bound": 768,
+      "maximum_output_bits": 10,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 9,
+          "digit_bits": 9,
+          "lll_iterations": 21
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 9,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 5,
+          "digit_bits": 5,
+          "lll_iterations": 34
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 188,
+      "comparison_bound": 768,
+      "maximum_output_bits": 5,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 1,
+      "radius": 1,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 2
+        }
+      ],
+      "grid_bits": 10,
+      "C_bits": 7,
+      "dyadic_comparisons": 11,
+      "comparison_bound": 12,
+      "maximum_output_bits": 1,
+      "output_bit_bound": 17
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 4,
+          "digit_bits": 4,
+          "lll_iterations": 9
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 43,
+      "comparison_bound": 88,
+      "maximum_output_bits": 4,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 7,
+          "digit_bits": 7,
+          "lll_iterations": 31
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 189,
+      "comparison_bound": 768,
+      "maximum_output_bits": 7,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 7,
+          "digit_bits": 7,
+          "lll_iterations": 23
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 189,
+      "comparison_bound": 768,
+      "maximum_output_bits": 7,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 2,
+          "digit_bits": 2,
+          "lll_iterations": 6
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 43,
+      "comparison_bound": 88,
+      "maximum_output_bits": 2,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 8
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 1,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 3,
+          "digit_bits": 3,
+          "lll_iterations": 7
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 42,
+      "comparison_bound": 88,
+      "maximum_output_bits": 3,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 9,
+          "digit_bits": 9,
+          "lll_iterations": 37
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 189,
+      "comparison_bound": 768,
+      "maximum_output_bits": 9,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 4,
+          "nonzero_after": 0,
+          "q_bits": 7,
+          "digit_bits": 7,
+          "lll_iterations": 32
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 188,
+      "comparison_bound": 768,
+      "maximum_output_bits": 7,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 4,
+          "digit_bits": 4,
+          "lll_iterations": 13
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 97,
+      "comparison_bound": 297,
+      "maximum_output_bits": 4,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 4,
+          "digit_bits": 4,
+          "lll_iterations": 11
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 4,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 5,
+          "digit_bits": 5,
+          "lll_iterations": 8
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 43,
+      "comparison_bound": 88,
+      "maximum_output_bits": 5,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 6,
+          "digit_bits": 6,
+          "lll_iterations": 17
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 6,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 1,
+      "radius": 1,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 2
+        }
+      ],
+      "grid_bits": 10,
+      "C_bits": 7,
+      "dyadic_comparisons": 11,
+      "comparison_bound": 12,
+      "maximum_output_bits": 1,
+      "output_bit_bound": 17
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 9,
+          "digit_bits": 9,
+          "lll_iterations": 22
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 96,
+      "comparison_bound": 297,
+      "maximum_output_bits": 9,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 2,
+      "radius": 2,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 2,
+          "nonzero_after": 0,
+          "q_bits": 5,
+          "digit_bits": 5,
+          "lll_iterations": 6
+        }
+      ],
+      "grid_bits": 20,
+      "C_bits": 16,
+      "dyadic_comparisons": 42,
+      "comparison_bound": 88,
+      "maximum_output_bits": 5,
+      "output_bit_bound": 54
+    },
+    {
+      "dimension": 4,
+      "radius": 4,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 7,
+          "digit_bits": 7,
+          "lll_iterations": 23
+        }
+      ],
+      "grid_bits": 46,
+      "C_bits": 41,
+      "dyadic_comparisons": 189,
+      "comparison_bound": 768,
+      "maximum_output_bits": 7,
+      "output_bit_bound": 219
+    },
+    {
+      "dimension": 3,
+      "radius": 3,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 3,
+          "nonzero_after": 0,
+          "q_bits": 4,
+          "digit_bits": 4,
+          "lll_iterations": 16
+        }
+      ],
+      "grid_bits": 31,
+      "C_bits": 27,
+      "dyadic_comparisons": 97,
+      "comparison_bound": 297,
+      "maximum_output_bits": 4,
+      "output_bit_bound": 116
+    },
+    {
+      "dimension": 1,
+      "radius": 1,
+      "rounds": 1,
+      "round_details": [
+        {
+          "nonzero_before": 1,
+          "nonzero_after": 0,
+          "q_bits": 1,
+          "digit_bits": 1,
+          "lll_iterations": 2
+        }
+      ],
+      "grid_bits": 10,
+      "C_bits": 7,
+      "dyadic_comparisons": 12,
+      "comparison_bound": 12,
+      "maximum_output_bits": 1,
+      "output_bit_bound": 17
+    }
+  ],
+  "uniform_backend_matrix_checks": [
+    {
+      "rows": 4,
+      "columns": 4,
+      "chords": 3,
+      "minor_audit": [
+        70,
+        17
+      ]
+    },
+    {
+      "rows": 5,
+      "columns": 5,
+      "chords": 4,
+      "minor_audit": [
+        252,
+        98
+      ]
+    },
+    {
+      "rows": 6,
+      "columns": 6,
+      "chords": 5,
+      "minor_audit": [
+        924,
+        481
+      ]
+    }
+  ],
+  "scope": "Reference FT implementation and exact finite audits; LLL and full LP runtime are not Lean-formalized."
+}

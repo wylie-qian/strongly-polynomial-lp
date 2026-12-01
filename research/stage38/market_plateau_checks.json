@@ -1,0 +1,147 @@
+{
+  "arithmetic": "fractions.Fraction",
+  "checks": {
+    "markets": 240,
+    "first_tie_steps": 481,
+    "constant_delta_steps": 24,
+    "strict_drops": 457,
+    "closure_matches_canonical": 481,
+    "face_optimizations": 143,
+    "max_same_delta_steps": 1
+  },
+  "plateau_example": {
+    "experts": [
+      {
+        "weight": "5/2",
+        "options": [
+          [
+            1,
+            -1,
+            4
+          ],
+          [
+            2,
+            1,
+            -2
+          ],
+          [
+            0,
+            -1,
+            4
+          ],
+          [
+            2,
+            -1,
+            4
+          ]
+        ]
+      },
+      {
+        "weight": "1/3",
+        "options": [
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            -4
+          ]
+        ]
+      },
+      {
+        "weight": "2",
+        "options": [
+          [
+            1,
+            -1,
+            5
+          ]
+        ]
+      }
+    ],
+    "phase_start": [
+      "1",
+      "2",
+      "2"
+    ],
+    "delta": "9/2",
+    "directions": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  "explicit_families": {
+    "maximal_support_zigzag": {
+      "M": 24,
+      "steps": 24,
+      "minimal_support_steps": 1
+    },
+    "sharp_constant_residual_chain": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "strict_phase_obstruction": [
+      {
+        "implicit_interval_end": 4,
+        "strict_phases": 4
+      },
+      {
+        "implicit_interval_end": 12,
+        "strict_phases": 12
+      },
+      {
+        "implicit_interval_end": 24,
+        "strict_phases": 24
+      }
+    ]
+  },
+  "cell_extrema": {
+    "cells": 80,
+    "nonempty_exact_position_profiles": 277,
+    "minimum_bid_differences_with_integer_witness": 1650,
+    "all_profile_feasibility_compared_with_enumeration": true,
+    "scope": "positive-support cell geometry only; no full historical wallet implementation"
+  },
+  "proved_in_notes_not_by_tests": [
+    "canonical closure and rank progress",
+    "strict residual drop after support-face minimization"
+  ],
+  "not_claimed": [
+    "dimension-only number of strict residual phases",
+    "full implicit wallet/profile integration and total cost",
+    "new whole-LP exponent"
+  ]
+}
