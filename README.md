@@ -1,4 +1,15 @@
-# 强多项式线性规划研究
+# Exact certificates and bounds for strongly polynomial linear programming
+
+The goal here is to simplify parts of [OpenAI’s strongly polynomial LP construction](https://github.com/openai/math/tree/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026) and track how the changes affect the number of operations in the worst case.
+
+A concrete improvement is a shortcut for structured augmented matrices. When deleting one row or column vertex per block leaves a forest, the relevant minors can be represented together in a short matrix. The algorithm looks for that pattern first, then recovers a certificate and checks it against the original LP. Other inputs take the existing fallback route.
+
+**Evidence:** [Structural construction and limits](research/stage38/README.md) · [Certificate construction](research/stage38/cycle_compression.md) · [Lean verification record](research/stage38/lean_verification.json).
+
+**Scope:** The research derives model-dependent cost bounds. These are not benchmark timings, nor has the whole general-purpose algorithm and its runtime bound been formalized in Lean. The structured shortcut does not itself lower the current general worst-case bound.
+
+<details>
+<summary>Detailed research notes and verification history</summary>
 
 这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的后续独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
 
@@ -88,3 +99,5 @@
 第九至二十一轮共用 [Lean 项目](lean)。安装 `lean/lean-toolchain` 指定的工具链后，在仓库根目录执行 `(cd lean && lake exe cache get && lake build)` 即可构建全部证明。各轮报告给出逐模块内核重放命令和带源码哈希的公理审计记录。
 
 原始 ZIP 的 SHA-256 为 `f018342b12d2cff24cd8b4995b51dbee0a8c2099e483de42b7f80b2e4ea99739`。执行 `python3 assets/verify.py` 会核对 ZIP、自带清单的 58 个条目和全部 59 个解压文件。另加 `--upstream` 可核对引用的 19 个公开 TeX 文件。第七轮清单存的是每个上游 Git blob **再附加一个 LF 字节**后的 SHA-256；按此约定 19 项均吻合。该脚本同时打印各上游文件的原始 SHA-256。[来源清单](assets/stage7/source_manifest.json)
+
+</details>
