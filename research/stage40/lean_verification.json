@@ -1,0 +1,23 @@
+{
+  "entry": "LPBounds.Stage40",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage40.lean": "661130f235a079d1d343484e3b5261a2058e92ddf31833e333af9c6d0bd9fe02"
+  },
+  "public_theorems": [
+    "LPBounds.pencil40_cut",
+    "LPBounds.pencil40_disjoint",
+    "LPBounds.pencil40_ellipsoid",
+    "LPBounds.pencil40_new_row",
+    "LPBounds.pencil40_positive_ratio",
+    "LPBounds.pencil40_support"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
