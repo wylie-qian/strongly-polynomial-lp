@@ -1,0 +1,23 @@
+{
+  "entry": "LPBounds.Stage41",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage41.lean": "9077174c2d59412688eb1a428cfeddb4ccd265d884aa51b5f6c7c688fc528c09"
+  },
+  "public_theorems": [
+    "LPBounds.pencil41_active",
+    "LPBounds.pencil41_drop",
+    "LPBounds.pencil41_inactive",
+    "LPBounds.pencil41_projection",
+    "LPBounds.pencil41_repaired",
+    "LPBounds.pencil41_strip"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

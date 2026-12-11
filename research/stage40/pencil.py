@@ -100,12 +100,12 @@ def answer(A,w,status,groups,pieces):
     return validate(A,w[:m],w[m:],status,z)
 
 
-def check_trial(A,w,P,u):
+def check_trial(A,w,P,u,backend=solve,decompose=None):
     """Use a proxy certificate. Inspect only basis, numerator and consistency minors."""
     m,n = len(A),len(A[0])
     groups = ()
     for status,D,g in certificate_systems(P,u[:m],u[m:]):
-        z = solve(D,g)
+        z = backend(D,g)
         if z is not None:
             break
     else:
@@ -116,8 +116,9 @@ def check_trial(A,w,P,u):
     old = list(tasks(A,w,status,groups))
     new = list(tasks(P,u,status,groups))
     pieces = []
+    seeds = decompose(status,z,groups,m,n,new) if decompose else None
     for k,(D,g) in enumerate(new):
-        z = solve(D,g)
+        z = next(seeds) if seeds is not None else solve(D,g)
         assert z is not None
         J = tuple(i for i,x in enumerate(z) if x)
         _,I = reconstruct(D,g,J)
@@ -186,7 +187,7 @@ def update(c,Q,a,bits):
     return u,B
 
 
-def search(A,w,P,precision,limit,audit=False):
+def search(A,w,P,precision,limit,audit=False,trial=check_trial):
     """One candidate parameter. Limits are finite fixture budgets in test mode.
     Use the proved guard and volume budget in README for the theoretical search.
     """
@@ -206,7 +207,7 @@ def search(A,w,P,precision,limit,audit=False):
             else:
                 y = tuple(grid(x,precision) for x in c)
                 u = tuple(sum((y[j]*v[i] for j,v in enumerate(U)),F(0)) for i in range(d))
-                tag,row = check_trial(A,w,P,u)
+                tag,row = trial(A,w,P,u)
                 if tag in ('ok','reject'):
                     return row,trace+[tag]
                 if tag=='zero':

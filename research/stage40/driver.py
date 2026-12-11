@@ -2,7 +2,10 @@
 The small-instance solver inside search still uses Phase I for its LP calls.
 """
 from fractions import Fraction as F
-from pencil import pencil, floor_scaled, search
+if __package__:
+    from .pencil import pencil, floor_scaled, search
+else:
+    from pencil import pencil, floor_scaled, search
 
 
 def detect(A):
@@ -44,24 +47,28 @@ def bounds(n):
     return h,D,L,h+D*(L+h+5)+5,4*(D+1)*(h+3)
 
 
-def solve_pencil(S,T,t,b,c):
+def solve_pencil(S,T,t,b,c,*,trial_factory=None):
     n = len(b)+len(c)+2
     assert all(type(x) is int and abs(x)<=n for M in (S,T) for row in M for x in row)
     t = F(t) if type(t) is int else t
     A = pencil(S,T,t)
     w = tuple(b)+tuple(c)
+    def run(P,p,limit,root_data=None):
+        opts = dict(trial=trial_factory(root_data)) if trial_factory else {}
+        return search(A,w,P,p,limit,**opts)[0]
     # Cheap certificate-only probes. An unsuccessful probe has no logical
     # effect on the subsequent root test. Always check on A, b and c.
     q = 1<<16
     j = floor_scaled(max(F(-32),min(F(32),t)),q,32)
     for r in (j,j+1):
-        result = search(A,w,pencil(S,T,F(r,q)),64,12*n)[0]
+        result = run(pencil(S,T,F(r,q)),64,12*n)
         if result:
             return result
     h,D,L,endpoint,root = bounds(n)
     def attempt(s,B):
         p = 12*(B+n.bit_length()+4)
-        return search(A,w,pencil(S,T,s),p,10*n*n*(p+n.bit_length()+4))[0]
+        data = (D,h,p) if B==root else None
+        return run(pencil(S,T,s),p,10*n*n*(p+n.bit_length()+4),data)
     U = 1<<(h+2)
     if abs(t)>=U:
         result = attempt(F(U if t>0 else -U),endpoint)
