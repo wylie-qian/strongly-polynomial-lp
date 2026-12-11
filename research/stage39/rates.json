@@ -1,0 +1,174 @@
+{
+  "baseline": "f85bc06aaf9a673c12a0887a11bcbf59ee9f07b3",
+  "cash_margins": {
+    "cut0": "0.003660103",
+    "cut1": "0.003640038",
+    "cut2": "2.841736499",
+    "cut3": "4.100974147",
+    "cut4": "6.304464045",
+    "cut5": "15.404036131",
+    "half0": "4.783322811",
+    "half1": "3.587767160",
+    "half2": "1.519645187",
+    "half3": "2.193034303",
+    "half4": "3.371371147",
+    "half5": "8.237452476",
+    "joint_light": "2.793346766",
+    "light0": "0.003118748",
+    "light1": "0.011192028",
+    "light2": "10.363978042",
+    "light3": "9.773503206",
+    "light4": "1.862403547",
+    "light5": "7.697164611",
+    "partial_light": "7.665664174",
+    "zero0": "0.025432991",
+    "zero1": "0.003640636",
+    "zero2": "4.520383285",
+    "zero3": "5.867161518",
+    "zero4": "8.223835205",
+    "zero5": "17.955997865"
+  },
+  "cross": {
+    "5->5": 13877,
+    "6->5": 47666,
+    "6->6": 135124
+  },
+  "cut": "13/200",
+  "enhanced_target": "566983/1000000",
+  "fanout": 37333,
+  "general": {
+    "market_bits": {
+      "credit": "55782602095824311397/55782602093943378098",
+      "credit_above_one": "1880933299/55782602093943378098",
+      "ordinary_quotes_per_root": "29.083237796",
+      "physical_quotes_over_all_epochs": "35.083237796",
+      "physical_quotes_per_epoch": "33.083237796",
+      "prior_total": "42.223940983",
+      "root_budget_exponent": 6,
+      "saving": "0.140702187",
+      "segments": [
+        {
+          "blocks": 1797327219,
+          "exponent_per_block": "7020809449/449331804750000000",
+          "full_prefix_clock": "42.083238796",
+          "ordinary_quote_ceiling": "8.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "393165336177059449/56166475593750000",
+            "clearing": "8",
+            "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+            "price_output": "5",
+            "rank_batch": "599109080020809449/74888634125000000",
+            "selection": "7"
+          },
+          "prefix_quote_exponent": "28.083237796",
+          "quota": "28.083237796",
+          "slots": 6
+        },
+        {
+          "blocks": 64000000,
+          "exponent_per_block": "1/64000000",
+          "full_prefix_clock": "42.083238796",
+          "ordinary_quote_ceiling": "7.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "76800001/12800000",
+            "clearing": "7",
+            "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+            "price_output": "5",
+            "rank_batch": "224000003/32000000",
+            "selection": "29/5"
+          },
+          "prefix_quote_exponent": "29.083237796",
+          "quota": "1.000000000",
+          "slots": 5
+        }
+      ],
+      "total": "42.083238796"
+    },
+    "mixed": {
+      "credit": "55782602095824311397/55782602093943378098",
+      "credit_above_one": "1880933299/55782602093943378098",
+      "ordinary_quotes_per_root": "29.083237796",
+      "physical_quotes_over_all_epochs": "35.083237796",
+      "physical_quotes_per_epoch": "33.083237796",
+      "prior_total": "41.223940983",
+      "root_budget_exponent": 6,
+      "saving": "0.140702187",
+      "segments": [
+        {
+          "blocks": 1797327219,
+          "exponent_per_block": "7020809449/449331804750000000",
+          "full_prefix_clock": "41.083238796",
+          "ordinary_quote_ceiling": "7.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "393165336177059449/56166475593750000",
+            "clearing": "6",
+            "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+            "price_output": "5",
+            "rank_batch": "673997714145809449/112332951187500000",
+            "selection": "7"
+          },
+          "prefix_quote_exponent": "28.083237796",
+          "quota": "28.083237796",
+          "slots": 6
+        },
+        {
+          "blocks": 64000000,
+          "exponent_per_block": "1/64000000",
+          "full_prefix_clock": "41.083238796",
+          "ordinary_quote_ceiling": "6.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "76800001/12800000",
+            "clearing": "6",
+            "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+            "price_output": "5",
+            "rank_batch": "96000001/16000000",
+            "selection": "29/5"
+          },
+          "prefix_quote_exponent": "29.083237796",
+          "quota": "1.000000000",
+          "slots": 5
+        }
+      ],
+      "total": "41.083238796"
+    }
+  },
+  "joint_hit_lower": "0.567102954",
+  "min_cash_margin": "0.003118748",
+  "peak": "20.25",
+  "pivot_share": "601295421/4294967296",
+  "plain_hit_upper": "0.607502942",
+  "rates": [
+    "1332371/33554432",
+    "174775705/4294967296",
+    "161737473/4294967296",
+    "157900307/4294967296",
+    "152051377/4294967296",
+    "32137737/1073741824"
+  ],
+  "rebuilds": "22.25",
+  "root_slope": "0.001632067",
+  "scope": "Exact numeric certificate. See README for the induction and inherited costs.",
+  "stakes": [
+    "27877896562855238878602419347472160958717555355349/1532495540865888858358347027150309183618739122183602176",
+    "320478428287259630957171878644129110875693477/1532495540865888858358347027150309183618739122183602176",
+    "130693179940089323399238560637060795139482839069/1532495540865888858358347027150309183618739122183602176",
+    "32671252091841579576667005564760656065213486807/383123885216472214589586756787577295904684780545900544",
+    "130950905078931132959159688110831257660974145093/1532495540865888858358347027150309183618739122183602176",
+    "65139182943041196821062376646884091015015969553/766247770432944429179173513575154591809369561091801088"
+  ],
+  "tail_rate": "30.747677812",
+  "tilt": "2/25",
+  "tilted_no_pivot_lower": "0.561607655",
+  "tree": {
+    "growth": "31559595696440000000000000000000000000/21959439731792280455280494457674111767",
+    "log_ratio_enclosure": {
+      "lower": "29.027285863685502",
+      "upper": "29.027285863685503"
+    },
+    "strict_log_margin": {
+      "lower": "0.000000000114062",
+      "upper": "0.000000000114063"
+    },
+    "strict_upper": "29.027285864"
+  }
+}

@@ -2,6 +2,8 @@
 
 The goal here is to simplify parts of [OpenAI’s strongly polynomial LP construction](https://github.com/openai/math/tree/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026) and track how the changes affect the number of operations in the worst case.
 
+[Stage 39](research/stage39/README.md) gives a new candidate general bound under the project's existing reductions. It uses a second payoff guarantee when most pivots fail together and reduces the six-slot fanout from 39,355 to 37,333. The full exponents are **41.083238796** in the mixed model and **42.083238796** with explicit market bit costs. The physical query exponent is **35.083237796**. See the [exact ledger](research/stage39/rates.json), [finite checks](research/stage39/trace.json) and [local Lean audit](research/stage39/lean_verification.json). Reproduce from the repository root with `python3 -B research/stage39/check_all.py`.
+
 A concrete improvement is a shortcut for structured augmented matrices. When deleting one row or column vertex per block leaves a forest, the relevant minors can be represented together in a short matrix. The algorithm looks for that pattern first, then recovers a certificate and checks it against the original LP. Other inputs take the existing fallback route.
 
 **Evidence:** [Structural construction and limits](research/stage38/README.md) · [Certificate construction](research/stage38/cycle_compression.md) · [Lean verification record](research/stage38/lean_verification.json).
@@ -12,6 +14,8 @@ A concrete improvement is a shortcut for structured augmented matrices. When del
 <summary>Detailed research notes and verification history</summary>
 
 这个私有仓库保存第六、七轮的原始研究资产，以及基于 OpenAI 2026 年 11 月 24 日预印本的后续独立研究。固定原稿提交为 `92b516ef8e2abf66c3db7aa31438d3010bc7956f`。[原论文](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md)
+
+**第三十九轮在主线同口径下把通用全程指数各降 0.140702187。** 通过两档失败带返款和七选项分层选择，混合模型为 41.083238796，显式市场位模型为 42.083238796，物理报价为 35.083237796。该上界依赖既有书面归约，尚无完整求解器的端到端 Lean 证明。[推导与复现](research/stage39/README.md) · [精确账本](research/stage39/rates.json) · [10 条局部定理](research/stage39/lean_verification.json)
 
 **第三十八轮改用结构筛选，通用全程指数保持 41.223940983 / 42.223940983。** 实际增广矩阵逐块删去一个行或列顶点后成森林时，全部子式同时线性化；统一 Frank–Tardos 后端构造兼容短矩阵，39 个真实 LP 的原证书回代通过。原网络表示新增二次方证书入口。市场最小支持方向把同残差平台限制在维数以内，但整面优化仍可能经过 R 个严格下降阶段；有限辅助两变量投影另有明确表示障碍。四个新 Lean 模块共 41 条具名定理，完整形式化范围分别说明。[本轮结论与方法筛选](research/stage38/README.md) · [块压缩](research/stage38/cycle_compression.md) · [市场平台](research/stage38/market_plateau.md) · [独立核验](research/stage38/lean_verification.json)
 
@@ -64,6 +68,7 @@ A concrete improvement is a shortcut for structured augmented matrices. When del
 | [原始 ZIP](assets/lp_structure7_proofs_2026_11_26.zip) | 收到的归档原件 |
 | [第七轮报告](assets/stage7/lp_structure7_2026_11_26.md) · [第六轮报告](assets/stage7/lp_structure6_2026_11_26.md) | 原始数学推导与尚缺的算法接口 |
 | [原 Lean 项目](assets/stage7/lean) | 固定依赖、源码、原构建日志、319 条具名定理清单及公理审计 |
+| [第三十九轮失败带和七选项清算](research/stage39/README.md) | 通用全程 41.083238796 / 42.083238796，报价 35.083237796，失败枢轴联合保证及局部 Lean 核验 |
 | [第三十八轮结构压缩与平台进度](research/stage38/README.md) | apex 块统一 FT 短矩阵、原网络证书入口、最小支持平台秩和两类方法障碍；通用指数保持，41 条局部 Lean 定理 |
 | [第三十七轮原图直接证书与后验摊还](research/stage37/README.md) | 可识别原基本图的 N3 完整证书入口、真实现金 KL 望远镜与隐藏支持障碍、7 条实际标签 Lean 证明；通用指数保持 41.223940983 / 42.223940983 |
 | [第三十六轮单覆盖 LP、在线校准与平方历史障碍](research/stage36/README.md) | 混合通用全程 41.223940983 次方，普通校准 N6、保留两格标签与旧平方反馈、6 条 Lean 定理和完整小市场集成 |

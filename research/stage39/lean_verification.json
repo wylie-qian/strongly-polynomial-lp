@@ -1,0 +1,27 @@
+{
+  "entry": "LPBounds.Stage39",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage39.lean": "d46d99065acd8af62476be74aabaf60e0ecd73332370d702110747634215dd9c"
+  },
+  "public_theorems": [
+    "LPBounds.band39_bucket_cost",
+    "LPBounds.band39_clocks",
+    "LPBounds.band39_common_probes",
+    "LPBounds.band39_credit",
+    "LPBounds.band39_gain",
+    "LPBounds.band39_interpolate",
+    "LPBounds.band39_same_subset",
+    "LPBounds.band39_shared",
+    "LPBounds.band39_surviving",
+    "LPBounds.band39_transfer"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
