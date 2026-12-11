@@ -1,0 +1,370 @@
+{
+  "counts": {
+    "anchor_tests": 162,
+    "guard_exits": 34,
+    "infeasible": 36,
+    "optimal": 13,
+    "systems": 79,
+    "unbounded": 2,
+    "visits": 394
+  },
+  "examples": [
+    {
+      "certificate": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "status": "optimal",
+      "visits": [
+        [
+          "infeasible",
+          5,
+          0,
+          -1
+        ],
+        [
+          "unbounded",
+          5,
+          0,
+          -1
+        ],
+        [
+          "optimal",
+          11,
+          9,
+          1
+        ]
+      ]
+    },
+    {
+      "certificate": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "status": "unbounded",
+      "visits": [
+        [
+          "infeasible",
+          5,
+          0,
+          -1
+        ],
+        [
+          "unbounded",
+          5,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "certificate": [
+        [
+          "1"
+        ]
+      ],
+      "status": "infeasible",
+      "visits": [
+        [
+          "infeasible",
+          5,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "certificate": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "status": "optimal",
+      "visits": [
+        [
+          "infeasible",
+          5,
+          0,
+          -1
+        ],
+        [
+          "unbounded",
+          5,
+          0,
+          -1
+        ],
+        [
+          "optimal",
+          11,
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "certificate": [
+        [
+          "2/3",
+          "2/3",
+          "2/3"
+        ],
+        [
+          "1/5",
+          "2/5"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "status": "optimal",
+      "visits": [
+        [
+          "infeasible",
+          8,
+          0,
+          -1
+        ],
+        [
+          "unbounded",
+          7,
+          0,
+          -1
+        ],
+        [
+          "optimal",
+          16,
+          11,
+          1
+        ]
+      ]
+    },
+    {
+      "certificate": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "573374653997517877902705223825521735199141247292070448551096992053324601966327296582571596577122910470157/23945242826029513411849172299223580994042798784118787",
+          "-23945242826029513411849172299223580994042798784118788"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "status": "optimal",
+      "visits": [
+        [
+          "infeasible",
+          7,
+          6,
+          -1
+        ],
+        [
+          "unbounded",
+          5,
+          0,
+          -1
+        ],
+        [
+          "optimal",
+          13,
+          9,
+          1
+        ]
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "chambers": 7,
+      "dimension": 7,
+      "distinct_folds": 2,
+      "guarded": 0,
+      "k": 1,
+      "paired": 8
+    },
+    {
+      "chambers": 12,
+      "dimension": 10,
+      "distinct_folds": 4,
+      "guarded": 0,
+      "k": 2,
+      "paired": 12
+    },
+    {
+      "chambers": 23,
+      "dimension": 13,
+      "distinct_folds": 8,
+      "guarded": 0,
+      "k": 3,
+      "paired": 16
+    },
+    {
+      "chambers": 44,
+      "dimension": 16,
+      "distinct_folds": 16,
+      "guarded": 0,
+      "k": 4,
+      "paired": 20
+    }
+  ],
+  "glued_guard": [
+    {
+      "guarded": 0,
+      "k": 1,
+      "n": 19,
+      "split_n": 21
+    },
+    {
+      "guarded": 0,
+      "k": 2,
+      "n": 29,
+      "split_n": 31
+    },
+    {
+      "guarded": 0,
+      "k": 3,
+      "n": 39,
+      "split_n": 41
+    },
+    {
+      "guarded": 0,
+      "k": 4,
+      "n": 49,
+      "split_n": 51
+    }
+  ],
+  "larger_exact_knot_count": 512,
+  "scope": "Exact finite checks. Phase I is used only for comparison.",
+  "simultaneous_flip_cycle": {
+    "discount": "999999/1000000",
+    "returns_to": 1,
+    "signs": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1
+      ]
+    ]
+  },
+  "tree_barrier": {
+    "boxes": 196,
+    "geometry": [
+      {
+        "bisections": 1,
+        "boxes": 2,
+        "depth": 1,
+        "options": 2
+      },
+      {
+        "bisections": 3,
+        "boxes": 4,
+        "depth": 3,
+        "options": 3
+      },
+      {
+        "bisections": 10,
+        "boxes": 11,
+        "depth": 6,
+        "options": 4
+      },
+      {
+        "bisections": 141,
+        "boxes": 142,
+        "depth": 13,
+        "options": 5
+      },
+      {
+        "bisections": 19,
+        "boxes": 20,
+        "depth": 7,
+        "options": 6
+      },
+      {
+        "bisections": 7,
+        "boxes": 8,
+        "depth": 5,
+        "options": 7
+      },
+      {
+        "bisections": 3,
+        "boxes": 4,
+        "depth": 3,
+        "options": 8
+      },
+      {
+        "bisections": 2,
+        "boxes": 3,
+        "depth": 2,
+        "options": 9
+      },
+      {
+        "bisections": 0,
+        "boxes": 1,
+        "depth": 0,
+        "options": 10
+      },
+      {
+        "bisections": 0,
+        "boxes": 1,
+        "depth": 0,
+        "options": 11
+      },
+      {
+        "bisections": 0,
+        "boxes": 0,
+        "depth": 0,
+        "options": 12
+      }
+    ],
+    "global_quote_floor_with_six_roots": "154/5",
+    "mixed_floor_if_quote_price_at_least_six": "184/5",
+    "tree_floor": "124/5"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "entry": "LPBounds.Stage45",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage45.lean": "37c50bf2df58d2b6cc14a94bdd5cf77be2fadcce3a9133ca300dd00b98fbec44"
+  },
+  "public_theorems": [
+    "LPBounds.reflect45_block",
+    "LPBounds.reflect45_budget",
+    "LPBounds.reflect45_cross",
+    "LPBounds.reflect45_energy",
+    "LPBounds.reflect45_face",
+    "LPBounds.reflect45_fold",
+    "LPBounds.reflect45_growth",
+    "LPBounds.reflect45_interval",
+    "LPBounds.reflect45_pair",
+    "LPBounds.reflect45_unique"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
