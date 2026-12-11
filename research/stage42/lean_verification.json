@@ -1,0 +1,24 @@
+{
+  "entry": "LPBounds.Stage42",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage42.lean": "c8b35c7828d2b68652d1b0f9dd277e081d1411f5ca29187f4ecc5dd7ffa007bc"
+  },
+  "public_theorems": [
+    "LPBounds.peel42_bad_atom",
+    "LPBounds.peel42_distinct",
+    "LPBounds.peel42_dual",
+    "LPBounds.peel42_gap",
+    "LPBounds.peel42_lift",
+    "LPBounds.peel42_replace",
+    "LPBounds.peel42_two_rays"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

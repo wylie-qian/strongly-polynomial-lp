@@ -24,7 +24,7 @@ def dot(a, b):
     return sum((x*y for x, y in zip(a, b, strict=True)), F(0))
 
 
-def max_lp(a, b, cost):
+def max_lp(a, b, cost, *, return_dual=False):
     """Solve max cost*x, a*x<=b, x>=0 from its feasible slack basis."""
     width, count = len(cost), len(b)
     assert all(v >= 0 for v in b)
@@ -63,7 +63,8 @@ def max_lp(a, b, cost):
     assert all(dot(row, point) <= value for row, value in zip(original, rhs, strict=True))
     assert all(dot(dual, column) >= value for column, value in zip(zip(*original), objective, strict=True))
     assert dot(objective, point) == dot(dual, rhs)
-    return tuple(point), dot(objective, point), pivots
+    result = tuple(point), dot(objective, point), pivots
+    return (*result, dual) if return_dual else result
 
 
 def parameters(n):
