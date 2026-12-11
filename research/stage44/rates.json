@@ -1,0 +1,193 @@
+{
+  "baseline": "97409004539a4dfe770b628e423eeb29c4eb1180",
+  "bias": "1957087/5000000",
+  "cash_margins": {
+    "heavy0@0": "5.744010646",
+    "heavy0@1/2": "6.543722865",
+    "heavy0@11507/50000": "4.993246875",
+    "heavy1@0": "0.002075934",
+    "heavy1@1/2": "2.189266063",
+    "heavy1@11507/50000": "0.062645205",
+    "heavy2@0": "5.565054210",
+    "heavy2@1/2": "0.061671327",
+    "heavy2@11507/50000": "0.094956575",
+    "heavy3@0": "5.808935693",
+    "heavy3@1/2": "0.183612068",
+    "heavy3@11507/50000": "0.282711173",
+    "heavy4@0": "13.092353203",
+    "heavy4@1/2": "3.825320823",
+    "heavy4@11507/50000": "5.889922978",
+    "heavy5@0": "9.559604151",
+    "heavy5@1/2": "2.058946297",
+    "heavy5@11507/50000": "3.170200792",
+    "heavy6@0": "11.024254342",
+    "heavy6@1/2": "2.791271392",
+    "heavy6@11507/50000": "4.297776388",
+    "joint_light": "0.021463178",
+    "light0": "0.021245712",
+    "light1": "0.018259372",
+    "light2": "4.992778297",
+    "light3": "0.163154990",
+    "light4": "7.568385275",
+    "light5": "5.453712005",
+    "partial_heavy@0": "20.236171912",
+    "partial_heavy@1/2": "7.400740222",
+    "partial_heavy@11507/50000": "11.391278852",
+    "partial_light": "1.150070018"
+  },
+  "conditional_upper": "0.047846148",
+  "cross": {
+    "5->5": 13877,
+    "6->5": 39248,
+    "6->6": 111258
+  },
+  "fanout": 33397,
+  "first_loss_upper": "0.021314924",
+  "flat_promise": "58.037309930",
+  "general": {
+    "market_bits": {
+      "credit": "220769069307807524164/220769069300387595971",
+      "credit_above_one": "7419928193/220769069300387595971",
+      "ordinary_quotes_per_root": "28.786039188",
+      "physical_quotes_over_all_epochs": "34.786039188",
+      "physical_quotes_per_epoch": "32.786039188",
+      "prior_total": "41.956818268",
+      "root_budget_exponent": 6,
+      "saving": "0.170778080",
+      "segments": [
+        {
+          "blocks": 1778306509,
+          "exponent_per_block": "6946509797/444576627250000000",
+          "full_prefix_clock": "41.786040188",
+          "ordinary_quote_ceiling": "8.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "389004555790259797/55572078406250000",
+            "clearing": "8",
+            "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+            "price_output": "5",
+            "rank_batch": "1778306529839529391/222288313625000000",
+            "selection": "7"
+          },
+          "prefix_quote_exponent": "27.786039188",
+          "quota": "27.786039188",
+          "slots": 6
+        },
+        {
+          "blocks": 64000000,
+          "exponent_per_block": "1/64000000",
+          "full_prefix_clock": "41.786040188",
+          "ordinary_quote_ceiling": "7.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "76800001/12800000",
+            "clearing": "7",
+            "ordinary_calibration_including_symbolic_interpolation": "7000001/1000000",
+            "price_output": "5",
+            "rank_batch": "224000003/32000000",
+            "selection": "29/5"
+          },
+          "prefix_quote_exponent": "28.786039188",
+          "quota": "1.000000000",
+          "slots": 5
+        }
+      ],
+      "total": "41.786040188"
+    },
+    "mixed": {
+      "credit": "220769069307807524164/220769069300387595971",
+      "credit_above_one": "7419928193/220769069300387595971",
+      "ordinary_quotes_per_root": "28.786039188",
+      "physical_quotes_over_all_epochs": "34.786039188",
+      "physical_quotes_per_epoch": "32.786039188",
+      "prior_total": "40.956818268",
+      "root_budget_exponent": 6,
+      "saving": "0.170778080",
+      "segments": [
+        {
+          "blocks": 1778306509,
+          "exponent_per_block": "6946509797/444576627250000000",
+          "full_prefix_clock": "40.786040188",
+          "ordinary_quote_ceiling": "7.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "389004555790259797/55572078406250000",
+            "clearing": "6",
+            "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+            "price_output": "5",
+            "rank_batch": "666864947821509797/111144156812500000",
+            "selection": "7"
+          },
+          "prefix_quote_exponent": "27.786039188",
+          "quota": "27.786039188",
+          "slots": 6
+        },
+        {
+          "blocks": 64000000,
+          "exponent_per_block": "1/64000000",
+          "full_prefix_clock": "40.786040188",
+          "ordinary_quote_ceiling": "6.000001000",
+          "ordinary_quote_components": {
+            "cash_and_history": "76800001/12800000",
+            "clearing": "6",
+            "ordinary_calibration_including_symbolic_interpolation": "6000001/1000000",
+            "price_output": "5",
+            "rank_batch": "96000001/16000000",
+            "selection": "29/5"
+          },
+          "prefix_quote_exponent": "28.786039188",
+          "quota": "1.000000000",
+          "slots": 5
+        }
+      ],
+      "total": "40.786040188"
+    }
+  },
+  "interior_quadratic_vertices": 56,
+  "joint_hit_lower": "0.586849133",
+  "joint_hit_upper": "0.651745721",
+  "joint_share": "1920491105/4294967296",
+  "min_cash_margin": "0.002075934",
+  "no_pivot_upper": "0.626472303",
+  "peak": "20.25",
+  "pivot_share": "1824543511/4294967296",
+  "rates": [
+    "5659367/134217728",
+    "99139463/2147483648",
+    "91215549/2147483648",
+    "181180747/4294967296",
+    "20429377/536870912",
+    "171906839/4294967296",
+    "161520655/4294967296"
+  ],
+  "rebuilds": "22.25",
+  "refund_lower_at_left": {
+    "0": "80.828548034",
+    "1/2": "37.693418238",
+    "11507/50000": "58.037309930"
+  },
+  "reserve_cut": "11507/50000",
+  "root_slope": "0.002104839",
+  "scope": "Exact numeric certificate. See README for the induction and inherited costs.",
+  "stakes": [
+    "14088529730812368776860120754924275775174200956867/383123885216472214589586756787577295904684780545900544",
+    "193833948469833453419419120853931420283443902815/766247770432944429179173513575154591809369561091801088",
+    "64879220437334500106702488904371340399632039351/766247770432944429179173513575154591809369561091801088",
+    "33058356021227234591210634784612445429098947815/383123885216472214589586756787577295904684780545900544",
+    "4108827340967542185342455791611789475972020339/47890485652059026823698344598447161988085597568237568",
+    "65130415076303240811137051036037655951083731661/766247770432944429179173513575154591809369561091801088",
+    "79343117633682356574873387314274677610839875564109/1532495540865888858358347027150309183618739122183602176"
+  ],
+  "tail_rate": "30.747677812",
+  "tilt": "12430757/50000000",
+  "tilted_no_pivot_lower": "0.509462975",
+  "tree": {
+    "growth": "31559595696440000000000000000000000000/21959439731792280455280494457674111767",
+    "log_ratio_enclosure": {
+      "lower": "28.720096606984565",
+      "upper": "28.720096606984566"
+    },
+    "strict_log_margin": {
+      "lower": "0.000000000005597",
+      "upper": "0.000000000005598"
+    },
+    "strict_upper": "28.720096607"
+  }
+}

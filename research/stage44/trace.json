@@ -1,0 +1,77 @@
+{
+  "bundled_reduction": {
+    "inputs": 1440,
+    "retained_by_level": [
+      257,
+      170,
+      106
+    ]
+  },
+  "changed": 96,
+  "exact_law_cases": 615,
+  "five_index_rank": {
+    "digit_blocks": 230,
+    "distinct_ranks": 255,
+    "exact_decisions": 6434,
+    "max_scans_in_block": 4,
+    "prime_scans": 169,
+    "recovered_aliases": 5825,
+    "scanned_equations": 29408,
+    "sorting_comparisons": 11520,
+    "tested_equalities": 35734
+  },
+  "previous_odd_rejected_at_fixed_policy": 33395,
+  "seven_option_feedback": 2304,
+  "traces": {
+    "counts": {
+      "combined_quotes": 82,
+      "exact_optimality_certificates": 82,
+      "initial_zero_quotes": 2,
+      "joint_lps": 82,
+      "paired_labels": 164,
+      "short_circuit_visible_slots": 164,
+      "simplex_pivots": 492
+    },
+    "markets": [
+      {
+        "actual_quotes": 40,
+        "cash_updates": 8320,
+        "certificate": "infeasible",
+        "different_payoffs": 32,
+        "entry_bounds": 832,
+        "joint_updates": 1248,
+        "largest_absolute_corrected_price": 4,
+        "largest_absolute_proposal": 2,
+        "largest_absolute_query": 3,
+        "legal_leaf_thresholds": 27,
+        "root": [
+          -4,
+          -4
+        ],
+        "side": -1,
+        "slot_cuts": 3,
+        "splits": 416
+      },
+      {
+        "actual_quotes": 40,
+        "cash_updates": 8320,
+        "certificate": "feasible",
+        "different_payoffs": 16,
+        "entry_bounds": 832,
+        "joint_updates": 1248,
+        "largest_absolute_corrected_price": 6,
+        "largest_absolute_proposal": 4,
+        "largest_absolute_query": 5,
+        "legal_leaf_thresholds": 27,
+        "root": [
+          6,
+          6
+        ],
+        "side": 1,
+        "slot_cuts": 3,
+        "splits": 416
+      }
+    ],
+    "scope": "Actual cold small funded markets with the new decoder, fresh triangles, one coverage LP per quote, and original-matrix certificates; fanouts are finite test parameters."
+  }
+}

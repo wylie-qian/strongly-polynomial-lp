@@ -1,0 +1,27 @@
+{
+  "entry": "LPBounds.Stage44",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage44.lean": "00ba5b6fd295ee69b38224f7c23f7dc690fc2569e2c94b45b2792d8ea3d0f5ad"
+  },
+  "public_theorems": [
+    "LPBounds.bias44_clocks",
+    "LPBounds.bias44_credit",
+    "LPBounds.bias44_density",
+    "LPBounds.bias44_endpoints",
+    "LPBounds.bias44_hit",
+    "LPBounds.bias44_mass",
+    "LPBounds.bias44_min",
+    "LPBounds.bias44_product",
+    "LPBounds.bias44_radial",
+    "LPBounds.bias44_vertex"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
