@@ -1,0 +1,31 @@
+{
+  "entry": "LPBounds.Stage48",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage48.lean": "aba52e5febd63011417167117e3f739595b194744f908287d1fd33198306136b"
+  },
+  "public_theorems": [
+    "LPBounds.source48_clone",
+    "LPBounds.source48_cost",
+    "LPBounds.source48_descend",
+    "LPBounds.source48_drop",
+    "LPBounds.source48_exchange",
+    "LPBounds.source48_forced",
+    "LPBounds.source48_hit",
+    "LPBounds.source48_live",
+    "LPBounds.source48_minor",
+    "LPBounds.source48_nonneg",
+    "LPBounds.source48_restore",
+    "LPBounds.source48_step",
+    "LPBounds.source48_support",
+    "LPBounds.source48_zero"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
