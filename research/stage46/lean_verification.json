@@ -1,0 +1,28 @@
+{
+  "entry": "LPBounds.Stage46",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lake_build": "passed",
+  "leanchecker_local_modules": "passed",
+  "sha256": {
+    "LPBounds\\Stage46.lean": "aedb06b8648eb871a32c0ed25fb0317393516147e38442e41c896411d506d727"
+  },
+  "public_theorems": [
+    "LPBounds.skew46_budget",
+    "LPBounds.skew46_chart",
+    "LPBounds.skew46_cross",
+    "LPBounds.skew46_gap",
+    "LPBounds.skew46_graph",
+    "LPBounds.skew46_join",
+    "LPBounds.skew46_minor",
+    "LPBounds.skew46_pair",
+    "LPBounds.skew46_projection",
+    "LPBounds.skew46_rank_one",
+    "LPBounds.skew46_tail"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

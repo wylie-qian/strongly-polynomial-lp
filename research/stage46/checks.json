@@ -1,0 +1,162 @@
+{
+  "baseline": {
+    "counts": {
+      "optimal": 13,
+      "systems": 53,
+      "visits": 0,
+      "flags_only": 51,
+      "unbounded": 2,
+      "infeasible": 36
+    },
+    "first_path": {}
+  },
+  "dense": {
+    "counts": {
+      "infeasible": 13,
+      "systems": 50,
+      "visits": 307,
+      "flags_only": 12,
+      "completion_calls": 24,
+      "unbounded": 14,
+      "optimal": 9
+    },
+    "first_path": {
+      "A": [
+        [
+          0,
+          -8,
+          8,
+          9
+        ],
+        [
+          7,
+          8,
+          3,
+          10
+        ]
+      ],
+      "b": [
+        9,
+        -5
+      ],
+      "c": [
+        -8,
+        3,
+        -2,
+        5
+      ],
+      "status": "infeasible",
+      "proof": [
+        [
+          "-341/11189",
+          "1624/11189"
+        ]
+      ],
+      "log": {
+        "visits": 15,
+        "residuals": [],
+        "steps": [
+          [
+            5,
+            "anchor",
+            4
+          ],
+          [
+            1,
+            "flag",
+            1
+          ]
+        ],
+        "systems": 1
+      }
+    }
+  },
+  "chambers": 1032,
+  "folds": [
+    {
+      "k": 1,
+      "equations": 10,
+      "variables": 20,
+      "active_sets": 2,
+      "new_steps": [
+        [
+          21,
+          "flag",
+          21
+        ]
+      ],
+      "original_guard_tested": true
+    },
+    {
+      "k": 2,
+      "equations": 15,
+      "variables": 30,
+      "active_sets": 4,
+      "new_steps": [
+        [
+          31,
+          "flag",
+          31
+        ]
+      ],
+      "original_guard_tested": true
+    },
+    {
+      "k": 3,
+      "equations": 20,
+      "variables": 40,
+      "active_sets": 8,
+      "new_steps": [
+        [
+          41,
+          "flag",
+          41
+        ]
+      ],
+      "original_guard_tested": false
+    },
+    {
+      "k": 4,
+      "equations": 25,
+      "variables": 50,
+      "active_sets": 16,
+      "new_steps": [
+        [
+          51,
+          "flag",
+          51
+        ]
+      ],
+      "original_guard_tested": false
+    },
+    {
+      "k": 5,
+      "equations": 30,
+      "variables": 60,
+      "active_sets": 32,
+      "new_steps": [
+        [
+          61,
+          "flag",
+          61
+        ]
+      ],
+      "original_guard_tested": false
+    }
+  ],
+  "masks": [
+    {
+      "k": 1,
+      "pairs": 33,
+      "mixed_charts": 4,
+      "pretests": "miss"
+    },
+    {
+      "k": 2,
+      "pairs": 43,
+      "mixed_charts": 4,
+      "pretests": "miss"
+    }
+  ],
+  "scope": "Finite guards and exact KKT checks. No numerical threshold for arbitrary k."
+}
